@@ -95629,9 +95629,8 @@
   },
   {
     "hash": "00ECE96DE6FFEBC1",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "duck_pin_se3"
+    "path": "[assembly:/_pro/characters/assets/hero/agent47_outfits/duck_pin_se3.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00956BE533A662D1",
@@ -96345,9 +96344,8 @@
   },
   {
     "hash": "00D8791498FA0EB1",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "hand_stand_a"
+    "path": "[assembly:/_pro/items/materials/hand_stand_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00D5AEB7BF06645B",
@@ -96387,9 +96385,8 @@
   },
   {
     "hash": "008D479E163244F7",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "dogpin_speedrun_reward"
+    "path": "[assembly:/_pro/characters/assets/hero/agent47_outfits/dogpin_speedrun_reward.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0030494314FBBC73",
@@ -97716,7 +97713,7 @@
   },
   {
     "hash": "00BE91DC90CDB847",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/props/decorative/taxidermy_rhinohead_b.mi].pc_mi",
     "gameFlags": 8
   },
   {
@@ -97806,7 +97803,7 @@
   },
   {
     "hash": "005BAFF545A7DFCA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/foliage/lemon_tree_leaves_b.mi].pc_mi",
     "gameFlags": 8
   },
   {
@@ -97861,7 +97858,7 @@
   },
   {
     "hash": "001410E9434D607C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/foliage/lemon_tree_bark_vertexwind_interaction_b.mi].pc_mi",
     "gameFlags": 8
   },
   {
@@ -97881,7 +97878,7 @@
   },
   {
     "hash": "00CD6E3BFE6F8BF6",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/props/electronics/electric_bass_guitar_c.mi].pc_mi",
     "gameFlags": 8
   },
   {
@@ -97991,7 +97988,7 @@
   },
   {
     "hash": "0089EED30E2B008F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/props/street_props/food_stall_b.mi].pc_mi",
     "gameFlags": 8
   },
   {
@@ -98016,12 +98013,12 @@
   },
   {
     "hash": "00C237AFBB9688C8",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/foliage/vine_leaf_b.mi].pc_mi",
     "gameFlags": 8
   },
   {
     "hash": "009217BA81657B77",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/props/electronics/electric_guitar_b.mi].pc_mi",
     "gameFlags": 8
   },
   {
@@ -98081,7 +98078,7 @@
   },
   {
     "hash": "0041F8C3E0B64541",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/generic/wall/colombia_ruins_alter_3mat_blend_b.mi].pc_mi",
     "gameFlags": 8
   },
   {
@@ -98126,7 +98123,7 @@
   },
   {
     "hash": "00D8404A4AF0B5B0",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/generic/wood/wooden_boards_barn_noheight_b.mi].pc_mi",
     "gameFlags": 8
   },
   {
@@ -98146,7 +98143,7 @@
   },
   {
     "hash": "00F90A5D0031C168",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/props/electronics/electric_bass_guitar_b.mi].pc_mi",
     "gameFlags": 8
   },
   {
@@ -98191,7 +98188,7 @@
   },
   {
     "hash": "0059F022630DC9E3",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/props/electronics/electric_guitar_c.mi].pc_mi",
     "gameFlags": 8
   },
   {
@@ -98311,12 +98308,12 @@
   },
   {
     "hash": "0074B244E2AFD61A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/props/decorative/taxidermy_zebrahead_b.mi].pc_mi",
     "gameFlags": 8
   },
   {
     "hash": "0070D2FEF7ECA087",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/foliage/vine_stem_b.mi].pc_mi",
     "gameFlags": 8
   },
   {
@@ -98326,7 +98323,7 @@
   },
   {
     "hash": "0033201D9D2AF43E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/foliage/lemon_tree_bark_b.mi].pc_mi",
     "gameFlags": 8
   },
   {
@@ -98351,7 +98348,7 @@
   },
   {
     "hash": "0073FB1BF2276F55",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/props/decorative/taxidermy_moosehead_b.mi].pc_mi",
     "gameFlags": 8
   },
   {
@@ -98376,7 +98373,7 @@
   },
   {
     "hash": "0029F65104E861E7",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/props/decorative/taxidermy_boarhead_b.mi].pc_mi",
     "gameFlags": 8
   },
   {

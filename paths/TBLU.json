@@ -262997,9 +262997,8 @@
   },
   {
     "hash": "00F62843695C5C4D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/llama/modern_winery_fermentingroom_kit_a.wl2?/modern_int_ceiling_publicarea_a.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -313929,9 +313928,8 @@
   },
   {
     "hash": "00488BE217A123A4",
-    "path": "",
+    "path": "[assembly:/_pro/design/items/prop_ghostmode_runtimes.template?/prop_remote_ghost_remote_explosive.entitytemplate].pc_entityblueprint",
     "gameFlags": 4,
-    "hint": "prop_remote_ghost_remote_explosive",
     "subType": "template"
   },
   {
@@ -314042,9 +314040,8 @@
   },
   {
     "hash": "00813BE035811B36",
-    "path": "",
+    "path": "[assembly:/_pro/design/items/prop_melee_runtimes.template?/prop_melee_syringe_archetype_runtime.entitytemplate].pc_entityblueprint",
     "gameFlags": 2,
-    "hint": "prop_melee_syringe_archetype_runtime",
     "subType": "template"
   },
   {
@@ -337867,7 +337864,7 @@
   },
   {
     "hash": "00619FDB867FFC83",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/coastaltown/templates-mission_copperhead/copperhead_props.template?/political_poster_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 2
   },
   {
@@ -337877,7 +337874,7 @@
   },
   {
     "hash": "008C7CD436E2E01F",
-    "path": "",
+    "path": "[assembly:/_pro/effects/templates/liquid/fx_liquid.template?/fx_e_movie_set_blood.entitytemplate].pc_entityblueprint",
     "gameFlags": 2
   },
   {
@@ -337892,7 +337889,7 @@
   },
   {
     "hash": "0050D563571773E0",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/marrakesh/marrakesh_cityblocks.template?/medina_building_storage_roof_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 2
   },
   {
@@ -338010,7 +338007,7 @@
   },
   {
     "hash": "0021E3F4369EA064",
-    "path": "",
+    "path": "[assembly:/_pro/items/templates/gadget/gadgets.template?/prop_gadget_firecracker_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 2
   },
   {
@@ -356522,9 +356519,8 @@
   },
   {
     "hash": "00924DEB1D7C9ECE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/hifi_speaker_a.wl2?/hifi_speaker_d.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -356649,9 +356645,8 @@
   },
   {
     "hash": "007F53223F381D13",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/gym/mma_cage_a.wl2?/mma_cage_b.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {

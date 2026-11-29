@@ -340578,9 +340578,8 @@
   },
   {
     "hash": "00D2B2D5E059B620",
-    "path": "",
+    "path": "[assembly:/_pro/design/items/prop_ghostmode_runtimes.template?/prop_remote_ghost_remote_explosive.entitytemplate].pc_entitytemplate",
     "gameFlags": 4,
-    "hint": "detonator_ghost_remote_explosive",
     "subType": "template"
   },
   {
@@ -398771,9 +398770,8 @@
   },
   {
     "hash": "009709CF1A2293D3",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/fox/abandoned_building_kit_fox_a.wl2?/abandoned_building_kit_fox_beam_e.prim].pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -403656,9 +403654,8 @@
   },
   {
     "hash": "00A5C979C5277209",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/llama/modern_winery_fermentingroom_kit_a.wl2?/modern_int_ceiling_publicarea_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -461024,9 +461021,8 @@
   },
   {
     "hash": "00E08545AEAD56C3",
-    "path": "",
+    "path": "[assembly:/_pro/design/items/prop_melee_runtimes.template?/prop_melee_syringe_archetype_runtime.entitytemplate].pc_entitytemplate",
     "gameFlags": 2,
-    "hint": "poison_syringe_archetype",
     "subType": "template"
   },
   {
@@ -485491,7 +485487,7 @@
   },
   {
     "hash": "00E569D2C9E32879",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/party_balloons_a.wl2?/party_garland_double_a.prim].pc_entitytype",
     "gameFlags": 4,
     "subType": "template"
   },
@@ -487378,7 +487374,7 @@
   },
   {
     "hash": "00BB64E212DFF7FD",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/flykiller_a.wl2?/flykiller_c.prim].pc_entitytype",
     "gameFlags": 2,
     "subType": "template"
   },
@@ -515047,7 +515043,7 @@
   },
   {
     "hash": "00F2709596A27B31",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/coastaltown/templates-mission_copperhead/copperhead_props.template?/political_poster_a.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -515067,7 +515063,7 @@
   },
   {
     "hash": "0016FA8DC9C5720B",
-    "path": "",
+    "path": "[assembly:/_pro/effects/templates/liquid/fx_liquid.template?/fx_e_movie_set_blood.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -515117,7 +515113,7 @@
   },
   {
     "hash": "0078B3841501FBBA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/marrakesh/marrakesh_cityblocks.template?/medina_building_storage_roof_a.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -515240,7 +515236,7 @@
   },
   {
     "hash": "00ABEAE69A0C57F6",
-    "path": "",
+    "path": "[assembly:/_pro/items/templates/gadget/gadgets.template?/prop_gadget_firecracker_a.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -516121,7 +516117,7 @@
   },
   {
     "hash": "00997F6988836605",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/church_a.wl2?/cemetery_mausoleum_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -516145,7 +516141,7 @@
   },
   {
     "hash": "00B5E49EC33C2E79",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/terrain_a.wl2?/water_07.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -516181,7 +516177,7 @@
   },
   {
     "hash": "0044D1C8FA55208F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_500cm_a_inside_access_v1.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -516596,7 +516592,7 @@
   },
   {
     "hash": "005592B803E96172",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_arched_a_inside_access_v1.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -516693,7 +516689,7 @@
   },
   {
     "hash": "002606BC41CE1C53",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/utensils/kitchen_utensils_b.wl2?/glass_wine_a_empty_00.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -516717,7 +516713,7 @@
   },
   {
     "hash": "00E541FAE266E730",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/architecture/doors/doors_italy_normal_glass_a.wl2?/doubledoorbig_arched_glass_a_frame.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -516730,7 +516726,7 @@
   },
   {
     "hash": "00E851527E82418B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/hifi_retro_a.wl2?/hifi_retro_a_speaker_a_00.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -516790,7 +516786,7 @@
   },
   {
     "hash": "0075339FEC1BCF8B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_arched_a_v1.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -516826,7 +516822,7 @@
   },
   {
     "hash": "001A86A83DE0B172",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/church_a.wl2?/cemetery_mausoleum_a_interior.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -517494,7 +517490,7 @@
   },
   {
     "hash": "008B3A66CB84AF6B",
-    "path": "",
+    "path": "[assembly:/_pro/_test/marcinkd/geometry/small_trolley_movie_set.wl2?/movie_set_roadcase_b_02.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -517790,7 +517786,7 @@
   },
   {
     "hash": "0044B5D9DF670F3D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_toilet_corridor_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -517850,7 +517846,7 @@
   },
   {
     "hash": "00F372ADA2376157",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/pier_area_a.wl2?/pier_area_cave_connection_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -517874,7 +517870,7 @@
   },
   {
     "hash": "00D4B72AC02CB10E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/terrain_churchsquare_a.wl2?/water_01.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -517886,7 +517882,7 @@
   },
   {
     "hash": "00D63EC166AB377A",
-    "path": "",
+    "path": "[assembly:/_pro/_test/marcinkd/geometry/small_trolley_movie_set.wl2?/movie_set_sticker_tag_1m.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -517929,7 +517925,7 @@
   },
   {
     "hash": "00C55A17A82FDFBD",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_arched_a_inside_v1.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -517965,7 +517961,7 @@
   },
   {
     "hash": "0064C935B8F962A8",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/ruins_a.wl2?/ruins_loophole_a_00.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -517995,7 +517991,7 @@
   },
   {
     "hash": "00B6C33DFD99C02D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_corner_a_inside_access_v1.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -518244,7 +518240,7 @@
   },
   {
     "hash": "007F62BE638923D9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/church_a.wl2?/cemetery_shed_a_interior.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -518294,7 +518290,7 @@
   },
   {
     "hash": "00A6D530217371DF",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/architecture/railing/railing_italy_church_a.wl2?/railing_italy_church_corner_a_00.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -518312,7 +518308,7 @@
   },
   {
     "hash": "002F4C43D3E60CC9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_toilet_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -518458,7 +518454,7 @@
   },
   {
     "hash": "00D2C1C11B98CBB0",
-    "path": "",
+    "path": "[assembly:/_pro/_test/marcinkd/geometry/small_trolley_movie_set.wl2?/movie_set_rack_el_a_07.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -518555,7 +518551,7 @@
   },
   {
     "hash": "005E53E60837403E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/architecture/doors/doors_italy_arched_a.wl2?/appartmentdoor_interior_a_normal.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -518784,13 +518780,13 @@
   },
   {
     "hash": "000FE2EDB84A4551",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/paintings/painting_church_a.wl2?/painting_church_maria_small_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
   {
     "hash": "0094AE41B3508726",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_tower_interior_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -518874,7 +518870,7 @@
   },
   {
     "hash": "00C153C641E1B8ED",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_arched_b_v1.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -518988,7 +518984,7 @@
   },
   {
     "hash": "00923A7824AB21E1",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/gameplay/activators/winch_electric_a.wl2?/winch_electric_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -519036,7 +519032,7 @@
   },
   {
     "hash": "00D270D5A5008FEE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/terrain_churchsquare_a.wl2?/water_00.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -519163,7 +519159,7 @@
   },
   {
     "hash": "00B443E4319D4501",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_building_b_interior_c_toilet.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -519377,13 +519373,13 @@
   },
   {
     "hash": "009A37396B9432BB",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/architecture/doors/doors_italy_arched_a.wl2?/appartmentdoor_interior_a_frame.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
   {
     "hash": "00C369B5DFA91BC4",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_building_d_interior_a_3.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -519407,7 +519403,7 @@
   },
   {
     "hash": "00757F56AF8C9F43",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_building_b_basement_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -519614,13 +519610,13 @@
   },
   {
     "hash": "003B623E422D5600",
-    "path": "",
+    "path": "[assembly:/_pro/_test/marcinkd/geometry/small_trolley_movie_set.wl2?/movie_set_roadcase_e_02.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
   {
     "hash": "00179B5FCC3C7C41",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_building_d_interior_b_2.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -520060,7 +520056,7 @@
   },
   {
     "hash": "006FC2B5AA301C9F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/terrain_a.wl2?/water_08.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -520126,7 +520122,7 @@
   },
   {
     "hash": "0051ECEDCF98F38F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_tower_exterior_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -520315,7 +520311,7 @@
   },
   {
     "hash": "0066577C1E058EDC",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_arched_b_inside_v1.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -520503,7 +520499,7 @@
   },
   {
     "hash": "00CA9A5B69EE87B3",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/utensils/kitchen_utensils_b.wl2?/glass_wine_b_empty_00.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -520521,7 +520517,7 @@
   },
   {
     "hash": "0053DB588275396E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_building_bridge_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -520750,19 +520746,19 @@
   },
   {
     "hash": "00B2641085FFBC33",
-    "path": "",
+    "path": "[assembly:/_pro/_test/wenhao/geometry/blocks/building_blocks.wl2?/blockup_wall_low_2m_00.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
   {
     "hash": "00063D767F29ADA4",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_650cm_a_inside_v1.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
   {
     "hash": "0055CBD0DC68BDC9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/gameplay/activators/winch_electric_a.wl2?/winch_electric_mount.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -520934,7 +520930,7 @@
   },
   {
     "hash": "00428ADA4A25D7B9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_500cm_a_inside_v1.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -521043,7 +521039,7 @@
   },
   {
     "hash": "00FE19012BDABF8C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/hifi_retro_a.wl2?/hifi_retro_a_speaker_b_00.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -521085,7 +521081,7 @@
   },
   {
     "hash": "00DCE1BA34092B30",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/utensils/kitchen_utensils_b.wl2?/glass_wine_a_00.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -521127,7 +521123,7 @@
   },
   {
     "hash": "002B94646F57AE93",
-    "path": "",
+    "path": "[assembly:/_pro/_test/marcinkd/geometry/small_trolley_movie_set.wl2?/movie_set_rack_el_a_04.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -521236,7 +521232,7 @@
   },
   {
     "hash": "002B60B7B42D7AD3",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/hifi_retro_a.wl2?/hifi_retro_a_tuner_a_00.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -521272,7 +521268,7 @@
   },
   {
     "hash": "00EAFACAAAFC182D",
-    "path": "",
+    "path": "[assembly:/_pro/_test/marcinkd/geometry/small_trolley_movie_set.wl2?/movie_set_tripod_01.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -521290,7 +521286,7 @@
   },
   {
     "hash": "001C0000A402C570",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_building_d_interior_b_3.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -521471,13 +521467,13 @@
   },
   {
     "hash": "0039A67690B1A211",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/church_a.wl2?/cemetery_shed_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
   {
     "hash": "006B56D8F879DDB2",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/ruins_a.wl2?/ruins_island_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -521581,7 +521577,7 @@
   },
   {
     "hash": "00533C5F04E98992",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/terrain_churchsquare_a.wl2?/pier_wooden_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -521623,7 +521619,7 @@
   },
   {
     "hash": "0035B56CBF2BB437",
-    "path": "",
+    "path": "[assembly:/_pro/_test/marcinkd/geometry/small_trolley_movie_set.wl2?/movie_set_small_trolley_hanger.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -521805,7 +521801,7 @@
   },
   {
     "hash": "00D3940D42D66867",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/utensils/kitchen_utensils_b.wl2?/glass_wine_b_00.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -521975,7 +521971,7 @@
   },
   {
     "hash": "00A97C9FD2CF3141",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_650cm_a_v1.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -522023,7 +522019,7 @@
   },
   {
     "hash": "001F050BED1E0506",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_corner_a_v1.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -522095,7 +522091,7 @@
   },
   {
     "hash": "00D2E591F790AD83",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_cafe_ground_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -522131,7 +522127,7 @@
   },
   {
     "hash": "00665D861AF26D96",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_500cm_a_v1.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -522233,7 +522229,7 @@
   },
   {
     "hash": "003DA9676F90293B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_building_d_interior_a_2.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -522378,7 +522374,7 @@
   },
   {
     "hash": "005F6EE653EF0778",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/mansion_a.wl2?/mansion_infinitypool_water.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -522468,7 +522464,7 @@
   },
   {
     "hash": "00DB058118D53AAD",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_corner_b_v1.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -537192,10 +537188,9 @@
   },
   {
     "hash": "00D8DABC0EFF3BE7",
-    "path": "",
+    "path": "[assembly:/geometry/collections/props/l03_toys_a.wl2?/rubberduck_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "rock_collection_a_set_c"
+    "subType": "template"
   },
   {
     "hash": "008420FE1182DCB2",
@@ -539839,7 +539834,7 @@
   },
   {
     "hash": "0085D666F456E436",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/workers_cloth_a.wl2?/idbadge_b_00.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -539911,9 +539906,8 @@
   },
   {
     "hash": "00D93A0A347668D9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/gym/mma_cage_a.wl2?/mma_cage_b.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -540451,9 +540445,8 @@
   },
   {
     "hash": "008F896522CA7F6A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/hifi_speaker_a.wl2?/hifi_speaker_d.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -544044,7 +544037,7 @@
   },
   {
     "hash": "00C5A6400E763D61",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/accessories/earwear/geometry/earwear_prim.wl2?/earpiece.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -545273,7 +545266,7 @@
   },
   {
     "hash": "00D6B831AB63EB8F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/containers/crates_wooden_a.wl2?/crate_wooden_1x1x1_lid_shatter_b.linkedprim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -545767,7 +545760,7 @@
   },
   {
     "hash": "005ABBF49DA7C482",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/office_apartment_modern_a.wl2?/wooden_shelf_library_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -546979,7 +546972,7 @@
   },
   {
     "hash": "0079CA12505F19F7",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/cabletray_tileset_b.wl2?/cabletray_slope_50cm_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -548410,7 +548403,7 @@
   },
   {
     "hash": "002BEDF62BEAF929",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/hokkaido_alarm_panel_a.wl2?/alarm_panel_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -549134,7 +549127,7 @@
   },
   {
     "hash": "003B2BAA38F1E2E3",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/beachhouse_a.wl2?/beachhouse_interior_a_trim_1x040.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -549858,7 +549851,7 @@
   },
   {
     "hash": "00D0195A1D430514",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/sofa_leather_modern_a.wl2?/chair_leather_modern_e.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -550107,7 +550100,7 @@
   },
   {
     "hash": "00962F25E6040110",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/general/geometry/general_hats.wl2?/hat_hippo.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -550493,7 +550486,7 @@
   },
   {
     "hash": "00F19EB9BE74D64D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/farm_props/fruit_crate_a_temp.wl2?/fruit_crate_f.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -550670,7 +550663,7 @@
   },
   {
     "hash": "002C73CBAD37552B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/jungle_parasite_a.wl2?/parasite_a_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -551070,7 +551063,7 @@
   },
   {
     "hash": "001848D26677CD26",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/pipes/pipefish_a.wl2?/pipefish_d20_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -551088,7 +551081,7 @@
   },
   {
     "hash": "00FE4F957FF4F26E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/solid_wooden_table_a.wl2?/solid_wooden_table_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -552193,7 +552186,7 @@
   },
   {
     "hash": "00653AE6493A5068",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/equipment/steering_wheel_yacht_a.wl2?/steering_wheel_yacht_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -552692,7 +552685,7 @@
   },
   {
     "hash": "008AF54C01E735B5",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/rocks/stalactites_big_a.wl2?/stalactite_big_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -553323,13 +553316,13 @@
   },
   {
     "hash": "009673AAF3B2C15D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/alder_a.wl2?/alder_10m_fall_c_remaster.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
   {
     "hash": "000C65170EF2F6A5",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/the_ark/terrain/magpie_rocks_set_a.wl2?/rock_sandstone_a_medium_00.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
