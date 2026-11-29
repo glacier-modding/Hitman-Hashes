@@ -96922,9 +96922,8 @@
   },
   {
     "hash": "0042EAECBA3621DC",
-    "path": "",
-    "gameFlags": 46,
-    "hint": "colorado_tactical_gear_season_1_full_suit"
+    "path": "[assembly:/_pro/characters/assets/hero/agent47/geometry/male_reg_agent47_tempjacket.wl2?/full_body.weightedprim](bodypart).pc_weightedprim",
+    "gameFlags": 46
   },
   {
     "hash": "009F89A05E0FA128",
@@ -98888,7 +98887,7 @@
   },
   {
     "hash": "00031829838A5649",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/female/volumes_l01/shirts/geometry/fem_reg_shirts.wl2?/tshirt_boatneck_crop.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -99938,7 +99937,7 @@
   },
   {
     "hash": "0005852070DF56E0",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg.wl2?/arms_shoulder_hand.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -100903,7 +100902,7 @@
   },
   {
     "hash": "0007DBAA090AFA60",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/market_salesman/females/geomerty/fem_reg_market_salesman_02.wl2?/basemale_head.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -103923,7 +103922,7 @@
   },
   {
     "hash": "000F48F09B960FFE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/grass_magpie_a.wl2?/grass_beach_group_b.prim].pc_prim",
     "gameFlags": 4
   },
   {
@@ -104008,7 +104007,7 @@
   },
   {
     "hash": "000F74FBE4FA1A67",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg_hair.wl2?/hair_l_midpart_visorcut.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -105078,7 +105077,7 @@
   },
   {
     "hash": "001236A623EC4891",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/pants/geometry/male_reg_pants.wl2?/pants_dress_regular.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -108738,7 +108737,7 @@
   },
   {
     "hash": "001B17C309EBCEBF",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/civilians/marrakesh/female/femaleprotester_03/geometry/fem_reg_protester_03.wl2?/body_parts.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -109623,7 +109622,7 @@
   },
   {
     "hash": "001D2806A0255A88",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/geometry/male_reg.wl2?/torso_neck.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 40
   },
   {
@@ -109688,7 +109687,7 @@
   },
   {
     "hash": "001D3F181D568EF0",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/individuals/raccoon/male_reg_unique_itlazy/geometry/male_reg_unique_itlazy.wl2?/tshirt_crewneck_tkd.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 12
   },
   {
@@ -110793,7 +110792,7 @@
   },
   {
     "hash": "0020480D27C4BEF7",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/individuals/marrakesh/head_of_security/geometry/fem_reg_head_of_security.wl2?/regularfemale_head.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -112188,7 +112187,7 @@
   },
   {
     "hash": "00237BAC6F063A3F",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/civilians/marrakesh/male/maleprotester_02/geometry/male_reg_protester_02.wl2?/cloth_review.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -113993,7 +113992,7 @@
   },
   {
     "hash": "0027B27CAC56EE8A",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/civilians/marrakesh/female/femaleprotester_01/geometry/fem_reg_protester_01.wl2?/shirt_short_sleeves.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -114068,7 +114067,7 @@
   },
   {
     "hash": "0027EE0A86BA6BC3",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_lod/mongoose/char_mongoose_guard/geometry/outfit_mongoose_guard_queensguard_m_actor_v0.wl2?/override_lod.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -114183,7 +114182,7 @@
   },
   {
     "hash": "002843C4B49348F2",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_genericparts/fashionmodels/geometry/male_reg_fashionmodels_02.wl2?/head_kruger.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -114803,7 +114802,7 @@
   },
   {
     "hash": "0029CCA237C31958",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/pants/geometry/male_reg_pants.wl2?/pants_jeans_slim.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -115278,7 +115277,7 @@
   },
   {
     "hash": "002AC1CC0D928F8A",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/geometry/male_reg.wl2?/arms_elbow_hand.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 40
   },
   {
@@ -115798,7 +115797,7 @@
   },
   {
     "hash": "002BC5B420F70AEF",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/fox/abandoned_building_kit_fox_a.wl2?/abandoned_building_kit_fox_beam_e.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -115923,7 +115922,7 @@
   },
   {
     "hash": "002BFA1A78AD4059",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/hero/agent47/geometry/male_reg_agent47_tutorial_a.wl2?/full_body.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 18
   },
   {
@@ -116033,7 +116032,7 @@
   },
   {
     "hash": "002C33755CB931F5",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg_hair.wl2?/hair_l_wavy_sidepart.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -117288,7 +117287,7 @@
   },
   {
     "hash": "002F2477A168055D",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/pants/geometry/male_reg_pants.wl2?/pants_dress_loose.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -122838,7 +122837,7 @@
   },
   {
     "hash": "003C3ED8E4CF6520",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg.wl2?/arms_elbow_hand.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -123873,7 +123872,7 @@
   },
   {
     "hash": "003EA5D77593E1DF",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/civilians/marrakesh/male/maleprotester_03/geometry/male_reg_protester_03.wl2?/cloth_review.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -126573,7 +126572,7 @@
   },
   {
     "hash": "00452431C02F9B4A",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/geometry/male_reg.wl2?/legs_thigh_shoe.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -127848,7 +127847,7 @@
   },
   {
     "hash": "00486559901116F6",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg_hair.wl2?/hair_l_midpart_behindear__beaniecut.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -128018,7 +128017,7 @@
   },
   {
     "hash": "0048C9ECC6F3A0B4",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg_hair.wl2?/hair_l_frenchbraid_dividedbangs.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -130628,7 +130627,7 @@
   },
   {
     "hash": "004EF8BF341F6C37",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg.wl2?/legs_heels_thigh_shoe.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -131423,7 +131422,7 @@
   },
   {
     "hash": "0050E0B4542173DE",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/female/volumes_l01/shirts/geometry/fem_reg_shirts.wl2?/tshirt_uneck_tkdh_cut_jacket.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -133393,7 +133392,7 @@
   },
   {
     "hash": "0055543B9E0A9774",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/civilians/fox/raver_m/geometry/male_reg_raver_05.wl2?/tshirt_crewneck_tkd.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 8
   },
   {
@@ -134083,7 +134082,7 @@
   },
   {
     "hash": "005728393320B528",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/individuals/marrakesh/fortuneteller/geometry/male_reg_fortuneteller_01.wl2?/basemale_head.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -136563,7 +136562,7 @@
   },
   {
     "hash": "005D1546DE61CC34",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l02/fullbody/geometry/male_reg_fullbody.wl2?/priest_surplice.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -140063,7 +140062,7 @@
   },
   {
     "hash": "006556676188E2F1",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l02/fullbody/geometry/male_reg_fullbody.wl2?/priest_stole.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -142393,7 +142392,7 @@
   },
   {
     "hash": "006B105CEA5076CC",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/guards/soldiers/soldier_01/geometry/soldier_marrakech.wl2?/new_part.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 6
   },
   {
@@ -142443,7 +142442,7 @@
   },
   {
     "hash": "006B2720A8A3B251",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/individuals/paris/fashionboss/geometry/malereg_fashionboss_01.wl2?/glas.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -142643,7 +142642,7 @@
   },
   {
     "hash": "006BB1B822565826",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/individuals/mumbai/dawoodrangan/geometry/male_reg_dawoodrangan.wl2?/gloves_leather.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -143138,7 +143137,7 @@
   },
   {
     "hash": "006CDA2541A94CD2",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/civilians/marrakesh/female/femaleprotester_01/geometry/fem_reg_protester_01.wl2?/base_female_head.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -143668,7 +143667,7 @@
   },
   {
     "hash": "006E140E80B6E4B5",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/female/volumes_l02/jackets/geometry/fem_reg_jackets.wl2?/coat_rldslv_open.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -145063,7 +145062,7 @@
   },
   {
     "hash": "0071756A812967DC",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/hokkaido/handyman/geometry/male_reg_handyman.wl2?/hat_47.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 6
   },
   {
@@ -145233,7 +145232,7 @@
   },
   {
     "hash": "0071E5688A6808CE",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg_hair.wl2?/hair_l_frenchbraid_thick.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -150513,7 +150512,7 @@
   },
   {
     "hash": "007DE79E2AB08BF2",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg_hair.wl2?/hair_l_ponytail_loose_veilcut.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -152628,7 +152627,7 @@
   },
   {
     "hash": "0082F2264CEBC208",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/civilians/italy/local_womens/geometry/womens_reg_locals_04.wl2?/upper_body.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -155583,7 +155582,7 @@
   },
   {
     "hash": "008A68BBFD9D20F9",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg.wl2?/legs_heels_shins_shoe.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -155803,7 +155802,7 @@
   },
   {
     "hash": "008ADA153816252E",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg.wl2?/torso_biceps.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -156253,7 +156252,7 @@
   },
   {
     "hash": "008BF36C316EB31F",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/hero/agent47/geometry/regmale_agent47.wl2?/gloves_absolution.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 46
   },
   {
@@ -159568,7 +159567,7 @@
   },
   {
     "hash": "0093A3EA1A11A369",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/pants/geometry/male_reg_pants.wl2?/pants_cargo_tkd_h.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -159883,7 +159882,7 @@
   },
   {
     "hash": "009436468395AA62",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/pants/geometry/male_reg_pants.wl2?/pants_dress_slim.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -166683,7 +166682,7 @@
   },
   {
     "hash": "00A4452DD5D30746",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/female/volumes_l01/shirts/geometry/fem_reg_shirts.wl2?/tshirt_uneck.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -167548,7 +167547,7 @@
   },
   {
     "hash": "00A666A13AD4A9BE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/party_balloons_a.wl2?/party_garland_double_a.prim].pc_prim",
     "gameFlags": 4
   },
   {
@@ -168408,7 +168407,7 @@
   },
   {
     "hash": "00A86E7D613BBAE9",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/shirts/geomtery/male_reg_shirts.wl2?/shirt_btnup_rldslv_closed.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -169158,7 +169157,7 @@
   },
   {
     "hash": "00AA21ABEA127CE4",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/civilians/marrakesh/female/femaleprotester_01/geometry/fem_reg_protester_01.wl2?/shirt_long_sleeves.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -169263,7 +169262,7 @@
   },
   {
     "hash": "00AA71E5E0017F5A",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/individuals/marrakesh/fortuneteller/geometry/male_reg_fortuneteller_01.wl2?/full_character.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -170038,7 +170037,7 @@
   },
   {
     "hash": "00AC8CB2BE2D5EF7",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/civilians/tourist_beach/geometry/fem_reg_swimsuit_01.wl2?/head_01.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -173003,7 +173002,7 @@
   },
   {
     "hash": "00B3F47608F3E7F7",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/civilians/italy/local_womens/geometry/womens_reg_locals_01.wl2?/short_01.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -174923,7 +174922,7 @@
   },
   {
     "hash": "00B870F2F194E972",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/female/volumes_l01/shirts/geometry/fem_reg_shirts.wl2?/tshirt_boatneck_crop_cut_poloshirt.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -184228,7 +184227,7 @@
   },
   {
     "hash": "00CE83415EFE25D1",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg_hair.wl2?/hair_l_ponytail_loose_braid.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -185038,7 +185037,7 @@
   },
   {
     "hash": "00D086CC30E40815",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/civilians/tourist_beach/geometry/fem_reg_swimsuit_01.wl2?/sunglasses_02.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -185718,7 +185717,7 @@
   },
   {
     "hash": "00D208C73122C49B",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg.wl2?/torso_full.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -186453,7 +186452,7 @@
   },
   {
     "hash": "00D3D46CB35C4338",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg.wl2?/legs_heel_knees_shoe.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -186953,7 +186952,7 @@
   },
   {
     "hash": "00D4F651FB95F124",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/civilians/italy/local_womens/geometry/womens_reg_locals_04.wl2?/legs_shoes.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -190088,7 +190087,7 @@
   },
   {
     "hash": "00DC98032CC806A5",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/female/volumes_l01/shirts/geometry/fem_reg_shirts.wl2?/tshirt_uneck_cut_jacket.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -190348,7 +190347,7 @@
   },
   {
     "hash": "00DD363FF1CCC8EC",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/pants/geometry/male_reg_pants.wl2?/shorts_swim.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -192088,7 +192087,7 @@
   },
   {
     "hash": "00E17CB2D0532940",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/pants/geometry/male_reg_pants.wl2?/shorts_cargo_loose.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 32
   },
   {
@@ -193533,7 +193532,7 @@
   },
   {
     "hash": "00E4BF14EF74315A",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg_hair.wl2?/hair_l_midpart.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 36
   },
   {
@@ -194148,7 +194147,7 @@
   },
   {
     "hash": "00E6299C0D09D74E",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_base/pro_male_regular/geometry/male_reg_arabic_v2.wl2?/male_reg_hands.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 6
   },
   {
@@ -194693,7 +194692,7 @@
   },
   {
     "hash": "00E75DC157662AFC",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/female/volumes_l01/shirts/geometry/fem_reg_shirts.wl2?/tshirt_crewneck_loosefit.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -198088,7 +198087,7 @@
   },
   {
     "hash": "00EF5F062A317518",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/female/volumes_l01/shoes/geometry/fem_reg_shoes_heels_01.wl2?/legs_heels_full_shoe.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -200493,7 +200492,7 @@
   },
   {
     "hash": "00F4F268D5034347",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/llama/modern_winery_fermentingroom_kit_a.wl2?/modern_int_ceiling_publicarea_a.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -200833,7 +200832,7 @@
   },
   {
     "hash": "00F5AF857375E72B",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg.wl2?/legs_heels_ankles_shoe.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 4
   },
   {
@@ -204848,7 +204847,7 @@
   },
   {
     "hash": "00FEA4303CB4E1CE",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/scientist_01/geometry/male_biolab_scientist_01.wl2?/clothing.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 14
   },
   {
@@ -205383,7 +205382,7 @@
   },
   {
     "hash": "00FFE0BED93A3BA7",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/civilians/marrakesh/female/femaleprotester_02/geometry/fem_reg_protester_02.wl2?/feet_part.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -205778,7 +205777,7 @@
   },
   {
     "hash": "007EC5C9C491F58F",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/hokkaido/handyman/geometry/male_reg_handyman.wl2?/sign.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -205798,7 +205797,7 @@
   },
   {
     "hash": "005CAB452C64CEFE",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/hokkaido/doctor/geometry/fem_heels_doctor01.wl2?/sign.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -205828,7 +205827,7 @@
   },
   {
     "hash": "00CD1BA98E083049",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/resort_chef_02/geometry/male_reg_resort_chef_02.wl2?/sign.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -205878,7 +205877,7 @@
   },
   {
     "hash": "00957D27D863E153",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/flykiller_a.wl2?/flykiller_c.prim].pc_prim",
     "gameFlags": 2
   },
   {
@@ -205958,7 +205957,7 @@
   },
   {
     "hash": "005A6E1D4C3A07B9",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/resort_staff/male/geometry/male_reg_resort_staff.wl2?/sign.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -205978,7 +205977,7 @@
   },
   {
     "hash": "008DE9AC75F0ED17",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/resort_staff/female/geometry/fem_reg_resort_staff.wl2?/sign.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -206008,7 +206007,7 @@
   },
   {
     "hash": "00DC578F9F274225",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/guards/hokkaido/resort_security/geometry/male_reg_resort_security.wl2?/sign.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -206083,7 +206082,7 @@
   },
   {
     "hash": "000E3702D4E26A63",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/hokkaido/surgeon/geometry/female_reg_surgeon_01.wl2?/sign.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -206228,7 +206227,7 @@
   },
   {
     "hash": "005B33A93F4C8065",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/resort_chef_01/geometry/male_reg_resort_chef_01.wl2?/sign.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -206328,7 +206327,7 @@
   },
   {
     "hash": "006195EA9D93CF91",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/hokkaido/doctor/geometry/male_reg_doctor.wl2?/sign.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -206398,7 +206397,7 @@
   },
   {
     "hash": "004D8F619CDB6F34",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_genericparts/female/formal_01/geometry/fem_reg_formal_dress_02.wl2?/body_02.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 16
   },
   {
@@ -213368,7 +213367,7 @@
   },
   {
     "hash": "00529837A929C060",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/evergreen/geometry/male_reg_assets.wl2?/tshirt_cut_jacket.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 8
   },
   {
@@ -215423,7 +215422,7 @@
   },
   {
     "hash": "00E17635CD9FBC77",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/crowd/female/formal/geometry/fem_reg_crowd_heels_heads_v2_ref.wl2?/head03.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -215933,7 +215932,7 @@
   },
   {
     "hash": "00CBFB529A1CED71",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/crowd/female/formal/geometry/fem_reg_crowd_heels_heads_v2_ref.wl2?/head.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -216223,7 +216222,7 @@
   },
   {
     "hash": "005C5FE68533E5FF",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/civilians/marrakesh/female/female_civilian_04/female_reg_femalecrowd_04.wl2?/skirt_pants.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -216388,7 +216387,7 @@
   },
   {
     "hash": "00F254A93C1436D4",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_base/pro_fem_regular/geometry/fem_reg_flat_feet_v2.wl2?/fem_reg_neck.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -216453,7 +216452,7 @@
   },
   {
     "hash": "00FC7A2CFA27D775",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_genericparts/female/formal_01/geometry/female_reg_formal_03.wl2?/shirt_jacket.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 2
   },
   {
@@ -217603,7 +217602,7 @@
   },
   {
     "hash": "006DB74C7B4F156D",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/hero/agent47/geometry/male_reg_agent47_tutorial_a.wl2?/gloves_bloodmoney.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 10
   },
   {
@@ -217773,7 +217772,7 @@
   },
   {
     "hash": "00D727AD64D5A342",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/architecture/doors/doors_italy_arched_a.wl2?/appartmentdoor_interior_a_normal.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -217798,7 +217797,7 @@
   },
   {
     "hash": "0095C4622F8B6AC6",
-    "path": "",
+    "path": "[assembly:/_pro/_test/marcinkd/geometry/small_trolley_movie_set.wl2?/movie_set_rack_el_a_07.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -217843,7 +217842,7 @@
   },
   {
     "hash": "00AE911EAFB6383C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_building_d_interior_b_3.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -217868,7 +217867,7 @@
   },
   {
     "hash": "00C45AE4A55C3BFE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/terrain_a.wl2?/water_07.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -217878,7 +217877,7 @@
   },
   {
     "hash": "00E4B468D8CDA24E",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/mansionstaff_01/geometry/malereg_mansionstaff.wl2?/full_body.weightedprim].pc_weightedprim",
     "gameFlags": 128
   },
   {
@@ -217908,7 +217907,7 @@
   },
   {
     "hash": "0060DE85E90151BF",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/gameplay/activators/winch_electric_a.wl2?/winch_electric_mount.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -217923,7 +217922,7 @@
   },
   {
     "hash": "008E506804F26732",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/individuals/paris/sheikh/geometry/malereg_sheikh.wl2?/head_47.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 128
   },
   {
@@ -218048,7 +218047,7 @@
   },
   {
     "hash": "00A65AFD10FA7905",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/hifi_retro_a.wl2?/hifi_retro_a_speaker_a_00.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218078,7 +218077,7 @@
   },
   {
     "hash": "008A87E4E161DA23",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_toilet_corridor_a.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218098,7 +218097,7 @@
   },
   {
     "hash": "00E6231E1F07402B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/church_a.wl2?/cemetery_mausoleum_a_interior.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218113,7 +218112,7 @@
   },
   {
     "hash": "003EBB25A16F7107",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/eventscrew_01/geometry/malereg_crew_fashionshow.wl2?/head_47.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 128
   },
   {
@@ -218133,7 +218132,7 @@
   },
   {
     "hash": "00ED98929887C93B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_arched_b_inside_v1.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218298,7 +218297,7 @@
   },
   {
     "hash": "00680B7DA28B4FDD",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/guards/globalsecurity_01/geometry/malereg_globalsecurity.wl2?/head_47.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 128
   },
   {
@@ -218433,7 +218432,7 @@
   },
   {
     "hash": "00FE60AC5133618F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/utensils/kitchen_utensils_b.wl2?/glass_wine_b_empty_00.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218453,7 +218452,7 @@
   },
   {
     "hash": "00B92C0837146330",
-    "path": "",
+    "path": "[assembly:/_pro/_test/marcinkd/geometry/small_trolley_movie_set.wl2?/movie_set_small_trolley_hanger.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218463,7 +218462,7 @@
   },
   {
     "hash": "003D2356D7AA2D16",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_650cm_a_inside_v1.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218478,7 +218477,7 @@
   },
   {
     "hash": "00AEC0671292CEA5",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_cafe_ground_a.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218528,7 +218527,7 @@
   },
   {
     "hash": "00E13DB07584913A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_building_d_interior_b_2.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218648,7 +218647,7 @@
   },
   {
     "hash": "009855FA07AA8C1F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_corner_a_inside_access_v1.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218743,7 +218742,7 @@
   },
   {
     "hash": "002527D13BF106F9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_building_b_basement_a.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218783,7 +218782,7 @@
   },
   {
     "hash": "00BA6AC5CF9D6AE0",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_corner_a_v1.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218843,7 +218842,7 @@
   },
   {
     "hash": "0067E169B5401224",
-    "path": "",
+    "path": "[assembly:/_pro/_test/marcinkd/geometry/small_trolley_movie_set.wl2?/movie_set_sticker_tag_1m.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218853,7 +218852,7 @@
   },
   {
     "hash": "005E5189F36E2AA9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/utensils/kitchen_utensils_b.wl2?/glass_wine_b_00.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218913,7 +218912,7 @@
   },
   {
     "hash": "008EFFF405670BA0",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/church_a.wl2?/cemetery_shed_a.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -218938,7 +218937,7 @@
   },
   {
     "hash": "008099EEA6B497EC",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/individuals/paris/vampiremagician/geometry/malereg_vampiremagician_01.wl2?/head_althero.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 128
   },
   {
@@ -218958,7 +218957,7 @@
   },
   {
     "hash": "005365FA9CFF5129",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/utilityworkers_02/geometry/male_regular_utilityworkers_02_rigging.wl2?/collar_tshirt.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 128
   },
   {
@@ -219013,7 +219012,7 @@
   },
   {
     "hash": "004492A209A07C98",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_500cm_a_inside_access_v1.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219083,7 +219082,7 @@
   },
   {
     "hash": "00813AFC8116C98E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_500cm_a_v1.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219113,7 +219112,7 @@
   },
   {
     "hash": "00B45A26A5B7E419",
-    "path": "",
+    "path": "[assembly:/_pro/_test/marcinkd/geometry/small_trolley_movie_set.wl2?/movie_set_tripod_01.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219133,7 +219132,7 @@
   },
   {
     "hash": "0062B3ABA56A9C97",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/utilityworkers_02/geometry/male_regular_utilityworkers_02_rigging.wl2?/collar_shirt.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 128
   },
   {
@@ -219183,7 +219182,7 @@
   },
   {
     "hash": "00BBEB0F32EC8504",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_arched_a_inside_v1.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219208,7 +219207,7 @@
   },
   {
     "hash": "000D53A2E1E93AF8",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_toilet_a.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219263,7 +219262,7 @@
   },
   {
     "hash": "00AB7B25E0B37033",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_arched_a_v1.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219313,12 +219312,12 @@
   },
   {
     "hash": "00754F884A3603AE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_building_bridge_a.prim].pc_prim",
     "gameFlags": 128
   },
   {
     "hash": "00A06B5FC8774F2A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_arched_b_v1.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219343,7 +219342,7 @@
   },
   {
     "hash": "0045D5671AC3F7FF",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/terrain_churchsquare_a.wl2?/water_00.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219398,7 +219397,7 @@
   },
   {
     "hash": "00DDE9ABE304EE68",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_arched_a_inside_access_v1.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219408,7 +219407,7 @@
   },
   {
     "hash": "00ED7434DF729EB1",
-    "path": "",
+    "path": "[assembly:/_pro/_test/marcinkd/geometry/small_trolley_movie_set.wl2?/movie_set_roadcase_b_02.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219428,12 +219427,12 @@
   },
   {
     "hash": "0048E76C538A22B9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/architecture/doors/doors_italy_arched_a.wl2?/appartmentdoor_interior_a_frame.prim].pc_prim",
     "gameFlags": 128
   },
   {
     "hash": "00FFA6DAE67E3E76",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_tower_interior_a.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219478,12 +219477,12 @@
   },
   {
     "hash": "00389A1D7C6682E0",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/mansion_a.wl2?/mansion_infinitypool_water.prim].pc_prim",
     "gameFlags": 128
   },
   {
     "hash": "0081D2762B9E0893",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/utensils/kitchen_utensils_b.wl2?/glass_wine_a_00.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219513,7 +219512,7 @@
   },
   {
     "hash": "00423CDB69548383",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/terrain_a.wl2?/water_08.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219608,7 +219607,7 @@
   },
   {
     "hash": "002EAF4A13DDB21E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/gameplay/activators/winch_electric_a.wl2?/winch_electric_a.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219633,7 +219632,7 @@
   },
   {
     "hash": "00B516F5EDDDBF91",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/guards/globalsecurity_01/geometry/malereg_globalsecurity.wl2?/head_althero.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 128
   },
   {
@@ -219768,7 +219767,7 @@
   },
   {
     "hash": "00538DA42B0AE001",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_building_b_interior_c_toilet.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219843,7 +219842,7 @@
   },
   {
     "hash": "00AEEDE525FA7A44",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/church_a.wl2?/cemetery_shed_a_interior.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219853,7 +219852,7 @@
   },
   {
     "hash": "003A78A5E3B07D0C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/terrain_churchsquare_a.wl2?/pier_wooden_a.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219968,7 +219967,7 @@
   },
   {
     "hash": "00234ED9AB856CE4",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/church_a.wl2?/cemetery_mausoleum_a.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -219978,7 +219977,7 @@
   },
   {
     "hash": "00FC18F206BFB79A",
-    "path": "",
+    "path": "[assembly:/_pro/_test/wenhao/geometry/blocks/building_blocks.wl2?/blockup_wall_low_2m_00.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -220023,7 +220022,7 @@
   },
   {
     "hash": "00F933A5047484AA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_corner_b_v1.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -220203,7 +220202,7 @@
   },
   {
     "hash": "00E0EC2C8B5CDB35",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/individuals/paris/sheikh/geometry/malereg_sheikh.wl2?/head_althero.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 128
   },
   {
@@ -220348,7 +220347,7 @@
   },
   {
     "hash": "0087AEC2A987F589",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/utilityworkers_02/geometry/male_regular_utilityworkers_02_rigging.wl2?/head_47.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 128
   },
   {
@@ -220388,7 +220387,7 @@
   },
   {
     "hash": "000B41925BED8D00",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_500cm_a_inside_v1.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -220408,7 +220407,7 @@
   },
   {
     "hash": "00B550B32AA5C173",
-    "path": "",
+    "path": "[assembly:/_pro/_test/marcinkd/geometry/small_trolley_movie_set.wl2?/movie_set_roadcase_e_02.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -220433,7 +220432,7 @@
   },
   {
     "hash": "0050B1393DCD8725",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_building_d_interior_a_2.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -220463,7 +220462,7 @@
   },
   {
     "hash": "00B7755C7FB47A11",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/paintings/painting_church_a.wl2?/painting_church_maria_small_a.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -220488,7 +220487,7 @@
   },
   {
     "hash": "00B2708C37C30154",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/architecture/railing/railing_italy_church_a.wl2?/railing_italy_church_corner_a_00.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -220503,7 +220502,7 @@
   },
   {
     "hash": "005B3FFF4AF96CE9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/pier_area_a.wl2?/pier_area_cave_connection_a.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -220588,7 +220587,7 @@
   },
   {
     "hash": "00E02F863BD0E850",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/townhouses_shops_a.wl2?/townhouse_shop_650cm_a_v1.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -220598,7 +220597,7 @@
   },
   {
     "hash": "009F518EA79F6987",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/hifi_retro_a.wl2?/hifi_retro_a_tuner_a_00.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -220653,7 +220652,7 @@
   },
   {
     "hash": "007CD2A7EB087AB0",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/ruins_a.wl2?/ruins_island_a.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -220833,7 +220832,7 @@
   },
   {
     "hash": "007C70F768957EBF",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_building_d_interior_a_3.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -220883,7 +220882,7 @@
   },
   {
     "hash": "00FF16595DC450EC",
-    "path": "",
+    "path": "[assembly:/_pro/_test/marcinkd/geometry/small_trolley_movie_set.wl2?/movie_set_rack_el_a_04.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -220908,7 +220907,7 @@
   },
   {
     "hash": "00169D6821879A63",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/utensils/kitchen_utensils_b.wl2?/glass_wine_a_empty_00.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -220928,7 +220927,7 @@
   },
   {
     "hash": "002B73D25030329D",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/stylists_01/geometry/malereg_stylist.wl2?/head_47.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 128
   },
   {
@@ -220978,7 +220977,7 @@
   },
   {
     "hash": "000CB8459E631319",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/hifi_retro_a.wl2?/hifi_retro_a_speaker_b_00.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -221008,7 +221007,7 @@
   },
   {
     "hash": "00B41E029521CC22",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/workers/mansionstaff_01/geometry/malereg_mansionstaff.wl2?/clothes.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 128
   },
   {
@@ -221018,7 +221017,7 @@
   },
   {
     "hash": "0096FEC2AACDAB13",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/architecture/doors/doors_italy_normal_glass_a.wl2?/doubledoorbig_arched_glass_a_frame.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -221108,12 +221107,12 @@
   },
   {
     "hash": "000283087BB0025F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/town_square_buildings_a.wl2?/town_square_tower_exterior_a.prim].pc_prim",
     "gameFlags": 128
   },
   {
     "hash": "0020C5D5ECA34951",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/hero/agent47/geometry/agent47_vs_dec2014.wl2?/full_char.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 128
   },
   {
@@ -221138,7 +221137,7 @@
   },
   {
     "hash": "004351A44C6008C7",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/terrain_churchsquare_a.wl2?/water_01.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -221213,7 +221212,7 @@
   },
   {
     "hash": "00FE028E0EC24984",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/individuals/paris/vampiremagician/geometry/malereg_vampiremagician_01.wl2?/head_47.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 128
   },
   {
@@ -221378,7 +221377,7 @@
   },
   {
     "hash": "00BF0E7224B851FA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/coastal_town_italy/ruins_a.wl2?/ruins_loophole_a_00.prim].pc_prim",
     "gameFlags": 128
   },
   {
@@ -222393,7 +222392,7 @@
   },
   {
     "hash": "00820737E4528C9C",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/geometry/male_reg.wl2?/feet.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 8
   },
   {
@@ -224358,7 +224357,7 @@
   },
   {
     "hash": "003DDE088A14F352",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/individuals/bulldog/rebeccacarlisle/geometry/rebeccacarlisle.wl2?/belt.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 8
   },
   {
@@ -224488,7 +224487,7 @@
   },
   {
     "hash": "00B7A951B550F917",
-    "path": "",
+    "path": "[assembly:/geometry/collections/props/l03_toys_a.wl2?/rubberduck_a.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -224738,7 +224737,7 @@
   },
   {
     "hash": "008BDFA7A7BBD172",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/male_reg/geometry/male_reg.wl2?/legs_knee_ankle.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 8
   },
   {
@@ -224828,7 +224827,7 @@
   },
   {
     "hash": "00B31E486099299F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/gym/mma_cage_a.wl2?/mma_cage_b.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -224918,7 +224917,7 @@
   },
   {
     "hash": "004859B28E73CBBA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/hifi_speaker_a.wl2?/hifi_speaker_d.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -225023,7 +225022,7 @@
   },
   {
     "hash": "0023D18BD5D85DA8",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/workers_cloth_a.wl2?/idbadge_b_00.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -225238,7 +225237,7 @@
   },
   {
     "hash": "00C0F21535EA39F0",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/guards/globalsecurity_01/geometry/malereg_globalsecurity.wl2?/hoodie.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 8
   },
   {
@@ -225353,7 +225352,7 @@
   },
   {
     "hash": "00B3173B65902B52",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/fem_reg/geometry/fem_reg_legs.wl2?/legs_knee_shoe.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 8
   },
   {
@@ -225513,7 +225512,7 @@
   },
   {
     "hash": "008FE403FFFA3131",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/office_apartment_modern_a.wl2?/wooden_shelf_library_b.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -226343,7 +226342,7 @@
   },
   {
     "hash": "007E65FBA425DEC8",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/containers/crates_wooden_a.wl2?/crate_wooden_1x1x1_lid_shatter_b.linkedprim].pc_linkedprim",
     "gameFlags": 8
   },
   {
@@ -226433,7 +226432,7 @@
   },
   {
     "hash": "00120C12FFE145C1",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/accessories/earwear/geometry/earwear_prim.wl2?/earpiece.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -226493,7 +226492,7 @@
   },
   {
     "hash": "002FF74174E7E7D4",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/hokkaido_alarm_panel_a.wl2?/alarm_panel_a.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -226843,7 +226842,7 @@
   },
   {
     "hash": "00895468C6192001",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/cabletray_tileset_b.wl2?/cabletray_slope_50cm_b.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -226968,7 +226967,7 @@
   },
   {
     "hash": "00DC4531B3155D71",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/sofa_leather_modern_a.wl2?/chair_leather_modern_e.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -227113,7 +227112,7 @@
   },
   {
     "hash": "00085E38CF27EC5B",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/individuals/mumbai/fakemaelstrom/geometry/fake_maelstrom_head.wl2?/beard.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 8
   },
   {
@@ -227173,7 +227172,7 @@
   },
   {
     "hash": "00FA991825B5A16D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/beachhouse_a.wl2?/beachhouse_interior_a_trim_1x040.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -227298,7 +227297,7 @@
   },
   {
     "hash": "0057EE8C548C257D",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/general/geometry/general_hats.wl2?/hat_hippo.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -227418,7 +227417,7 @@
   },
   {
     "hash": "003A81B1C446103C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/alder_a.wl2?/alder_10m_fall_c_remaster.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -227558,7 +227557,7 @@
   },
   {
     "hash": "001FFF5A4B537C97",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/solid_wooden_table_a.wl2?/solid_wooden_table_b.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -227888,7 +227887,7 @@
   },
   {
     "hash": "0002CCB26AB37D6B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/the_ark/terrain/magpie_rocks_set_a.wl2?/rock_sandstone_a_medium_00.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -227908,7 +227907,7 @@
   },
   {
     "hash": "0040916F30AD13FC",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/shirts/geomtery/male_reg_shirts_kurta.wl2?/necklace_goldchain_thick.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 8
   },
   {
@@ -228013,7 +228012,7 @@
   },
   {
     "hash": "0043641C90F9347C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/pipes/pipefish_a.wl2?/pipefish_d20_b.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -228093,7 +228092,7 @@
   },
   {
     "hash": "00DD66DF8867B64D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/equipment/steering_wheel_yacht_a.wl2?/steering_wheel_yacht_b.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -228208,7 +228207,7 @@
   },
   {
     "hash": "00EF6C753A3BFFFD",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/rocks/stalactites_big_a.wl2?/stalactite_big_a.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -228293,7 +228292,7 @@
   },
   {
     "hash": "008215A8045EB373",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/jungle_parasite_a.wl2?/parasite_a_b.prim].pc_prim",
     "gameFlags": 8
   },
   {
@@ -228593,7 +228592,7 @@
   },
   {
     "hash": "00830587D95DEEE5",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/hero/agent47_outfits/agent47_reward_s2elusive/geometry/agent47_reward_s2elusive.wl2?/necklace_goldchain_thick.weightedprim](bodypart).pc_weightedprim",
     "gameFlags": 8
   },
   {
@@ -228668,7 +228667,7 @@
   },
   {
     "hash": "0022EEEBEEB0E194",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/farm_props/fruit_crate_a_temp.wl2?/fruit_crate_f.prim].pc_prim",
     "gameFlags": 8
   },
   {

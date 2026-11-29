@@ -30751,7 +30751,7 @@
   },
   {
     "hash": "0013AC0E6F8737D3",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/assets/_apparel/male/accessories/geometry/male_reg_hats.wl2?/hat_bucket.prim].entitytype,[modules:/zclothcustommeshentity.class].entitytype).pc_entitytype",
     "gameFlags": 32
   },
   {
@@ -37226,7 +37226,7 @@
   },
   {
     "hash": "004179DEF751FF6E",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/assets/_apparel/male/accessories/geometry/male_reg_waistacc.wl2?/gloves_gardening.prim].entitytype,[modules:/zclothcustommeshentity.class].entitytype).pc_entitytype",
     "gameFlags": 32
   },
   {
@@ -38991,7 +38991,7 @@
   },
   {
     "hash": "004DE352F1B7969B",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/assets/_apparel/male/accessories/geometry/male_reg_waistacc.wl2?/pouch_tools_tongs.prim].entitytype,[modules:/zclothcustommeshentity.class].entitytype).pc_entitytype",
     "gameFlags": 32
   },
   {
@@ -39051,7 +39051,7 @@
   },
   {
     "hash": "004E51560F547799",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/assets/_apparel/male/accessories/geometry/male_reg_waistacc.wl2?/pouch_tools_shovel.prim].entitytype,[modules:/zclothcustommeshentity.class].entitytype).pc_entitytype",
     "gameFlags": 32
   },
   {
@@ -59696,7 +59696,7 @@
   },
   {
     "hash": "00DEA393EE95BE90",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/decorative/party_balloons_a.wl2?/party_garland_double_a.prim].entitytype,[modules:/zclothcustommeshentity.class].entitytype).pc_entitytype",
     "gameFlags": 4
   },
   {
@@ -64816,7 +64816,7 @@
   },
   {
     "hash": "0085121F33473D9C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/levels/the facility/module_dockside_buildings_b.wl2?/facility_dockside_warehouse_a.prim].entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -64926,7 +64926,7 @@
   },
   {
     "hash": "001CD14A7F298B23",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/architecture/doors/door_old_basement_a.wl2?/door_old_basement_a.prim].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -64961,7 +64961,7 @@
   },
   {
     "hash": "00945EB4E7C60F7C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/toilets/sink_shelf_long_a.wl2?/rising_water_sink_shelf_long_a.prim].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -64991,7 +64991,7 @@
   },
   {
     "hash": "00B6802C340C1B2C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/toilets/sink_wall_classical_b.wl2?/rising_water_sink_wall_classical_b.prim].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -67661,17 +67661,17 @@
   },
   {
     "hash": "0008D51169BAD63D",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/pedestal_bath_sink_a.wl2?/rising_water_pedestal_bath_sink_a.prim].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
     "hash": "00B4E074FD86FA12",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/toilets/sink_wall_simple_a.wl2?/rising_water_sink_wall_simple_a.prim].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
     "hash": "0038C03C0E7CD190",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/table_bathroom_double_sink_a.wl2?/rising_water_table_bathroom_double_sink_a.prim].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -67681,12 +67681,12 @@
   },
   {
     "hash": "001D18038DAF690D",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/table_kitchen_wood_sink_a.wl2?/rising_water_table_kitchen_wood_sink_a.prim].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
     "hash": "00FA509E6EE96AF5",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/desk_sink_observatory_a_overflow.wl2?/rising_water_desk_sink_observatory_a.prim].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -68121,7 +68121,7 @@
   },
   {
     "hash": "005217B31565C08B",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/gameplay/activators/winch_electric_a.wl2?/winch_electric_a_spool.prim].entitytype,[modules:/game.physics.moduleinfo?zmassimpulselistenerentity.class].entitytype).pc_entitytype",
     "gameFlags": 128
   },
   {
@@ -68461,7 +68461,7 @@
   },
   {
     "hash": "00645AC603BF1945",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/architecture/railing/railing_italy_church_a.wl2?/railing_italy_church_corner_a_00.prim].entitytype,[modules:/game.ui.moduleinfo?zworldmapmarkerentity.class].entitytype).pc_entitytype",
     "gameFlags": 128
   },
   {
@@ -69026,7 +69026,7 @@
   },
   {
     "hash": "00F586DB6BC2EBBF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/tablecloth_diner_a.wl2?/tablecloth_diner_a.prim].entitytype,[modules:/zclothcustommeshentity.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69401,12 +69401,12 @@
   },
   {
     "hash": "003314F6BCE803FE",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/items/templates/ica/device_ica_keycard_hacker_a.template?/itemart_device_keycard_hacker_filur_a.entitytemplate].entitytype,[modules:/zvisibilitysaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "006FC3127D005DCA",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/items/geometry/gadget/detonator_remote_a.wl2?/remote_detonator_a.prim].entitytype,[modules:/zglowinheritentity.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69421,7 +69421,7 @@
   },
   {
     "hash": "00080F85BDE3B431",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zentity.class].entitytype,[modules:/znavmeshexportcontrolaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69431,12 +69431,12 @@
   },
   {
     "hash": "009547297134BCAD",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/foliage/filur_herb_a.wl2?/filur_herb_a_red.prim].entitytype,[modules:/zgeomscalesaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00008AC1ACF220AC",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/kits/castle/mansion_a.template?/a_int_wall_2x7_hiddendoor_a_door.entitytemplate].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69446,7 +69446,7 @@
   },
   {
     "hash": "0030C53B906D9323",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/foliage/filur_herb_a.wl2?/filur_herb_a_green.prim].entitytype,[modules:/zgeomscalesaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69476,7 +69476,7 @@
   },
   {
     "hash": "0042BFAFEE94DCB3",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/levels/coastal_town_italy/laboratory_a.template?/in_laboratory_securityroom_a_filur.entitytemplate].entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69491,7 +69491,7 @@
   },
   {
     "hash": "00D4068070964C69",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/levels/coastal_town_italy/laboratory_a.template?/ext_laboratory_securityroom_a_filur.entitytemplate].entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69551,7 +69551,7 @@
   },
   {
     "hash": "003979FEB496937C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].entitytype,[modules:/zvisibilitysaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69561,7 +69561,7 @@
   },
   {
     "hash": "0094F58DC492E8FF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/props/electronics/computers_a.template?/laptop_a_00.entitytemplate].entitytype,[modules:/zvisibilitysaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69581,7 +69581,7 @@
   },
   {
     "hash": "00A87CF4A26A6674",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/foliage/filur_herb_a.wl2?/filur_herb_a_blue.prim].entitytype,[modules:/zgeomscalesaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69701,7 +69701,7 @@
   },
   {
     "hash": "00685A3097291E86",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/props/furniture/beachhouse_furniture_a.template?/wooden_cupboard_b_pomada.entitytemplate].entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69741,7 +69741,7 @@
   },
   {
     "hash": "006DAAF16E9549A1",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/props/hospital/hospital_props_a.template?/hospital_powersource_a.entitytemplate].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69751,7 +69751,7 @@
   },
   {
     "hash": "001FB2F6332E0163",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/props/furniture/beachhouse_furniture_a.template?/wooden_cupboard_a_pomada.entitytemplate].entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69771,7 +69771,7 @@
   },
   {
     "hash": "0028C8DC2F11C071",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/architecture/doors/door_laboratory_airlock_a.wl2?/door_laboratory_airlock_frame_a_00.prim].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69821,7 +69821,7 @@
   },
   {
     "hash": "00247F6342843E48",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/architecture/doors/door_laboratory_airlock_a.wl2?/door_laboratory_airlock_door_b_00.prim].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69831,12 +69831,12 @@
   },
   {
     "hash": "00F312DD0C3F6ECD",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/architecture/doors/door_laboratory_airlock_a.wl2?/door_laboratory_airlock_door_a_00.prim].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0042D0AF7B7381D9",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zspatialentity.class].entitytype,[modules:/zspatialreferenceaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69866,7 +69866,7 @@
   },
   {
     "hash": "0066E85CAA5C9EE8",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zstaticdecalcontrollerentity.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69891,17 +69891,17 @@
   },
   {
     "hash": "00FC6F867F3814FF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/kits/maldives_server_bunker/maldives_server_bunker.template?/stingray_bunker_floor_border_corner_b.entitytemplate].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00F6FAF00FC7894B",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zvoxelspaceagentaspect.class].entitytype,[modules:/zvoxelspacequadcoptermpclocomotion.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00FB2CDDE8B8A872",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/accessories/inflatable_crocodile_a.wl2?/inflatable_crocodile_a001.prim].entitytype,[modules:/zclothcustommeshentity.class].entitytype,[modules:/zdisablecameracollisionaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69926,7 +69926,7 @@
   },
   {
     "hash": "00382B813706C297",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/accessories/beach_ball_a.wl2?/beach_ball_a.prim].entitytype,[modules:/zdisablecameracollisionaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69961,22 +69961,22 @@
   },
   {
     "hash": "00F2C5D5FC2952A2",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zdebuggizmoentity.class].entitytype,[modules:/zspatialreferenceaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "002D4837B1DC8AC1",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zspatialentity.class].entitytype,[modules:/zvoxelspacepoientity.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0060FDE482284B7A",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/harbour_props/boat_speedboat_c.wl2?/boat_speedboat_c_medium_00.prim].entitytype,[modules:/zfloatingobjectplaneaspect.class].entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00DB32D956BAD72B",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/harbour_props/boat_speedboat_c.wl2?/boat_speedboat_c_big_00.prim].entitytype,[modules:/zfloatingobjectplaneaspect.class].entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69986,7 +69986,7 @@
   },
   {
     "hash": "00DD0F7722B98872",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/design/logic/valuevector3.template?/valuevector3_basic.entitytemplate].entitytype,[modules:/zvaluevector3saveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70011,7 +70011,7 @@
   },
   {
     "hash": "004DB8A937838D86",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/design/templates/camera/pictureinpicture.template?/pip_camera_custom_event.entitytemplate].entitytype,[modules:/zactorboneattachaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70036,12 +70036,12 @@
   },
   {
     "hash": "005236487539026B",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zspatialproxyentity.class].entitytype,[modules:/zspatialproxysaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00E0ECEBED7ABBA8",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/harbour_props/boat_speedboat_c.wl2?/boat_speedboat_c_small_00.prim].entitytype,[modules:/zfloatingobjectplaneaspect.class].entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70121,7 +70121,7 @@
   },
   {
     "hash": "009DB65B24D17D2A",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zvoxelspaceentity.class].entitytype,[modules:/zvoxelspaceobstaclelisteneraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70131,12 +70131,12 @@
   },
   {
     "hash": "001A0357D88DC4B8",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/props/street_props/street_props_miami_a.template?/flag_stand_b.entitytemplate].entitytype,[modules:/zdisablecameracollisionaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00FE81DC29DD1FF9",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/harbour_props/miami_boat_vice_a.wl2?/miami_boat_vice_a.prim].entitytype,[modules:/zfloatingobjectplaneaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70151,7 +70151,7 @@
   },
   {
     "hash": "006DD45F4E982332",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/design/setpieces/setpiece_s3_camera_features.template?/camera_intel_object.entitytemplate].entitytype,[modules:/zactorboneattachaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70181,7 +70181,7 @@
   },
   {
     "hash": "003D8D3C09008D2A",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/_sourcefiles/outfit.template?/outfit_base.entitytemplate].entitytype,[modules:/zclothcollidergroupaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70216,12 +70216,12 @@
   },
   {
     "hash": "006B5F8BBD1307DF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/props/food/vegetables_a.template?/pear_a_00.entitytemplate].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00A0D5E10FC0520A",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/playercamerafocuscondition.entitytemplate].entitytype,[modules:/zactorboneattachaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70246,7 +70246,7 @@
   },
   {
     "hash": "0066621FB93069A1",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/assets/_apparel/general/geometry/general_hats.wl2?/hat_hippo.prim].entitytype,[modules:/zglowinheritlinkedproxyaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70261,12 +70261,12 @@
   },
   {
     "hash": "0027F96329C0E9DF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/cinematics/h3_props/template/tables.template?/microphone_adjustable_a.entitytemplate].entitytype,[modules:/zdisablevrheadcollisionaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00EC9C1788834167",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/marrakesh/char_marrakesh_unique.template?/outfit_claushugostrandberg_actor_v0.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70341,7 +70341,7 @@
   },
   {
     "hash": "0072C58616C440BC",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/geometry/blockup/blockup_system.wl2?/blockup_cube_1x1x1m_00.prim].entitytype,[modules:/zhm5collisionlayerentity.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70361,7 +70361,7 @@
   },
   {
     "hash": "006926B3FDB3A370",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/props/electronics/electronics_video_a.template?/vhs_tape_a_00.entitytemplate].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70456,12 +70456,12 @@
   },
   {
     "hash": "004EB2EB6C8983BE",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/props/electronics/electronics_sound_a.template?/tv_camera_c_feet.entitytemplate].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0091A296BB491296",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/templates/physics/rigidbodyprimitives.template?/capsulerigidbody.entitytemplate].entitytype,[modules:/zthrowtargetgeneric.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70491,7 +70491,7 @@
   },
   {
     "hash": "006E0891388598E7",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/bangkok/char_bangkok_unique.template?/outfit_jordancross_actor_v0.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70531,7 +70531,7 @@
   },
   {
     "hash": "00360764A28098C0",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_heroa_v0.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect.entitytemplate].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70541,7 +70541,7 @@
   },
   {
     "hash": "00843BC891CA8AEA",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/assets/_apparel/male/accessories/geometry/male_reg_waistacc.wl2?/id_badge_large.prim].entitytype,[modules:/zglowinheritlinkedproxyaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70581,7 +70581,7 @@
   },
   {
     "hash": "009B071811575413",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/templates/physics/rigidbodyprimitives.template?/sphererigidbody.entitytemplate].entitytype,[modules:/zthrowtargetgeneric.class].entitytype,[modules:/zhm5collisionlayerentity.class].entitytype,[modules:/zdisablecameracollisionaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70601,7 +70601,7 @@
   },
   {
     "hash": "00CB8110F5C774B9",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/kits/apartment/shamrock_a.template?/shamrock_interior_a_glass_4x4_mirror_bright_bp.entitytemplate].entitytype,[modules:/zblurbufferentity.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70711,7 +70711,7 @@
   },
   {
     "hash": "0024899298F6B786",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/foliage/alder_a.wl2?/alder_10m_summer_c_dugong.prim].entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70726,12 +70726,12 @@
   },
   {
     "hash": "008B5790385F4DE0",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/charset_dugong_grog_bawma_m.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect.entitytemplate].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "008AD6B824DBBCD8",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/_part_library/male_apparel/male_apparel_wristwear_prim.template?/watch_gold_thinrim.entitytemplate].entitytype,[modules:/zglowinheritlinkedproxyaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70811,12 +70811,12 @@
   },
   {
     "hash": "00D1C7B39E3B13B4",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/assets/_apparel/male/accessories/geometry/male_reg_wristacc.wl2?/acc_bracelet_leather_thin_gold.prim].entitytype,[modules:/zglowinheritlinkedproxyaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0001261AB952CD12",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/props/wires/chandelier_chains.template?/chandelier_chain_a.entitytemplate].entitytype,[modules:/zvisibilitysaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70866,7 +70866,7 @@
   },
   {
     "hash": "00D0C6F321938C12",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/effects/templates/smoke/fx_steam.template?/fx_e_steam_00.entitytemplate].entitytype,[modules:/zdontdrawinmaincameraaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70906,7 +70906,7 @@
   },
   {
     "hash": "0038CCA228DA66C6",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/foliage/vegetation_tropical_island_a.template?/palm_i_tropical.entitytemplate].entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70951,7 +70951,7 @@
   },
   {
     "hash": "00F400B05E01ADA1",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/assets/_apparel/accessories/earwear/geometry/earwear_prim.wl2?/earring_hoop_big.prim].entitytype,[modules:/zglowinheritlinkedproxyaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70961,7 +70961,7 @@
   },
   {
     "hash": "00BE4E9B90AE9B02",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/assets/_apparel/male/accessories/geometry/male_reg_watches.wl2?/male_reg_watch_02.prim].entitytype,[modules:/zglowinheritlinkedproxyaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70971,7 +70971,7 @@
   },
   {
     "hash": "00A66D4DCD6A8FEA",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_hand_right.prim].entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70991,7 +70991,7 @@
   },
   {
     "hash": "00C9DD0A4831BF4C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/_part_library/male_apparel/male_apparel_wristwear_prim.template?/bracelet_leather_thin_gold.entitytemplate].entitytype,[modules:/zglowinheritlinkedproxyaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -71011,12 +71011,12 @@
   },
   {
     "hash": "009CE2A37536985E",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/assets/_apparel/male/accessories/geometry/male_reg_watches.wl2?/agent47_sheep_watch.prim].entitytype,[modules:/zglowinheritlinkedproxyaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00FC829FD16777AA",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/_part_library/male_apparel/male_apparel_fingerwear_prim.template?/ring_robertknox.entitytemplate].entitytype,[modules:/zglowinheritlinkedproxyaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -71031,7 +71031,7 @@
   },
   {
     "hash": "003B0FADC27AF98E",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/foliage/jungle_groundplant_f.wl2?/jungle_groundplant_f_e.prim].entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -71106,7 +71106,7 @@
   },
   {
     "hash": "004998C38A6C3393",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/foliage/alder_a.wl2?/alder_10m_fall_c_remaster.prim].entitytype,[modules:/zshadowlodaspect.class].entitytype,[modules:/zdepthprepassentity.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -71136,7 +71136,7 @@
   },
   {
     "hash": "00BCDA1BA527D2B4",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/assets/_apparel/male/accessories/geometry/male_reg_wristacc.wl2?/acc_bracelet_metal_rings.prim].entitytype,[modules:/zglowinheritlinkedproxyaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   }
 ]
