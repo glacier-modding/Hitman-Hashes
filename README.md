@@ -1,12 +1,12 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-90.68%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-90.69%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-21/71-blue.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.31%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.63%25-green.svg)
-![H3 Badge](https://img.shields.io/badge/H3%20Completion-98.62%25-green.svg)
+![H3 Badge](https://img.shields.io/badge/H3%20Completion-98.63%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.29%25-red.svg)
 ![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.56%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-78.24%25-yellow.svg)
@@ -56,7 +56,7 @@
 |LOCR     |10564          |7497         |70.97%            |0    |0.00%          |
 |MATB     |5995           |5893         |98.30%            |17   |0.28%          |
 |MATE     |1152           |1076         |93.40%            |0    |0.00%          |
-|MATI     |19652          |19426        |98.85%            |122  |0.62%          |
+|MATI     |19652          |19487        |99.16%            |162  |0.82%          |
 |MATT     |5994           |5892         |98.30%            |17   |0.28%          |
 |MJBA     |21790          |20165        |92.54%            |0    |0.00%          |
 |MRTN     |2422           |2331         |96.24%            |0    |0.00%          |
