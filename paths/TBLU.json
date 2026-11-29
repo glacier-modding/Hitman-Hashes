@@ -364981,7 +364981,8 @@
   {
     "hash": "006FF5DE9B11BAB4",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_skull_cave_concealer_entrance"
   },
   {
     "hash": "001DD2AF9B23DE03",
@@ -364991,12 +364992,14 @@
   {
     "hash": "0029F5D383A80557",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_mr_stand_lean_shoulder_right_smoke_wall"
   },
   {
     "hash": "006C65B1A30670D7",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "003FDD835F8CE66C",
@@ -365006,12 +365009,14 @@
   {
     "hash": "00A68E8959903AE5",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_bawma_m_actor_v0"
   },
   {
     "hash": "00F6E4462DD5B3E9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_hips_sitandactivate"
   },
   {
     "hash": "00258C154980B107",
@@ -365021,42 +365026,50 @@
   {
     "hash": "005996BCD2B11164",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_cannonballdispenser"
   },
   {
     "hash": "004DFBD23D3EE411",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_grog_fr_stand_crying"
   },
   {
     "hash": "008EA38B0E9F57AC",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v13"
   },
   {
     "hash": "0031382137391B58",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "climbable_vine_b_base"
   },
   {
     "hash": "00944C83EDD3DBF4",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_heroa_v3"
   },
   {
     "hash": "004F593A9015DB69",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00D7BD9A54361C1C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v1"
   },
   {
     "hash": "007842B39CDCED0F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_ghost"
   },
   {
     "hash": "002EFA1B89C05C00",
@@ -365066,67 +365079,80 @@
   {
     "hash": "00EADA82FD5D3147",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v0"
   },
   {
     "hash": "0005960968F5E97C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "0048E2BD2F2D8DF0",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00A95DE8A4BF226B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "rockstar_cosmetic_weightlifting"
   },
   {
     "hash": "00E12EDCEE9595A2",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "0042EF9F4E51A2AD",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_rope_fishing_hook_skull_b"
   },
   {
     "hash": "002FF1F983599A18",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_pathblocker_slum_workshop"
   },
   {
     "hash": "002EC7C84DAC92D5",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "prof_grog_unique_targetrum"
   },
   {
     "hash": "001593125B998C9A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_loadoutcontainer"
   },
   {
     "hash": "007393F6838F5A6D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "rockstar_cosmetic_meditate"
   },
   {
     "hash": "008263A14BD23250",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_actor_v1"
   },
   {
     "hash": "0031B032650A6029",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_suspended_gibbet"
   },
   {
     "hash": "0037FC42E6435832",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "005D841691BC0BB3",
@@ -365136,12 +365162,14 @@
   {
     "hash": "00DF7EA8125863FC",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_voodoodollcraftingstation"
   },
   {
     "hash": "00D03EAA2EFCD74A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_bedmovepillow"
   },
   {
     "hash": "0002C69423719A6D",
@@ -365151,7 +365179,8 @@
   {
     "hash": "008EC9334EBE0E0B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_mr_stand_armsside_basic"
   },
   {
     "hash": "00B175CCAE10A627",
@@ -365161,32 +365190,38 @@
   {
     "hash": "002C219B42464EF9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_nude_v5"
   },
   {
     "hash": "00CC68A3D30D8F09",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "alder_10m_fall_c_remaster"
   },
   {
     "hash": "00C01039FA37ABFD",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_painting"
   },
   {
     "hash": "007D3A027454A14E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "helper_bellini_recursivephysicalityandvisibility"
   },
   {
     "hash": "00EC3543523B0E5B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "vrhelper_interpolationindicator"
   },
   {
     "hash": "0007104DFB155DF7",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_actor_v6"
   },
   {
     "hash": "0021EC0030630CE0",
@@ -365196,12 +365231,14 @@
   {
     "hash": "00C421D62D6AEA51",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "picture_frame_40x40mounted_f"
   },
   {
     "hash": "00A56C30516221EF",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "helper_evergreen_selectableitem_powerchordaguitar"
   },
   {
     "hash": "006D7EFC03244A38",
@@ -365211,7 +365248,8 @@
   {
     "hash": "00F5CA371B1538BC",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "rockstar_cosmetic_colorchangewall_a"
   },
   {
     "hash": "002E5FACFD8613B0",
@@ -365221,7 +365259,8 @@
   {
     "hash": "00C5605522B8389A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "kitchen_stove_old_b_100cm_00_noknob"
   },
   {
     "hash": "0042DBFD460B651B",
@@ -365231,22 +365270,26 @@
   {
     "hash": "005A94A38205C5DF",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "0025E9CB74751885",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "fx_e_soup_splash"
   },
   {
     "hash": "00AAB077FDB639F8",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v3"
   },
   {
     "hash": "00ABF4CE2ED7AB99",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "scene"
   },
   {
     "hash": "007158A24C47EEFE",
@@ -365256,12 +365299,14 @@
   {
     "hash": "00635DE34353E783",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_dugong_grog_unique_brother_m"
   },
   {
     "hash": "00DDB60C699ABE3C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "eventtoken_grog_rum_glass_liquidheight"
   },
   {
     "hash": "00C22C4BF0D7841C",
@@ -365271,22 +365316,26 @@
   {
     "hash": "00EC98C5E4889B36",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00D2FA85A9BEC38D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v5"
   },
   {
     "hash": "00030765C4CEB9AA",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "0096D51E8529B0A9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "accessoryitem_handkerchief_sweat"
   },
   {
     "hash": "004DC199AC271E3D",
@@ -365296,12 +365345,14 @@
   {
     "hash": "006BF7FDB5925F7D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_startingoutfit_agent47_heroa_v0"
   },
   {
     "hash": "0055A3A32D8F3732",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_rum_drinking"
   },
   {
     "hash": "0068EDEEDBBFE514",
@@ -365316,7 +365367,8 @@
   {
     "hash": "00E16D698131FA1B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "007ACDA4BBB470F4",
@@ -365331,37 +365383,44 @@
   {
     "hash": "004E8968F9CF4545",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v2"
   },
   {
     "hash": "00CCBB9A23071B6E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "0049C1E380A68ECE",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00BB6C1AD5B9504B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v7"
   },
   {
     "hash": "0056CD5618C8348E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v11"
   },
   {
     "hash": "0094BCD49185D457",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00C9430F14647FFD",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_fr_stand_tough_armscrossed"
   },
   {
     "hash": "002E0E5D3A8F6A9A",
@@ -365371,12 +365430,14 @@
   {
     "hash": "009F9480BF084411",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "framed_lp_c"
   },
   {
     "hash": "0046D081E8566AA7",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v7"
   },
   {
     "hash": "0056E69E5F54CE1A",
@@ -365386,27 +365447,32 @@
   {
     "hash": "0058031235DE8CAF",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "fx_e_voodoo_splash"
   },
   {
     "hash": "000BE58E92BBBE05",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00E043CF70E96E9E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "electric_guitar_b"
   },
   {
     "hash": "003B2AA34BB41D3E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_souppot"
   },
   {
     "hash": "00E36CACB506CA0D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00A8016378B10DA6",
@@ -365416,17 +365482,20 @@
   {
     "hash": "008167F12811CDFB",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00EA71BD4E5D27BC",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00928B2A3CDA0AE9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "kitchen_stove_block_a_accident_vrknob"
   },
   {
     "hash": "00A78B7D84A7BB7B",
@@ -365436,32 +365505,38 @@
   {
     "hash": "00966AA24DC3DF80",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "009BCDD74D2DCF2A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "0007261271E7B36A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "music_lp_recordcover_c"
   },
   {
     "hash": "00EBBC89ABA35A44",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v6"
   },
   {
     "hash": "004F20DDB7F244C9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "0094DAECFBC8EF80",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v6"
   },
   {
     "hash": "0004F55AC10A894B",
@@ -365471,17 +365546,20 @@
   {
     "hash": "0067E8D41F3764B3",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_mr_stand_nervous"
   },
   {
     "hash": "0066A0BE205D9658",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "vrhelper_interaction_manipulatewithitem"
   },
   {
     "hash": "007AD655EFA555BD",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "electric_bass_guitar_c"
   },
   {
     "hash": "0070145879CA862F",
@@ -365501,7 +365579,8 @@
   {
     "hash": "00BFF7EB65A2ABC6",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "electric_bass_guitar_b"
   },
   {
     "hash": "009666B47AFCB374",
@@ -365511,7 +365590,8 @@
   {
     "hash": "00951F2E47BD76BE",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00BD5B32E5B2FF74",
@@ -365526,22 +365606,26 @@
   {
     "hash": "0072C674C789DBEB",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "ldhelper_incrementaltimer"
   },
   {
     "hash": "00B69380E7861E67",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_reward_agent47_heroa_v0"
   },
   {
     "hash": "00D01D59082CA4CB",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "009494457300173C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "000DA2E066D6D0D0",
@@ -365556,12 +365640,14 @@
   {
     "hash": "0069AD3378FF4556",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_dugong_grog_unique_bluewidow_f"
   },
   {
     "hash": "00EC57A2A0096A9F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v5"
   },
   {
     "hash": "005F4A1069819FC3",
@@ -365576,7 +365662,8 @@
   {
     "hash": "007C6BB7FC757ABC",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v6"
   },
   {
     "hash": "0040DBCD4F3F4867",
@@ -365596,7 +365683,8 @@
   {
     "hash": "00C5FB9EEE66426F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00AC9B4C6551E68D",
@@ -365606,22 +365694,26 @@
   {
     "hash": "007C1CFF967C8C3E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "cabinet_fitted_wooden_bar_e"
   },
   {
     "hash": "00F202FE23AA197D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v0"
   },
   {
     "hash": "00824B0CA5CCABB3",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v8"
   },
   {
     "hash": "00BA54685768B4A5",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "001226B4B5D09F1C",
@@ -365631,17 +365723,20 @@
   {
     "hash": "00682FE87EBB94EE",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "music_lp_recordcover_b"
   },
   {
     "hash": "00F8BAAC4D2C26E2",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v4"
   },
   {
     "hash": "001B9B040ACEAB65",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "lemon_tree_e_b"
   },
   {
     "hash": "0008F4ECE64113A0",
@@ -365666,12 +365761,14 @@
   {
     "hash": "00F90A28D9EA95C5",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v4"
   },
   {
     "hash": "00C9A7A24C6CC25B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "0037A9292342E19E",
@@ -365681,17 +365778,20 @@
   {
     "hash": "005A463EC0FDC5BA",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_mr_stand_lean_phone_text_wall"
   },
   {
     "hash": "007780959FA4F4E9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_orange_dispenser_tree_i"
   },
   {
     "hash": "000690B2A2966467",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "0018A24FFC6A7596",
@@ -365701,32 +365801,38 @@
   {
     "hash": "00EE23BBF1E4367C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "accessoryitem_cannonball_a"
   },
   {
     "hash": "00FF28F87125DB16",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00007D6BC49EAE89",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_dugong_grog_unique_target_rum_f"
   },
   {
     "hash": "00F3BB8968BD16A3",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "vase_street_palm_c"
   },
   {
     "hash": "004F10E2DB2137A8",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_heroa_v5"
   },
   {
     "hash": "00EABC72090D4A2B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_unique_brother_m_heroa_v0"
   },
   {
     "hash": "000F87CC6C896481",
@@ -365736,12 +365842,14 @@
   {
     "hash": "008826AB8DDD8D55",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_dugong_grog_bawma_m"
   },
   {
     "hash": "00A470DBCA5C2AC4",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_nude_v0"
   },
   {
     "hash": "00E35B009D387DBA",
@@ -365766,22 +365874,26 @@
   {
     "hash": "007E89F5CBE82CA3",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "fx_e_voodoodollsmoke_hand"
   },
   {
     "hash": "0002CED0A39E4B27",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "photo_spoon_a"
   },
   {
     "hash": "00470D057EFD3F0F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "petrolgenerator_a_00_vrswitch"
   },
   {
     "hash": "0027F096EBFAC489",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "metal_bucket_a"
   },
   {
     "hash": "00A1FAB03E5B01D8",
@@ -365791,7 +365903,8 @@
   {
     "hash": "002EB90312BB244D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_unique_target_bombadier_m_actor_v0"
   },
   {
     "hash": "003FE3C0CAB9884D",
@@ -365801,27 +365914,32 @@
   {
     "hash": "009CC5D97BF88C24",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "music_lp_record_b"
   },
   {
     "hash": "00F259AF57C82A9C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v8"
   },
   {
     "hash": "007C21E5AAD6933D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "food_plate_spaghetti_a_00"
   },
   {
     "hash": "00C190F283ECFD22",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v8"
   },
   {
     "hash": "00BF57FF97D9EED4",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "007C45FDC849D531",
@@ -365836,17 +365954,20 @@
   {
     "hash": "0013E5405FB53A06",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "fx_boiling_spaghetti_bolognese_voodoosoup"
   },
   {
     "hash": "00BCF471CA420D8C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_dugong_grog_unique_target_bombadier_m"
   },
   {
     "hash": "00FCB045143EA7C0",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_gorument_m_actor_v0"
   },
   {
     "hash": "007BA7EFB7BA3EFF",
@@ -365856,12 +365977,14 @@
   {
     "hash": "00D5C90CF059363F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "vase_ceramic_tentacles_a"
   },
   {
     "hash": "0083F77323DEF43F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "prof_grog_unique_targetsoup"
   },
   {
     "hash": "004C9CEF3F2BF24D",
@@ -365876,32 +365999,38 @@
   {
     "hash": "0058642F01194FC1",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_skull_cave_concealer_ledge_02"
   },
   {
     "hash": "0003119CD947C67B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "flowerpot_sizec_bulldog_d"
   },
   {
     "hash": "006B65A8D7A0BEF4",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "001A3BD9D34DDBA5",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00D047F03E514888",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "keywordholdercondition"
   },
   {
     "hash": "0013B02714A6DB17",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_skull_cave_concealer_ledge_01"
   },
   {
     "hash": "00F61250C72191A2",
@@ -365911,17 +366040,20 @@
   {
     "hash": "005041CC2A562B8A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "gravestone_italy_e_darker"
   },
   {
     "hash": "006A9884205E5F2E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "disco_ball_a"
   },
   {
     "hash": "005E493E3C3EF113",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_actor_v3"
   },
   {
     "hash": "00FA9B1A2EE1F602",
@@ -365931,47 +366063,56 @@
   {
     "hash": "00BB52D8ABB12A34",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v4"
   },
   {
     "hash": "003C9152F18B3B7C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "kitchen_stove_old_b_200cm_00_noknob"
   },
   {
     "hash": "00F2EF1B2CE2C885",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "0041A33355E48F8E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00F2A0FBC9CB181D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00586C96E8EDC2B6",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodoll_eventreceiver"
   },
   {
     "hash": "001C0DF12AE4F20C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_heroa_v1"
   },
   {
     "hash": "00A75E103860358B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "vrhelper_interpolationindicator"
   },
   {
     "hash": "00114C459B0071A2",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "framed_lp_b"
   },
   {
     "hash": "00A6A9DB029ED4A5",
@@ -365986,7 +366127,8 @@
   {
     "hash": "00B1E4E724C0DF65",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "006D854B5FEDEA6F",
@@ -365996,12 +366138,14 @@
   {
     "hash": "00EDE37BEBECC532",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_skull_torch_wall"
   },
   {
     "hash": "00D616F917029E37",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00EAFDBFB8B5031E",
@@ -366016,12 +366160,14 @@
   {
     "hash": "0069B293CD9A4E0B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "pipefish_d20_b"
   },
   {
     "hash": "00BF3F206D8272EB",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "eventtoken_grog_rum_hero_toast"
   },
   {
     "hash": "00F1CB2587117C83",
@@ -366031,22 +366177,26 @@
   {
     "hash": "00AC801EE026A7A0",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "solid_wooden_table_b"
   },
   {
     "hash": "00BEA368A6C6CA97",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00A59A4D6C66F94C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_dugong_grog_reward_agent47"
   },
   {
     "hash": "00714A56473DBA1D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "006139FFEB7DC12F",
@@ -366056,27 +366206,32 @@
   {
     "hash": "004BF0B5BC7AC49E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00BE30EA9DAAC2D9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v6"
   },
   {
     "hash": "009EB5FF4588A856",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "alder_10m_summer_c_grog"
   },
   {
     "hash": "000BE216D0FAF857",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_grog_mr_sit_chair_table_eatsoup_rarm_ontable_enter_b_l"
   },
   {
     "hash": "0063BAA5D6B015A8",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_unique_sage_f_actor_v0"
   },
   {
     "hash": "0067215C477353D0",
@@ -366086,7 +366241,8 @@
   {
     "hash": "00B32BFBCE815AA9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_itemdispenser"
   },
   {
     "hash": "007CA24F68773489",
@@ -366096,7 +366252,8 @@
   {
     "hash": "002A6341E57BA5B1",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "template_cigarette_a_02"
   },
   {
     "hash": "00D7161822E900E6",
@@ -366106,7 +366263,8 @@
   {
     "hash": "007CCE33BF4DDED8",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "tokenid_grog_voodoodoll_knockeddownbythrow"
   },
   {
     "hash": "0008317D07FB7E46",
@@ -366126,27 +366284,32 @@
   {
     "hash": "005AB7C5E38A6FDB",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v5"
   },
   {
     "hash": "00773A76EA59AB1D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_unique_brother_m_actor_v0"
   },
   {
     "hash": "0049ABAE07E17B1E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "valueint_bools"
   },
   {
     "hash": "0056EEB5AF0A104C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_jungle_blocker_static_embankment_b"
   },
   {
     "hash": "008B9EEC5FD3A422",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_agent47_rockpack_dlc_03_heroa_v0"
   },
   {
     "hash": "00ED3D26ECD3F5F0",
@@ -366156,22 +366319,26 @@
   {
     "hash": "00FC8B5B998D624B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodoll_eventreceiver"
   },
   {
     "hash": "00D5811C82A85CFF",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00000AC2A34EEA4A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "001718C9DCFE63D0",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "0094F7B90D105674",
@@ -366181,42 +366348,50 @@
   {
     "hash": "0014039E026E1E21",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "music_lp_recordcover_d"
   },
   {
     "hash": "003EA0053ABF2241",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "005195296C5CCEA8",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_dugong_grog_unique_sage_f"
   },
   {
     "hash": "00B2E4F32598F6B4",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_grog_mr_stand_load_cannon"
   },
   {
     "hash": "00019ECAA9969BC9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_agent47_rockpack_dlc_01_heroa_v0"
   },
   {
     "hash": "0083379649E39B58",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "kitchen_stove_old_b_100cm_accident_vrknob"
   },
   {
     "hash": "0006837DB839B407",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_agent47_chinesenewyear2027"
   },
   {
     "hash": "00DCA8182C19DE8E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "scene"
   },
   {
     "hash": "003FEE25667FE167",
@@ -366226,17 +366401,20 @@
   {
     "hash": "003B298732D31078",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "vrhelper_interpolationindicator"
   },
   {
     "hash": "00A389ED9AE05354",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodoll_eventreceiver"
   },
   {
     "hash": "0032D451063C5D79",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodollcraftingstation"
   },
   {
     "hash": "0061B0B79B5541AF",
@@ -366246,12 +366424,14 @@
   {
     "hash": "0004B251AA24549E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00D09A07B12B2E27",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_grog_mr_stand_look_into_distance"
   },
   {
     "hash": "003D3FE32EA4CEBA",
@@ -366261,12 +366441,14 @@
   {
     "hash": "00B6F6D51D67BEBE",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_smoothitemattacher"
   },
   {
     "hash": "00E6181AFB53EADE",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v2"
   },
   {
     "hash": "000CFEACBCD9D1FA",
@@ -366286,12 +366468,14 @@
   {
     "hash": "001570C7B87B6628",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "helper_evergreen_selectableitem_guitarpick"
   },
   {
     "hash": "00546E959770B893",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v12"
   },
   {
     "hash": "002ADD1B88AB3478",
@@ -366316,17 +366500,20 @@
   {
     "hash": "00DCABB1D7436466",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "scene"
   },
   {
     "hash": "004A05B10C10B7D0",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00C661AF06213B00",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_nude_v6"
   },
   {
     "hash": "000D11A69DAD75EE",
@@ -366336,17 +366523,20 @@
   {
     "hash": "008A608320F17367",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "scene"
   },
   {
     "hash": "00C3D71BE4329438",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v5"
   },
   {
     "hash": "00F0211BC146DB1D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "scene"
   },
   {
     "hash": "006039D5B80A8DD0",
@@ -366356,17 +366546,20 @@
   {
     "hash": "002B0875BE53E938",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_heroa_v6"
   },
   {
     "hash": "003CEC6464E07026",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_grog_mr_stand_wipe_sweat_100cm"
   },
   {
     "hash": "00F13413A68B4CFC",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "pot_plant_bulldog_a"
   },
   {
     "hash": "00A97477459B41AD",
@@ -366376,27 +366569,32 @@
   {
     "hash": "00376F1E907AC2F2",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "electric_guitar_c"
   },
   {
     "hash": "002EE5E8AB7E72EC",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_nude_v2"
   },
   {
     "hash": "00C92D50C8335F73",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_starfishdispenser"
   },
   {
     "hash": "00D0334579EBA7A7",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00FC5FFBACEBA1D3",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "light"
   },
   {
     "hash": "00F6646A006CF9FA",
@@ -366411,22 +366609,26 @@
   {
     "hash": "00BE96A2915919FD",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodollcraftingstation_bop"
   },
   {
     "hash": "004B66448F53A505",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "entityref_buffer"
   },
   {
     "hash": "00AB2D2D88129CB6",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "music_lp_record_a"
   },
   {
     "hash": "002EE4DC24CE711C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodoll_eventreceiver"
   },
   {
     "hash": "00B7E3602F3FDC12",
@@ -366436,42 +366638,50 @@
   {
     "hash": "0095D1933ACFF7F9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v4"
   },
   {
     "hash": "00CA0638734C0407",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_ghost_visibility"
   },
   {
     "hash": "00A7586E5EB87C70",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "004C508EEC6F16F2",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_mr_stand_powerstance"
   },
   {
     "hash": "00E4C416CA91E0C2",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "lemon_tree_d_b"
   },
   {
     "hash": "003F1E56CE1139C6",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00DE2AB84470E4B9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v4"
   },
   {
     "hash": "000F1FB1E85C3C34",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodoll_eventreceivers"
   },
   {
     "hash": "009E3AECDE39245E",
@@ -366481,7 +366691,8 @@
   {
     "hash": "007B742BF263147E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_voodoo_gate"
   },
   {
     "hash": "00E166AB6A6A7363",
@@ -366496,12 +366707,14 @@
   {
     "hash": "00B5A45EA6BAA5D9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "003E73A8B769158E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_skull_torch"
   },
   {
     "hash": "00710512C982E3FF",
@@ -366511,7 +366724,8 @@
   {
     "hash": "009B0EDA80E241D2",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00540535DF6E2944",
@@ -366531,12 +366745,14 @@
   {
     "hash": "005DF94CCC381A56",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v1"
   },
   {
     "hash": "00DFE827D020BEBE",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00E05F77F04ABD35",
@@ -366546,27 +366762,32 @@
   {
     "hash": "00E6EFBAFCECFFD1",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "scene"
   },
   {
     "hash": "00C19EB9525E347C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "005257C21834AD89",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_dugong_grog_gorument_m"
   },
   {
     "hash": "0048B40D9A632A2C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v10"
   },
   {
     "hash": "002649DBC590B79A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "accessoryitem_voodoodoll"
   },
   {
     "hash": "002D3AA834D59A16",
@@ -366576,12 +366797,14 @@
   {
     "hash": "009A726B06048695",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "009BF6BA53C9559E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00CA95F0D292C0E3",
@@ -366591,17 +366814,20 @@
   {
     "hash": "00DA4DB7634CB977",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "vase_street_palm_d"
   },
   {
     "hash": "00A3F62FE568E809",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "framed_lp_d"
   },
   {
     "hash": "00663178B415ED9D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v14"
   },
   {
     "hash": "0039A66F62C6FC98",
@@ -366616,37 +366842,44 @@
   {
     "hash": "00206E2E0B8D707C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_plasticring_place"
   },
   {
     "hash": "00DBCB4412C1903E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_lip_sit_tablering"
   },
   {
     "hash": "00A66C2E93804EB1",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "000C38F6F2CD0C9C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "pirate_satchel_a"
   },
   {
     "hash": "0070443F5267AD27",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "002D12F1B124C1BC",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "006FD73582256349",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v9"
   },
   {
     "hash": "00727F8593F6959A",
@@ -366656,7 +366889,8 @@
   {
     "hash": "00D7EAE54F79914B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_grog_mr_sit_chair_table_eatsoup_enter_b_l_tendteeth"
   },
   {
     "hash": "0091797E2DBD93B4",
@@ -366666,22 +366900,26 @@
   {
     "hash": "000DCF7CCCCD483C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v0"
   },
   {
     "hash": "00D509419B360282",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_skull_cave_exterior"
   },
   {
     "hash": "00DB6B7463AC1E65",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "vrhelper_interaction_insertiteminto"
   },
   {
     "hash": "002288EFEF059FE1",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v3"
   },
   {
     "hash": "00C99FEF72555207",
@@ -366691,17 +366929,20 @@
   {
     "hash": "00D807CCE4F22661",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "helper_evergreen_selectableitem_pyrotechnicdevice"
   },
   {
     "hash": "0088B611D9C1DD70",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v3"
   },
   {
     "hash": "00E4A396A02EECBC",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "lamp_fashionshow_medium_spot"
   },
   {
     "hash": "00F1FC60A67F0C21",
@@ -366711,17 +366952,20 @@
   {
     "hash": "0047AD48CDBCACF9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_grog_fr_sit_deepchair_voodoo"
   },
   {
     "hash": "005A1E1F87495742",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "framed_lp_a"
   },
   {
     "hash": "006CADE63AC430FB",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodoll_eventreceiver"
   },
   {
     "hash": "00C59B916AAD086E",
@@ -366731,12 +366975,14 @@
   {
     "hash": "000AFB3835A4943E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_dugong_grog_civilian_local_m"
   },
   {
     "hash": "00AF7E6ADB8C809D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "0084625C4F6A0FD4",
@@ -366746,7 +366992,8 @@
   {
     "hash": "00763978141E1BC6",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_jungle_blocker_static_embankment_a"
   },
   {
     "hash": "007E444459832366",
@@ -366756,27 +367003,32 @@
   {
     "hash": "00E54CDF5239C400",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_voodoo_hut_a_interior"
   },
   {
     "hash": "00ED5A0265B77AD0",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_unique_bluewidow_f_actor_v0"
   },
   {
     "hash": "009052B583103002",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "lemon_tree_i_b"
   },
   {
     "hash": "0020790A92416553",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_destructiblethicket"
   },
   {
     "hash": "0026FB140993FCA6",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_actor_v5"
   },
   {
     "hash": "001A4A64161A7129",
@@ -366786,7 +367038,8 @@
   {
     "hash": "000DEB01277CF8C1",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "005429C8212C4B57",
@@ -366801,17 +367054,20 @@
   {
     "hash": "00CEE43BD6DCD04A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "climbable_vine_b_2m"
   },
   {
     "hash": "00BD9CCB576EDF09",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_skull_cave_skeleton"
   },
   {
     "hash": "0001B057D2B5A9B3",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "rockstar_cosmetic_punchingbag_a"
   },
   {
     "hash": "00C2895B4B700F68",
@@ -366831,17 +367087,20 @@
   {
     "hash": "001B3B13EFB8F22C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "fruit_crate_f"
   },
   {
     "hash": "000C159E0A2805AD",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_nude_v3"
   },
   {
     "hash": "008D9B6E8D160DA7",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodollcraftingstation_ingredient"
   },
   {
     "hash": "00A55FB121CD44ED",
@@ -366851,37 +367110,44 @@
   {
     "hash": "00EDC2E1C38B6E07",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "loudspeaker_f_light"
   },
   {
     "hash": "005F200A4548C094",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_heroa_v2"
   },
   {
     "hash": "0033B10384578BCE",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodoll_eventreceiver"
   },
   {
     "hash": "00DF713670CAFBD1",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v3"
   },
   {
     "hash": "00E3F77394F91107",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "lamp_oil_old_a_00_01"
   },
   {
     "hash": "0024F3307BA5C1CD",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "disco_ball_motor_a"
   },
   {
     "hash": "00871E0415B0EF06",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodollactorproxy"
   },
   {
     "hash": "00A6AD4B7100F23B",
@@ -366891,12 +367157,14 @@
   {
     "hash": "0091B37105584E1F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v10"
   },
   {
     "hash": "00C5EE9E53B3732B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodoll_eventreceiver"
   },
   {
     "hash": "009CB562C1D57B1F",
@@ -366906,22 +367174,26 @@
   {
     "hash": "003B44C90EB24431",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v2"
   },
   {
     "hash": "00BF76000660294D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "004642F8B83AD7B1",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v10"
   },
   {
     "hash": "00F3DD01B42908A0",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "prof_grog_unique_targetboom"
   },
   {
     "hash": "00FCBC351C474BE9",
@@ -366931,17 +367203,20 @@
   {
     "hash": "0017EA8CEC61E0FB",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00D23C34AC58AF09",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v3"
   },
   {
     "hash": "004BBAEE40D9DE12",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "accessoryitem_gunpowderbag_a"
   },
   {
     "hash": "0023018444E9F2C2",
@@ -366951,17 +367226,20 @@
   {
     "hash": "0043AF8E85C97F35",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v5"
   },
   {
     "hash": "0032B75D08A50A6C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_mr_sit_chair_table_drinkcoffe_075cm"
   },
   {
     "hash": "001F480D5584D288",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_sugardispenser"
   },
   {
     "hash": "0079C4AE60CE6149",
@@ -366971,22 +367249,26 @@
   {
     "hash": "006C86F65A89ECC7",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_agent47_rockpack_dlc_03"
   },
   {
     "hash": "00066A2C14D2C77E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "fx_e_smoke_groundmist_a"
   },
   {
     "hash": "00DECDB54E2C8BBC",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodollcraftingstation_voodoodoll"
   },
   {
     "hash": "00426B547029A6DF",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_agent47_rockpack_dlc_02"
   },
   {
     "hash": "00D887A004339EC4",
@@ -366996,12 +367278,14 @@
   {
     "hash": "004404F820ADC190",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v8"
   },
   {
     "hash": "0033CC61861A1124",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00349F1524759A80",
@@ -367011,7 +367295,8 @@
   {
     "hash": "00998226F28E57D5",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "0013043B3E031DA1",
@@ -367021,32 +367306,38 @@
   {
     "hash": "00800447982114C0",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "0067D149E2B3DE28",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "coffee_table_modern_c_stone"
   },
   {
     "hash": "006B70A0A54F0CF6",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_voodoo_throne"
   },
   {
     "hash": "004E060ADE40A0CF",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "tokenid_grog_voodoodollcraftingstation_actorhasingredient"
   },
   {
     "hash": "00294D9C28D1263E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "0036D996374E1837",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "cabinet_fitted_wooden_bar_b"
   },
   {
     "hash": "00179CE36A3D540A",
@@ -367056,32 +367347,38 @@
   {
     "hash": "0030A6CFA3FC6789",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_voodoo_hut_a_exterior"
   },
   {
     "hash": "00FFA581121C7DF6",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_rumdispenser"
   },
   {
     "hash": "00859A8921A41D9F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_grog_fr_stand_drink_100cm"
   },
   {
     "hash": "0090BDDDAC05543D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "quixel_book_a"
   },
   {
     "hash": "009CD676287AEA22",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "0009311CF246CD8E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00BCDD231380370E",
@@ -367096,22 +367393,26 @@
   {
     "hash": "00A6ADF4DB58971D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v12"
   },
   {
     "hash": "00783B6E19AF83D0",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_voodoo_gate_b"
   },
   {
     "hash": "007D08134072EA5F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v2"
   },
   {
     "hash": "00D161D544488910",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v14"
   },
   {
     "hash": "00EDD05125622586",
@@ -367121,32 +367422,38 @@
   {
     "hash": "00F3D6032A122404",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_unique_brother_m_nude_v0"
   },
   {
     "hash": "00917911BEFFFE7A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "scene"
   },
   {
     "hash": "00555EBB6FB49B52",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "009CA01AE2AC18A9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v15"
   },
   {
     "hash": "005A3C0B1F2F1D3D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v1"
   },
   {
     "hash": "000A1A72F1DB4FFA",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "accessoryitem_handkerchief_blood"
   },
   {
     "hash": "0012C64C5FE94102",
@@ -367156,7 +367463,8 @@
   {
     "hash": "0029583D2432BA62",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "rockstar_cosmetic_practice"
   },
   {
     "hash": "00888EBC8CFA02CC",
@@ -367166,47 +367474,56 @@
   {
     "hash": "006E167DFB00A2CE",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00BDD167BB7C87F3",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_nude_v4"
   },
   {
     "hash": "0043A468E0163DE1",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_rope_fishing_hook_skull_a"
   },
   {
     "hash": "00A3E03C8C54FFBF",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_actor_v0"
   },
   {
     "hash": "00EF634FC6CA2C7B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_mr_stand_mourn"
   },
   {
     "hash": "00B312D7A1303309",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v6"
   },
   {
     "hash": "001DDAF0D9136512",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "dugong_net_hanging_a"
   },
   {
     "hash": "000040017972DD75",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_voodoo_hut_a_patio_exterior"
   },
   {
     "hash": "0000EEC7384531FD",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "009BEAD8BE614B47",
@@ -367226,22 +367543,26 @@
   {
     "hash": "00E832BDCB78131B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "scene"
   },
   {
     "hash": "00173F653316E9E5",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v0"
   },
   {
     "hash": "0046010E33570128",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00E4F70950461F2F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "rockstar_cosmetic_gymplants_a"
   },
   {
     "hash": "0069F795DD46C3A1",
@@ -367251,57 +367572,68 @@
   {
     "hash": "000D427AA9739561",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_heroa_v4"
   },
   {
     "hash": "0093052F4FCBAD44",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "tokenid_grog_voodoodollcraftingstation_ingredient"
   },
   {
     "hash": "002300390605D8BE",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00F2A65E8938D9F1",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_nude_v1"
   },
   {
     "hash": "009E076F8D3FF7FB",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodoll_eventreceiver"
   },
   {
     "hash": "006F2AA08297D6F8",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v11"
   },
   {
     "hash": "0006923A9CFCF0EB",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_voodoo_hut_a_patio_interior"
   },
   {
     "hash": "0082DDDD652923E6",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "rockstar_cosmetic_threadmill"
   },
   {
     "hash": "00D5AB94E664F2C6",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v13"
   },
   {
     "hash": "005DFBDA9AF7CBF8",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00352F330EAD25A2",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "acacia_10m_b_remastered"
   },
   {
     "hash": "0001AF78F99B680A",
@@ -367311,17 +367643,20 @@
   {
     "hash": "002015370A99AA6E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "fx_e_smoke_incense_8x4"
   },
   {
     "hash": "00F1451116D48A0C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "helper_evergreen_selectableitem_drumstick"
   },
   {
     "hash": "000F9031D9E3C6A7",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00F98CCDDD77E5F5",
@@ -367331,17 +367666,20 @@
   {
     "hash": "00CB1914FE42005C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "carpet_big_soft_pattern_a"
   },
   {
     "hash": "00EB3757B4F33BAD",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_actor_v4"
   },
   {
     "hash": "0094090A7CD023CF",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00D633A03A25B1FC",
@@ -367351,22 +367689,26 @@
   {
     "hash": "0051BC4D00B80093",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_agent47_rockpack_dlc_01"
   },
   {
     "hash": "00A2B8E6D3BDB86E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "008117449F063391",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v8"
   },
   {
     "hash": "00707C4532F99158",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "motivational_poster_h_frameless"
   },
   {
     "hash": "0014BDC200EAB9D3",
@@ -367376,27 +367718,32 @@
   {
     "hash": "00D459AFBDBD11BE",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_dugong_grog_startingoutfit_agent47"
   },
   {
     "hash": "00202C1803C02924",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_voodoo_gate_f"
   },
   {
     "hash": "00499C05D13F31EC",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "draufganger_neon_light_b"
   },
   {
     "hash": "0021DC20B4C35DA3",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "scene"
   },
   {
     "hash": "00A5390C4A039399",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_mapmarker"
   },
   {
     "hash": "00A955420349AC6C",
@@ -367406,7 +367753,8 @@
   {
     "hash": "00A6A74AEC9C3A21",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "000AB3DFFAE13DB6",
@@ -367416,12 +367764,14 @@
   {
     "hash": "0046CD7EAA3179C3",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_skull_cave_concealer_ledge_03"
   },
   {
     "hash": "00E3652537153E2D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "acacia_10m_a_remastered"
   },
   {
     "hash": "007C9833741447C3",
@@ -367436,17 +367786,20 @@
   {
     "hash": "0029DE68ED5ED951",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "005D53D96D1D38C7",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "music_lp_recordcover_e"
   },
   {
     "hash": "000648EF7F976DC5",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00B078E1ECBD0419",
@@ -367456,7 +367809,8 @@
   {
     "hash": "001D01A956A8A0FE",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "001E18F55664CADB",
@@ -367466,42 +367820,50 @@
   {
     "hash": "00651DB59418E4FD",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_agent47_rockpack_dlc_02_heroa_v0"
   },
   {
     "hash": "00EC3F70203FE5F7",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "0060E0786687775C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00CF2189BF6CD3A0",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "keyword_item_kukri"
   },
   {
     "hash": "00D3261F9FA93129",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "keyword_grog_explosive_rum_drank"
   },
   {
     "hash": "007D01E9F4208A4B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiecehelper_grog_voodoodoll_eventreceiver"
   },
   {
     "hash": "00E501A78F3FC06C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00A7EE27D02C813E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "0093580675B01FAE",
@@ -367516,32 +367878,38 @@
   {
     "hash": "007DA8CA693D1346",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_gunpowderdispenser"
   },
   {
     "hash": "00C018A06916336F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v1"
   },
   {
     "hash": "00455564DA7F61FB",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "music_lp_record_e"
   },
   {
     "hash": "009B589038528013",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v2"
   },
   {
     "hash": "0062BD7D57F00FC8",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "helper_evergreen_selectableitem_r0arwildcat"
   },
   {
     "hash": "0057E640E9154A0F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_agent47_chinesenewyear2027_heroa_v0"
   },
   {
     "hash": "00FA4ECAAAC68861",
@@ -367551,17 +367919,20 @@
   {
     "hash": "00F9B9E35FA74455",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "scene"
   },
   {
     "hash": "0008D8D8C74F770C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00E940C3E4073C6E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_f_actor_v1"
   },
   {
     "hash": "005BB3510525BEFF",
@@ -367571,7 +367942,8 @@
   {
     "hash": "005CE22B7512D85D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_heroa_v0"
   },
   {
     "hash": "002FE90C9AE483CC",
@@ -367581,32 +367953,38 @@
   {
     "hash": "002F49BCB190E08D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "0089DE185764065A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_civilian_local_m_actor_v9"
   },
   {
     "hash": "006C4394DCCDCC9D",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_imperial_m_actor_v2"
   },
   {
     "hash": "0037CFAD0E1F5B24",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v0"
   },
   {
     "hash": "0004C5D1239DF139",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_lip_sit_play_guitar"
   },
   {
     "hash": "00C4A07E3F184CE7",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_dugong_grog_civilian_local_f"
   },
   {
     "hash": "004ADBCA32730031",
@@ -367616,7 +367994,8 @@
   {
     "hash": "00E42FD537A47D0E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_unique_target_rum_f_actor_v0"
   },
   {
     "hash": "00856505352C120B",
@@ -367626,32 +368005,38 @@
   {
     "hash": "00DD77948E9C29DE",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_filur_fr_lilith_stand_lean_read_100cm"
   },
   {
     "hash": "0087849AD53106C8",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_grog_mr_stand_fire_cannon"
   },
   {
     "hash": "00C6B74320710C59",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "music_lp_record_d"
   },
   {
     "hash": "00B9FEC91328C13F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_lip_lay_stranded"
   },
   {
     "hash": "0094B86279B5E313",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "accessoryitem_handkerchief_tears"
   },
   {
     "hash": "000F102B69EB7CCB",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00830DDFBB749F0E",
@@ -367661,12 +368046,14 @@
   {
     "hash": "00CC99D74768857C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_skull_cave_interior"
   },
   {
     "hash": "00FD9D6AA6568289",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_pirate_bar_a"
   },
   {
     "hash": "00BCCBB44A4ED92C",
@@ -367686,37 +368073,44 @@
   {
     "hash": "00CA562B5CB69540",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v7"
   },
   {
     "hash": "00E768B03043976E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   },
   {
     "hash": "00967FDDD0A7312E",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "000B293030F8D45A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geotag_studio"
   },
   {
     "hash": "0014DEDDF58062B3",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_dugong_grog_guard_pirate_m"
   },
   {
     "hash": "00A9EA21461DB0B9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "act_mr_stand_lean_back_100cm"
   },
   {
     "hash": "006CEB31E0DD881A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00E58A22B722F148",
@@ -367726,37 +368120,44 @@
   {
     "hash": "0091F5CD15A58E8B",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00DF87FDE30B8760",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_respawnable_orange"
   },
   {
     "hash": "00E1578394001711",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "scene"
   },
   {
     "hash": "00F35EAFDBACDAF0",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "music_lp_record_c"
   },
   {
     "hash": "00974C2F5C863FF1",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "kitchen_stove_old_b_200cm_accident_vrknob"
   },
   {
     "hash": "001CCA5D9E3274F9",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00A54E5DE590DF37",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_sugardispenser_b"
   },
   {
     "hash": "00410F9F0199AAC4",
@@ -367776,17 +368177,20 @@
   {
     "hash": "00F7C07BA28BD3C6",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "0078436B48964DF2",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v7"
   },
   {
     "hash": "009E4A1B32D7E60F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "conversation"
   },
   {
     "hash": "00119869AD495EE9",
@@ -367801,12 +368205,14 @@
   {
     "hash": "008D3F4AE7FBDAD6",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "music_lp_recordcover_a"
   },
   {
     "hash": "00246DCB73FFDEA0",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_octopus_cannonblast"
   },
   {
     "hash": "00E8E8AEC3B896CB",
@@ -367816,26 +368222,31 @@
   {
     "hash": "00AE9A3C96DC1245",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "helper_evergreen_selectableitem_thewildroseballer"
   },
   {
     "hash": "00105CA5E7DDE80C",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "setpiece_grog_flagpole"
   },
   {
     "hash": "00DA7FF9525951BA",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "charset_dugong_grog_guard_imperial_m"
   },
   {
     "hash": "00DE4F4DED58D97A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "scene"
   },
   {
     "hash": "00E9D585024B86D0",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "geomentity01"
   }
 ]
