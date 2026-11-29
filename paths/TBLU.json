@@ -362287,9 +362287,8 @@
   },
   {
     "hash": "00BCB7DACEA8838B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_guard_joe_m_nude_v1"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_guard_joe_m_nude_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "001E0B0679DFD433",
@@ -362311,9 +362310,8 @@
   },
   {
     "hash": "009DF775D93ACCA4",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_actor_v6"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_actor_v6.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00445EB6FFC4188E",
@@ -362328,9 +362326,8 @@
   },
   {
     "hash": "0042B46E8624642B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_guard_joe_m_actor_v2"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_guard_joe_m_actor_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "009D6540D682B88D",
@@ -362351,15 +362348,13 @@
   },
   {
     "hash": "004CD7AF61E9650E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_heroa_v9"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_heroa_v9.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00360D41A5672F56",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_actor_v3"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_actor_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00A99DBA850191D2",
@@ -362369,9 +362364,8 @@
   },
   {
     "hash": "00250249CC952BE1",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_actor_v10"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_actor_v10.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00D39A460EC39A1D",
@@ -362387,9 +362381,8 @@
   },
   {
     "hash": "003EDB9BC5354446",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_nude_v2"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_nude_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0021846B9EECBE25",
@@ -362473,9 +362466,8 @@
   },
   {
     "hash": "00B3680F2945DE14",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_cameracrew_01_m_nude_v2"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_cameracrew_01_m_nude_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00F02D6CF8F19F6F",
@@ -362485,9 +362477,8 @@
   },
   {
     "hash": "0000BE60893E222D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_shamrock_worker_enslaved_m"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/charset_shamrock_worker_enslaved_m.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00E7335AAAFF1AFD",
@@ -362497,9 +362488,8 @@
   },
   {
     "hash": "00B5906076D5DD28",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_cameracrew_01_m_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_cameracrew_01_m_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00E7C19776FFEDEC",
@@ -362544,9 +362534,8 @@
   },
   {
     "hash": "003F6D879728ED9E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_heroa_v1"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_heroa_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00359EFF04873D28",
@@ -362582,9 +362571,8 @@
   },
   {
     "hash": "002742155FBF27A0",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_heroa_v6"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_heroa_v6.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "005FB5211D59D281",
@@ -362623,9 +362611,8 @@
   },
   {
     "hash": "00285E79245F323D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_guard_joe_m_heroa_v2"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_guard_joe_m_heroa_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00300A7BBDCAC8D8",
@@ -362646,9 +362633,8 @@
   },
   {
     "hash": "0043BF2348D4D79D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_f_actor_v2"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_f_actor_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00E4AE47547B42EB",
@@ -362663,9 +362649,8 @@
   },
   {
     "hash": "0039E1D7F8C7431F",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_actor_v2"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_actor_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "004BB0A0CEB0C73A",
@@ -362740,9 +362725,8 @@
   },
   {
     "hash": "0038E2A1B4365351",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_guard_joe_m_heroa_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_guard_joe_m_heroa_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0079F3B3D1741AD3",
@@ -362758,9 +362742,8 @@
   },
   {
     "hash": "0018EF7EED9C3C78",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_shamrock_worker_enslaved_f"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/charset_shamrock_worker_enslaved_f.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "000FC10163D736A2",
@@ -362819,9 +362802,8 @@
   },
   {
     "hash": "005E0612BDA050CE",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_nude_v3"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_nude_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0084D02443ABFF1E",
@@ -362862,9 +362844,8 @@
   },
   {
     "hash": "004CFB864253C729",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_heroa_v4"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_heroa_v4.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0056783B92E95882",
@@ -362874,9 +362855,8 @@
   },
   {
     "hash": "00F6D534BB164C49",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_nude_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_nude_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "001A1511329F9A0F",
@@ -362915,9 +362895,8 @@
   },
   {
     "hash": "00F2A1279A3E9894",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_target_m_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_target_m_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "009318D0B00BE18E",
@@ -362927,9 +362906,8 @@
   },
   {
     "hash": "00D412F5F39466E8",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_actor_v1"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_actor_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00B2507561D67BAC",
@@ -362967,9 +362945,8 @@
   },
   {
     "hash": "00FE3A289EF65875",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_entourage01_m_nude_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_entourage01_m_nude_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0061E15B7D658855",
@@ -363026,9 +363003,8 @@
   },
   {
     "hash": "00FAD03CC6AA1886",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_nude_v8"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_nude_v8.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00C0A3486D998E13",
@@ -363081,9 +363057,8 @@
   },
   {
     "hash": "00B82C0CF98AA0E9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_f_actor_v7"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_f_actor_v7.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0036236CB59D9560",
@@ -363144,9 +363119,8 @@
   },
   {
     "hash": "004EE1301570829C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_actor_v7"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_actor_v7.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00788D121A383583",
@@ -363155,15 +363129,13 @@
   },
   {
     "hash": "0009F0DC3443898C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_cameracrew_01_m_nude_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_cameracrew_01_m_nude_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "005616F622B4491B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_heroa_v10"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_heroa_v10.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "001AF096EB14F76F",
@@ -363211,9 +363183,8 @@
   },
   {
     "hash": "00C46CBF9BB43C49",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_f_actor_v1"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_f_actor_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00257E3668F61694",
@@ -363250,9 +363221,8 @@
   },
   {
     "hash": "00CC1DBF6CF4F80E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_cameracrew_01_m_nude_v1"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_cameracrew_01_m_nude_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00907496993F490C",
@@ -363266,9 +363236,8 @@
   },
   {
     "hash": "00913901C0763543",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_cameracrew_01_m_heroa_v2"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_cameracrew_01_m_heroa_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00F972AAE36D5641",
@@ -363300,9 +363269,8 @@
   },
   {
     "hash": "005F020D91509A4D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_f_actor_v9"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_f_actor_v9.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00B067E68EC4E4E2",
@@ -363361,15 +363329,13 @@
   },
   {
     "hash": "009FA094EE2D786F",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_heroa_v7"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_heroa_v7.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00FEB6F6BF06829A",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_guard_joe_m_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_guard_joe_m_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00280E8E6752E71F",
@@ -363378,9 +363344,8 @@
   },
   {
     "hash": "006A3E7532F8B5A1",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_guard_joe_m_actor_v3"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_guard_joe_m_actor_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0051ADADFFB3DD43",
@@ -363415,9 +363380,8 @@
   },
   {
     "hash": "00B4ED681B395CF6",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_cameracrew_01_m_actor_v1"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_cameracrew_01_m_actor_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "000856EA2631856E",
@@ -363439,9 +363403,8 @@
   },
   {
     "hash": "00C9167856C1CEA9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_entourage02_m_actor_v1"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_entourage02_m_actor_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00EA3ABF9A4F0831",
@@ -363457,9 +363420,8 @@
   },
   {
     "hash": "006EAAC32C404593",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_guard_joe_m_nude_v3"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_guard_joe_m_nude_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00361DC15CE03C29",
@@ -363484,9 +363446,8 @@
   },
   {
     "hash": "007D5718E7D3BF95",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_actor_v8"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_actor_v8.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0011079CC7633AB6",
@@ -363528,9 +363489,8 @@
   },
   {
     "hash": "00FFC3C0310A16D9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_heroa_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_heroa_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00F821B9C19AAA01",
@@ -363544,9 +363504,8 @@
   },
   {
     "hash": "001D9FE4BBA54C22",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_guard_joe_m_nude_v2"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_guard_joe_m_nude_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "000E0ED96D293713",
@@ -363603,9 +363562,8 @@
   },
   {
     "hash": "000ECE86FE56EB0D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_cameracrew_01_m_heroa_v1"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_cameracrew_01_m_heroa_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00A3E90EB3CA64D2",
@@ -363619,9 +363577,8 @@
   },
   {
     "hash": "003E655626F4385D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_heroa_v2"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_heroa_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00789533F412EB54",
@@ -363631,9 +363588,8 @@
   },
   {
     "hash": "0095B2DF4BD1C3E2",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_entourage02_m_nude_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_entourage02_m_nude_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "000A46906E30534B",
@@ -363643,9 +363599,8 @@
   },
   {
     "hash": "003BB461C5F752D9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_nude_v9"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_nude_v9.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0027936DC0A24048",
@@ -363665,9 +363620,8 @@
   },
   {
     "hash": "004F6E3ACF95EC1D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_shamrock_target_m"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/charset_shamrock_target_m.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "003A6CA6E9C15C69",
@@ -363682,9 +363636,8 @@
   },
   {
     "hash": "00A225BC799F34F2",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_actor_v9"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_actor_v9.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "006D215E09B58013",
@@ -363728,9 +363681,8 @@
   },
   {
     "hash": "00E066EBE4E6DE5D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_cameracrew_01_m_actor_v3"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_cameracrew_01_m_actor_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00C90FA5600CBD39",
@@ -363739,9 +363691,8 @@
   },
   {
     "hash": "00917864E6F14108",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_actor_v5"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_actor_v5.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00CCF7B313F03598",
@@ -363794,9 +363745,8 @@
   },
   {
     "hash": "00356D6921D45CDD",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_shamrock_guard_joe_m"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/charset_shamrock_guard_joe_m.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0014DF07F1E0CE26",
@@ -363820,9 +363770,8 @@
   },
   {
     "hash": "001167C22582C71D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0081222D2DA1C113",
@@ -363854,9 +363803,8 @@
   },
   {
     "hash": "004A1AC6D30B3478",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_guard_joe_m_heroa_v3"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_guard_joe_m_heroa_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "002DFC0AC815DC69",
@@ -363919,9 +363867,8 @@
   },
   {
     "hash": "00D2360A7DCE5365",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_shamrock_civilian_editor_m"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/charset_shamrock_civilian_editor_m.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "009681DD5372864E",
@@ -364091,9 +364038,8 @@
   },
   {
     "hash": "00A1AAA9BA87D13A",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_entourage01_m_heroa_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_entourage01_m_heroa_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00A3BB2C0735D8CB",
@@ -364140,9 +364086,8 @@
   },
   {
     "hash": "00BCCEE86BE92DDD",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_f_actor_v6"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_f_actor_v6.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00E626C5478CF76F",
@@ -364162,9 +364107,8 @@
   },
   {
     "hash": "00684D6AA4EB3E6D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_entourage01_m_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_entourage01_m_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "007A9C85A98479F6",
@@ -364180,9 +364124,8 @@
   },
   {
     "hash": "0049CED39CFA5A46",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_cameracrew_01_m_heroa_v3"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_cameracrew_01_m_heroa_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00CD0EACA3AB01A3",
@@ -364197,9 +364140,8 @@
   },
   {
     "hash": "00450AED90A87197",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_nude_v4"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_nude_v4.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00F5024A6BBE1E52",
@@ -364218,9 +364160,8 @@
   },
   {
     "hash": "00E3D33AEEF1B869",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_entourage02_m_heroa_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_entourage02_m_heroa_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00163B002818E302",
@@ -364245,9 +364186,8 @@
   },
   {
     "hash": "0081A3E83EA5EB5B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_heroa_v3"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_heroa_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00AD741DEE161632",
@@ -364272,9 +364212,8 @@
   },
   {
     "hash": "00FB138D8C83AA03",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_f_actor_v3"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_f_actor_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00A39BDF2E053B42",
@@ -364293,15 +364232,13 @@
   },
   {
     "hash": "00CFD0621C9F977F",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_civilian_editor_m_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_civilian_editor_m_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "003F95DBC859B373",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_f_actor_v4"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_f_actor_v4.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00BCFFE1333F5522",
@@ -364317,9 +364254,8 @@
   },
   {
     "hash": "005DC32D46D9F46D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_nude_v10"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_nude_v10.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00BDD1B799EF5615",
@@ -364340,9 +364276,8 @@
   },
   {
     "hash": "000D92B112F322B8",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_guard_joe_m_heroa_v1"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_guard_joe_m_heroa_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00E069D6E600A81C",
@@ -364356,9 +364291,8 @@
   },
   {
     "hash": "009CCF01F0882F8C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_f_actor_v8"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_f_actor_v8.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0045048AA3325075",
@@ -364382,9 +364316,8 @@
   },
   {
     "hash": "003C19E5EABFF4FE",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_shamrock_cameracrew_01_f"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/charset_shamrock_cameracrew_01_f.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00E28A742CA52C0F",
@@ -364394,9 +364327,8 @@
   },
   {
     "hash": "0050BEBB50A1C585",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_heroa_v8"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_heroa_v8.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0009A6AFEB15B348",
@@ -364453,9 +364385,8 @@
   },
   {
     "hash": "00EC5312FCFFE823",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_f_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_f_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00BAD53966839FC5",
@@ -364530,21 +364461,18 @@
   },
   {
     "hash": "00774ED8F784BC55",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_guard_joe_m_nude_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_guard_joe_m_nude_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "003FA9A5F41F4709",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_nude_v7"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_nude_v7.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00A73B6AB4CE9845",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_nude_v5"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_nude_v5.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00B8305019EB8427",
@@ -364559,9 +364487,8 @@
   },
   {
     "hash": "005C44A86B9B3409",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_guard_joe_m_actor_v1"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_guard_joe_m_actor_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00BA39A231C77FAC",
@@ -364576,9 +364503,8 @@
   },
   {
     "hash": "0007A2B6DD93153E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_cameracrew_01_m_heroa_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_cameracrew_01_m_heroa_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00DAA33E22D70D6C",
@@ -364587,15 +364513,13 @@
   },
   {
     "hash": "002A05B2D19107B4",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_cameracrew_01_m_nude_v3"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_cameracrew_01_m_nude_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "008E1A629BB76D1E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_actor_v4"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_actor_v4.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "002239E5574F69CA",
@@ -364621,9 +364545,8 @@
   },
   {
     "hash": "00E98847E732B5C1",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_shamrock_worker_entourage02_m"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/charset_shamrock_worker_entourage02_m.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00D69F876EB7C046",
@@ -364633,9 +364556,8 @@
   },
   {
     "hash": "00D5F2B561A5E7F4",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_heroa_v5"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_heroa_v5.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "001E2AB092021D04",
@@ -364705,9 +364627,8 @@
   },
   {
     "hash": "007F726FA642A7CE",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_nude_v1"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_nude_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "002E1F70FE093AAC",
@@ -364722,9 +364643,8 @@
   },
   {
     "hash": "00FD420994675C68",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_cameracrew_01_m_actor_v2"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_cameracrew_01_m_actor_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "005D60AEA26FAF94",
@@ -364817,9 +364737,8 @@
   },
   {
     "hash": "00506873683C09CE",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_cameracrew_01_f_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_cameracrew_01_f_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0061AAADDFC64A27",
@@ -364834,9 +364753,8 @@
   },
   {
     "hash": "0086A795ADC1AB97",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_f_actor_v5"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_f_actor_v5.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00860E5D73B0A64E",
@@ -364850,9 +364768,8 @@
   },
   {
     "hash": "00AE94EFC7F891CD",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_shamrock_cameracrew_01_m"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/charset_shamrock_cameracrew_01_m.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00CB0E4C2CE4B1FC",
@@ -364927,9 +364844,8 @@
   },
   {
     "hash": "0077FDF6E141C3BB",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_shamrock_worker_entourage01_m"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/charset_shamrock_worker_entourage01_m.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00E7759D4D121CB8",
@@ -364963,9 +364879,8 @@
   },
   {
     "hash": "00B259B5DA8212A0",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_shamrock_worker_enslaved_m_nude_v6"
+    "path": "[assembly:/_pro/characters/templates/sheep/char_shamrock_elusivetarget.template?/outfit_shamrock_worker_enslaved_m_nude_v6.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "000E4CABAA0E9BF5",
