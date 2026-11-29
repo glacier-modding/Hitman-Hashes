@@ -550629,9 +550629,8 @@
   },
   {
     "hash": "0012EB9C5A766C3A",
-    "path": "",
+    "path": "[assembly:/_pro/effects/templates/smoke/fx_smoke.template?/fx_e_smoke_incense_8x4.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "fx_e_smoke_incense_8x4",
     "subType": "template"
   },
   {
@@ -550673,9 +550672,8 @@
   },
   {
     "hash": "00C2595FAB67E08D",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_souppot.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_souppot",
     "subType": "template"
   },
   {
@@ -550687,9 +550685,8 @@
   },
   {
     "hash": "0029CEF5BE398BFF",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_hips_sitandactivate.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_hips_sitandactivate",
     "subType": "template"
   },
   {
@@ -550737,9 +550734,8 @@
   },
   {
     "hash": "00A1D3AA4C6F2320",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/trees_acacia.template?/acacia_10m_b_remastered.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "acacia_10m_b_remastered",
     "subType": "template"
   },
   {
@@ -550775,9 +550771,8 @@
   },
   {
     "hash": "005D28237EC7658C",
-    "path": "",
+    "path": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelper_smoothitemattacher.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_smoothitemattacher",
     "subType": "template"
   },
   {
@@ -550801,9 +550796,8 @@
   },
   {
     "hash": "00107D0D7E6DF493",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_voodoodollcraftingstation.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_voodoodollcraftingstation",
     "subType": "template"
   },
   {
@@ -550887,9 +550881,8 @@
   },
   {
     "hash": "006CC20B6B18A106",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/setpieces_hideinplainsight.template?/setpiece_lip_sit_play_guitar.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_lip_sit_play_guitar",
     "subType": "template"
   },
   {
@@ -550900,16 +550893,14 @@
   },
   {
     "hash": "00724A7B89C1B880",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_rum_drinking.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_rum_drinking",
     "subType": "template"
   },
   {
     "hash": "00F7D2FA2EC80EFE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/trees_lemon_a.template?/lemon_tree_i_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "lemon_tree_i_b",
     "subType": "template"
   },
   {
@@ -550939,9 +550930,8 @@
   },
   {
     "hash": "00BD00650C1CFDB1",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/dugong/dugong_pirate_gate_a.template?/grog_rope_fishing_hook_skull_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "grog_rope_fishing_hook_skull_b",
     "subType": "template"
   },
   {
@@ -550966,9 +550956,8 @@
   },
   {
     "hash": "007626845E02C828",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_grog_unique.template?/setpiecehelper_grog_voodoodollcraftingstation_voodoodoll.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_grog_voodoodollcraftingstation_voodoodoll",
     "subType": "template"
   },
   {
@@ -551062,16 +551051,14 @@
   },
   {
     "hash": "001678AF3A337AD5",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/world/levels/s03_l02_bulldog.template?/act_mr_sit_chair_table_drinkcoffe_075cm.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_mr_sit_chair_table_drinkcoffe_075cm",
     "subType": "template"
   },
   {
     "hash": "00B61D61EBF415ED",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/electronics/studio_equipment.template?/electric_bass_guitar_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "electric_bass_guitar_b",
     "subType": "template"
   },
   {
@@ -551094,16 +551081,14 @@
   },
   {
     "hash": "00B48776016A48B9",
-    "path": "",
+    "path": "[assembly:/_pro/design/templates/ld design assets/helpers_evergreen_selectableitems.template?/helper_evergreen_selectableitem_drumstick.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "helper_evergreen_selectableitem_drumstick",
     "subType": "template"
   },
   {
     "hash": "00CA1412EB4FDFA9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/trees_lemon_a.template?/lemon_tree_d_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "lemon_tree_d_b",
     "subType": "template"
   },
   {
@@ -551194,9 +551179,8 @@
   },
   {
     "hash": "00195B10849AE205",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/paintings/posters_raccoon_a.template?/motivational_poster_h_frameless.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "motivational_poster_h_frameless",
     "subType": "template"
   },
   {
@@ -551221,9 +551205,8 @@
   },
   {
     "hash": "0067789B1A1D54FF",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_cannonballdispenser.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_cannonballdispenser",
     "subType": "template"
   },
   {
@@ -551267,9 +551250,8 @@
   },
   {
     "hash": "00C515781B880277",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/rocky/scenario_grog_ea.brick].pc_entitytype",
     "gameFlags": 8,
-    "hint": "scene",
     "subType": "brick"
   },
   {
@@ -551328,9 +551310,8 @@
   },
   {
     "hash": "0079DA842454DF4C",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_grog_unique.template?/setpiecehelper_grog_voodoodollactorproxy.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_grog_voodoodollactorproxy",
     "subType": "template"
   },
   {
@@ -551355,9 +551336,8 @@
   },
   {
     "hash": "00701F824EC088B2",
-    "path": "",
+    "path": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_kukri.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "keyword_item_kukri",
     "subType": "template"
   },
   {
@@ -551382,23 +551362,20 @@
   },
   {
     "hash": "0060DA7285FEF321",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/dugong/dugong_pirate_gate_a.template?/grog_voodoo_gate_f.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "grog_voodoo_gate_f",
     "subType": "template"
   },
   {
     "hash": "002BD2FB06A454CA",
-    "path": "",
+    "path": "[assembly:/_pro/design/gamecore/events/eventtokens_props.template?/eventtoken_grog_rum_glass_liquidheight.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "eventtoken_grog_rum_glass_liquidheight",
     "subType": "template"
   },
   {
     "hash": "0048C842E168B1FD",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/dugong/dugong_pirate_gate_a.template?/grog_voodoo_gate_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "grog_voodoo_gate_b",
     "subType": "template"
   },
   {
@@ -551410,16 +551387,14 @@
   },
   {
     "hash": "00191F29EE067194",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/profession.template?/prof_grog_unique_targetsoup.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "prof_grog_unique_targetsoup",
     "subType": "template"
   },
   {
     "hash": "0047C29AEFC1DBFC",
-    "path": "",
+    "path": "[assembly:/_pro/_test/bertz/testscenes/capko_test.template?/act_mr_stand_lean_phone_text_wall.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_mr_stand_lean_phone_text_wall",
     "subType": "template"
   },
   {
@@ -551470,16 +551445,14 @@
   },
   {
     "hash": "00C0E89DF63FCC6C",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/setpieces_hideinplainsight.template?/setpiece_lip_lay_stranded.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_lip_lay_stranded",
     "subType": "template"
   },
   {
     "hash": "00AFF8051D1D8960",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/farm_props/apricot_crates_a.template?/fruit_crate_f.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "fruit_crate_f",
     "subType": "template"
   },
   {
@@ -551497,9 +551470,8 @@
   },
   {
     "hash": "008412F08FB0B7CA",
-    "path": "",
+    "path": "[assembly:/_pro/effects/templates/smoke/fx_steam.template?/fx_e_voodoodollsmoke_hand.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "fx_e_voodoodollsmoke_hand",
     "subType": "template"
   },
   {
@@ -551525,9 +551497,8 @@
   },
   {
     "hash": "00F986DFAA46C4DD",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_dugong_grog_startingoutfit_agent47_heroa_v0.entitytemplate].pc_entitytemplate",
     "gameFlags": 8,
-    "hint": "outfit_dugong_grog_startingoutfit_agent47_heroa_v0",
     "subType": "template"
   },
   {
@@ -551633,9 +551604,8 @@
   },
   {
     "hash": "00753134B3643C2A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/electronics/kitchen_electronics_a.template?/kitchen_stove_old_b_100cm_00_noknob.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "kitchen_stove_old_b_100cm_00_noknob",
     "subType": "template"
   },
   {
@@ -551691,9 +551661,8 @@
   },
   {
     "hash": "007EF584EFA37CBD",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/industrial/generators_a.template?/petrolgenerator_a_00_vrswitch.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "petrolgenerator_a_00_vrswitch",
     "subType": "template"
   },
   {
@@ -551782,9 +551751,8 @@
   },
   {
     "hash": "00695C272F0BD618",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_grog_unique.template?/tokenid_grog_voodoodoll_knockeddownbythrow.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "tokenid_grog_voodoodoll_knockeddownbythrow",
     "subType": "template"
   },
   {
@@ -551854,16 +551822,14 @@
   },
   {
     "hash": "006F90F7C69A7D07",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/trees_lemon_a.template?/lemon_tree_e_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "lemon_tree_e_b",
     "subType": "template"
   },
   {
     "hash": "001F84F04348980C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_miami_a.template?/draufganger_neon_light_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "draufganger_neon_light_b",
     "subType": "template"
   },
   {
@@ -551874,9 +551840,8 @@
   },
   {
     "hash": "008F5FB967520F30",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/electronics/electronics_sound_a.template?/loudspeaker_f_light.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "loudspeaker_f_light",
     "subType": "template"
   },
   {
@@ -551888,9 +551853,8 @@
   },
   {
     "hash": "0038407326594CCD",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/electronics/kitchen_electronics_a.template?/kitchen_stove_old_b_200cm_accident_vrknob.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "kitchen_stove_old_b_200cm_accident_vrknob",
     "subType": "template"
   },
   {
@@ -551939,9 +551903,8 @@
   },
   {
     "hash": "0075C8CD73B11CEB",
-    "path": "",
+    "path": "[assembly:/_pro/design/templates/ld design assets/helpers_evergreen_selectableitems.template?/helper_evergreen_selectableitem_pyrotechnicdevice.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "helper_evergreen_selectableitem_pyrotechnicdevice",
     "subType": "template"
   },
   {
@@ -552033,9 +551996,8 @@
   },
   {
     "hash": "0011071FEA285DBB",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/lamps/lamps_fashionshow_a.template?/lamp_fashionshow_medium_spot.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "lamp_fashionshow_medium_spot",
     "subType": "template"
   },
   {
@@ -552046,9 +552008,8 @@
   },
   {
     "hash": "007AA18FC07DE24E",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_bedmovepillow.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_bedmovepillow",
     "subType": "template"
   },
   {
@@ -552066,9 +552027,8 @@
   },
   {
     "hash": "001B1A64449612F7",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/world/levels/s03_l07_dugong.template?/act_grog_mr_stand_load_cannon.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_grog_mr_stand_load_cannon",
     "subType": "template"
   },
   {
@@ -552085,9 +552045,8 @@
   },
   {
     "hash": "00F88C7FB45FBAA3",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiece_italy_unique.template?/setpiece_octopus_cannonblast.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_octopus_cannonblast",
     "subType": "template"
   },
   {
@@ -552104,9 +552063,8 @@
   },
   {
     "hash": "00EBF713D80AFE94",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/charset_agent47_rockpack_dlc_03.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "charset_agent47_rockpack_dlc_03",
     "subType": "template"
   },
   {
@@ -552117,9 +552075,8 @@
   },
   {
     "hash": "0081F9821413BAEE",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/hokkaido/helpers_bellini.template?/helper_bellini_recursivephysicalityandvisibility.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "helper_bellini_recursivephysicalityandvisibility",
     "subType": "template"
   },
   {
@@ -552144,9 +552101,8 @@
   },
   {
     "hash": "00160BAC50F10738",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_rumdispenser.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_rumdispenser",
     "subType": "template"
   },
   {
@@ -552235,9 +552191,8 @@
   },
   {
     "hash": "0061DC861A981565",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_grog_unique.template?/tokenid_grog_voodoodollcraftingstation_ingredient.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "tokenid_grog_voodoodollcraftingstation_ingredient",
     "subType": "template"
   },
   {
@@ -552261,9 +552216,8 @@
   },
   {
     "hash": "00BADE340EB5E937",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/trees_alder_a.template?/alder_10m_fall_c_remaster.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "alder_10m_fall_c_remaster",
     "subType": "template"
   },
   {
@@ -552313,9 +552267,8 @@
   },
   {
     "hash": "00C681A64C9CF69A",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/eventtoken_grog_rum_hero_toast.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "eventtoken_grog_rum_hero_toast",
     "subType": "template"
   },
   {
@@ -552333,16 +552286,14 @@
   },
   {
     "hash": "00E5CED56183AC0A",
-    "path": "",
+    "path": "[assembly:/_pro/design/gamecore/keywords/keywordstates.template?/keyword_grog_explosive_rum_drank.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "keyword_grog_explosive_rum_drank",
     "subType": "template"
   },
   {
     "hash": "002E0F39D0868784",
-    "path": "",
+    "path": "[assembly:/_pro/design/logic/conditions.template?/keywordholdercondition.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "keywordholdercondition",
     "subType": "template"
   },
   {
@@ -552353,9 +552304,8 @@
   },
   {
     "hash": "00A8BAB7C45AF8F9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/trees_acacia.template?/acacia_10m_a_remastered.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "acacia_10m_a_remastered",
     "subType": "template"
   },
   {
@@ -552378,16 +552328,14 @@
   },
   {
     "hash": "0043E968EE14E406",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/world/levels/s03_l07_dugong.template?/act_grog_mr_stand_look_into_distance.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_grog_mr_stand_look_into_distance",
     "subType": "template"
   },
   {
     "hash": "00A46968953A0C90",
-    "path": "",
+    "path": "[assembly:/_pro/design/templates/ld design assets/helpers_evergreen_selectableitems.template?/helper_evergreen_selectableitem_r0arwildcat.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "helper_evergreen_selectableitem_r0arwildcat",
     "subType": "template"
   },
   {
@@ -552412,9 +552360,8 @@
   },
   {
     "hash": "000518CB0DDA3415",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/world/levels/s03_l07_dugong.template?/act_grog_mr_stand_wipe_sweat_100cm.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_grog_mr_stand_wipe_sweat_100cm",
     "subType": "template"
   },
   {
@@ -552425,9 +552372,8 @@
   },
   {
     "hash": "00932040A39A6CB4",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_sugardispenser.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_sugardispenser",
     "subType": "template"
   },
   {
@@ -552451,9 +552397,8 @@
   },
   {
     "hash": "00CB0D42E7991673",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/electronics/studio_equipment.template?/electric_bass_guitar_c.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "electric_bass_guitar_c",
     "subType": "template"
   },
   {
@@ -552464,9 +552409,8 @@
   },
   {
     "hash": "000902FF64BE5316",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/world/levels/s03_l07_dugong.template?/act_grog_mr_stand_fire_cannon.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_grog_mr_stand_fire_cannon",
     "subType": "template"
   },
   {
@@ -552503,9 +552447,8 @@
   },
   {
     "hash": "00CFEB829A979E54",
-    "path": "",
+    "path": "[assembly:/_pro/_test/bertz/testscenes/capko_test.template?/act_mr_stand_mourn.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_mr_stand_mourn",
     "subType": "template"
   },
   {
@@ -552523,9 +552466,8 @@
   },
   {
     "hash": "0000E55094BC4AEA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/furniture/modern_furniture_a.template?/coffee_table_modern_c_stone.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "coffee_table_modern_c_stone",
     "subType": "template"
   },
   {
@@ -552676,9 +552618,8 @@
   },
   {
     "hash": "0004FCC5FA5E8D2F",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/acts/mr_iteminteraction.template?/act_grog_mr_sit_chair_table_eatsoup_rarm_ontable_enter_b_l.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_grog_mr_sit_chair_table_eatsoup_rarm_ontable_enter_b_l",
     "subType": "template"
   },
   {
@@ -552704,9 +552645,8 @@
   },
   {
     "hash": "0072C7D84DF9DD38",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/rocky/vr_overrides_grog_ps4_vr1.brick].pc_entitytype",
     "gameFlags": 8,
-    "hint": "scene",
     "subType": "brick"
   },
   {
@@ -552723,9 +552663,8 @@
   },
   {
     "hash": "00C2E3A93036EBBF",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_grog_unique.template?/setpiecehelper_grog_voodoodollcraftingstation_ingredient.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_grog_voodoodollcraftingstation_ingredient",
     "subType": "template"
   },
   {
@@ -552744,9 +552683,8 @@
   },
   {
     "hash": "0029F9AD9A45A4EC",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_loadoutcontainer.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_loadoutcontainer",
     "subType": "template"
   },
   {
@@ -552757,16 +552695,14 @@
   },
   {
     "hash": "008ABEE01ABAB332",
-    "path": "",
+    "path": "[assembly:/_pro/design/logic.template?/entityref_buffer.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "entityref_buffer",
     "subType": "template"
   },
   {
     "hash": "005E429BD85EAB6C",
-    "path": "",
+    "path": "[assembly:/_pro/_test/joakimm/scenes/furtest.template?/light.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "light",
     "subType": "template"
   },
   {
@@ -552783,9 +552719,8 @@
   },
   {
     "hash": "00F0A15B5C3E2E3C",
-    "path": "",
+    "path": "[assembly:/_pro/_test/bertz/testscenes/capko_test.template?/act_mr_stand_armsside_basic.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_mr_stand_armsside_basic",
     "subType": "template"
   },
   {
@@ -552823,9 +552758,8 @@
   },
   {
     "hash": "008C25A980CC5D71",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_grog_unique.template?/setpiecehelper_grog_voodoodollcraftingstation.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_grog_voodoodollcraftingstation",
     "subType": "template"
   },
   {
@@ -552871,9 +552805,8 @@
   },
   {
     "hash": "00600AB39C95974F",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_suspended_gibbet.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_suspended_gibbet",
     "subType": "template"
   },
   {
@@ -552897,16 +552830,14 @@
   },
   {
     "hash": "004EDA7F94A61C48",
-    "path": "",
+    "path": "[assembly:/_pro/effects/templates/liquid/fx_liquid.template?/fx_e_soup_splash.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "fx_e_soup_splash",
     "subType": "template"
   },
   {
     "hash": "00FA0725CA0D4FCC",
-    "path": "",
+    "path": "[assembly:/_pro/_test/ebbe/mystery mansion props library.template?/lamp_oil_old_a_00_01.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "lamp_oil_old_a_00_01",
     "subType": "template"
   },
   {
@@ -552917,9 +552848,8 @@
   },
   {
     "hash": "00B0945AB58F91B7",
-    "path": "",
+    "path": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelper_itemdispenser.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_itemdispenser",
     "subType": "template"
   },
   {
@@ -552950,9 +552880,8 @@
   },
   {
     "hash": "0084D45036BCE592",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/electronics/kitchen_electronics_a.template?/kitchen_stove_old_b_100cm_accident_vrknob.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "kitchen_stove_old_b_100cm_accident_vrknob",
     "subType": "template"
   },
   {
@@ -552963,9 +552892,8 @@
   },
   {
     "hash": "00E18C9C93C7B00A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/decorative/vases_mumbai_a.template?/vase_street_palm_d.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "vase_street_palm_d",
     "subType": "template"
   },
   {
@@ -552989,9 +552917,8 @@
   },
   {
     "hash": "00C76A1216FA124D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/trees_alder_a.template?/alder_10m_summer_c_grog.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "alder_10m_summer_c_grog",
     "subType": "template"
   },
   {
@@ -553041,16 +552968,14 @@
   },
   {
     "hash": "001C37A6C87D65FC",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/world/levels/s03_l02_bulldog.template?/act_fr_stand_tough_armscrossed.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_fr_stand_tough_armscrossed",
     "subType": "template"
   },
   {
     "hash": "0049D39A9A1DC102",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/fox/assets_fox_a.template?/metal_bucket_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "metal_bucket_a",
     "subType": "template"
   },
   {
@@ -553159,16 +553084,14 @@
   },
   {
     "hash": "0080442A93A8D707",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/furniture/cabinet_fitted_a.template?/cabinet_fitted_wooden_bar_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "cabinet_fitted_wooden_bar_b",
     "subType": "template"
   },
   {
     "hash": "00D0BFBBEA1862B5",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/sculptures/gravestones_a.template?/gravestone_italy_e_darker.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "gravestone_italy_e_darker",
     "subType": "template"
   },
   {
@@ -553191,16 +553114,14 @@
   },
   {
     "hash": "004945A820F7212B",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/wet/scene_wet_gladiolus.entity].pc_entitytemplate",
     "gameFlags": 8,
-    "hint": "scene",
     "subType": "scene"
   },
   {
     "hash": "00BD02D350758ADD",
-    "path": "",
+    "path": "[assembly:/_pro/design/logic/valueint.template?/valueint_bools.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "valueint_bools",
     "subType": "template"
   },
   {
@@ -553217,16 +553138,14 @@
   },
   {
     "hash": "004C379B163804E7",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/dugong/dugong_pirate_gate_a.template?/grog_rope_fishing_hook_skull_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "grog_rope_fishing_hook_skull_a",
     "subType": "template"
   },
   {
     "hash": "00E6BC115A34EA21",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/rocky/mission_grog.brick].pc_entitytype",
     "gameFlags": 8,
-    "hint": "scene",
     "subType": "brick"
   },
   {
@@ -553286,9 +553205,8 @@
   },
   {
     "hash": "00E52AEE788AA981",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/wet/scenario_gladiolus_level1.brick].pc_entitytype",
     "gameFlags": 8,
-    "hint": "scene",
     "subType": "brick"
   },
   {
@@ -553333,9 +553251,8 @@
   },
   {
     "hash": "004B76071219E80C",
-    "path": "",
+    "path": "[assembly:/_pro/_test/stephann/templates/embassy/pottery_shop.template?/vase_ceramic_tentacles_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "vase_ceramic_tentacles_a",
     "subType": "template"
   },
   {
@@ -553384,9 +553301,8 @@
   },
   {
     "hash": "00AE77E0BC8BAD44",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_sugardispenser_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_sugardispenser_b",
     "subType": "template"
   },
   {
@@ -553415,9 +553331,8 @@
   },
   {
     "hash": "0038BC93E3BF13F7",
-    "path": "",
+    "path": "[assembly:/_pro/design/geotag.template?/geotag_studio.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "geotag_studio",
     "subType": "template"
   },
   {
@@ -553450,9 +553365,8 @@
   },
   {
     "hash": "0079352045B6A6BD",
-    "path": "",
+    "path": "[assembly:/_pro/effects/templates/liquid/fx_liquid.template?/fx_e_voodoo_splash.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "fx_e_voodoo_splash",
     "subType": "template"
   },
   {
@@ -553487,9 +553401,8 @@
   },
   {
     "hash": "004183085094C1ED",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_dugong_grog_reward_agent47_heroa_v0.entitytemplate].pc_entitytemplate",
     "gameFlags": 8,
-    "hint": "outfit_dugong_grog_reward_agent47_heroa_v0",
     "subType": "template"
   },
   {
@@ -553508,16 +553421,14 @@
   },
   {
     "hash": "00667A5682690B86",
-    "path": "",
+    "path": "[assembly:/_pro/_test/bertz/testscenes/capko_test.template?/act_mr_stand_nervous.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_mr_stand_nervous",
     "subType": "template"
   },
   {
     "hash": "00AF86367A656A73",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_plasticring_place.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_plasticring_place",
     "subType": "template"
   },
   {
@@ -553567,9 +553478,8 @@
   },
   {
     "hash": "008F08EB1B7667B6",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/charset_agent47_rockpack_dlc_01.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "charset_agent47_rockpack_dlc_01",
     "subType": "template"
   },
   {
@@ -553593,9 +553503,8 @@
   },
   {
     "hash": "00C9EFE559A793C3",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/rocky/outfits_grog.brick].pc_entitytype",
     "gameFlags": 8,
-    "hint": "scene",
     "subType": "brick"
   },
   {
@@ -553631,16 +553540,14 @@
   },
   {
     "hash": "00B02C996F252D4A",
-    "path": "",
+    "path": "[assembly:/_pro/_test/bertz/testscenes/capko_test.template?/act_mr_stand_lean_shoulder_right_smoke_wall.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_mr_stand_lean_shoulder_right_smoke_wall",
     "subType": "template"
   },
   {
     "hash": "001729AE38FA1954",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_agent47_rockpack_dlc_01_heroa_v0.entitytemplate].pc_entitytemplate",
     "gameFlags": 8,
-    "hint": "outfit_agent47_rockpack_dlc_01_heroa_v0",
     "subType": "template"
   },
   {
@@ -553676,9 +553583,8 @@
   },
   {
     "hash": "004CCF9E4822411C",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/world/levels/s03_l07_dugong.template?/act_grog_fr_stand_crying.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_grog_fr_stand_crying",
     "subType": "template"
   },
   {
@@ -553703,9 +553609,8 @@
   },
   {
     "hash": "001ED41A136FA1BC",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/plants/plants_potplants_b.template?/flowerpot_sizec_bulldog_d.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "flowerpot_sizec_bulldog_d",
     "subType": "template"
   },
   {
@@ -553723,9 +553628,8 @@
   },
   {
     "hash": "008D78AE9BBD06D6",
-    "path": "",
+    "path": "[assembly:/_pro/design/templates/ld design assets/helpers_evergreen_selectableitems.template?/helper_evergreen_selectableitem_thewildroseballer.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "helper_evergreen_selectableitem_thewildroseballer",
     "subType": "template"
   },
   {
@@ -553807,16 +553711,14 @@
   },
   {
     "hash": "008E2D6C60CD0074",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/rocky/scenario_grog.brick].pc_entitytype",
     "gameFlags": 8,
-    "hint": "scene",
     "subType": "brick"
   },
   {
     "hash": "00022817C26FEF69",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/rocky/scene_grog.entity].pc_entitytemplate",
     "gameFlags": 8,
-    "hint": "scene",
     "subType": "scene"
   },
   {
@@ -553840,9 +553742,8 @@
   },
   {
     "hash": "0092139759C96CEC",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_orange_dispenser_tree_i.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_orange_dispenser_tree_i",
     "subType": "template"
   },
   {
@@ -553854,9 +553755,8 @@
   },
   {
     "hash": "00A5E9DB70F3A13A",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/profession.template?/prof_grog_unique_targetboom.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "prof_grog_unique_targetboom",
     "subType": "template"
   },
   {
@@ -553889,9 +553789,8 @@
   },
   {
     "hash": "0013DDD3925C0F5C",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_painting.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_painting",
     "subType": "template"
   },
   {
@@ -553909,9 +553808,8 @@
   },
   {
     "hash": "00B56AE49EA3CB00",
-    "path": "",
+    "path": "[assembly:/_pro/effects/templates/misc/fx_boilingfood.template?/fx_boiling_spaghetti_bolognese_voodoosoup.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "fx_boiling_spaghetti_bolognese_voodoosoup",
     "subType": "template"
   },
   {
@@ -553949,9 +553847,8 @@
   },
   {
     "hash": "00AC402A3FF5A8C5",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_respawnable_orange.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_respawnable_orange",
     "subType": "template"
   },
   {
@@ -554026,9 +553923,8 @@
   },
   {
     "hash": "008FD2591B328E51",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_agent47_rockpack_dlc_02_heroa_v0.entitytemplate].pc_entitytemplate",
     "gameFlags": 8,
-    "hint": "outfit_agent47_rockpack_dlc_02_heroa_v0",
     "subType": "template"
   },
   {
@@ -554039,9 +553935,8 @@
   },
   {
     "hash": "00005F930E4B65F1",
-    "path": "",
+    "path": "[assembly:/_pro/cinematics/h3_props/template/tables.template?/solid_wooden_table_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "solid_wooden_table_b",
     "subType": "template"
   },
   {
@@ -554090,9 +553985,8 @@
   },
   {
     "hash": "00E959B6E78604CF",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/rocky/scene_rambutan_level2.entity].pc_entitytemplate",
     "gameFlags": 8,
-    "hint": "scene",
     "subType": "scene"
   },
   {
@@ -554110,9 +554004,8 @@
   },
   {
     "hash": "00ACE08410D3104E",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_grog_unique.template?/setpiecehelper_grog_voodoodollcraftingstation_bop.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_grog_voodoodollcraftingstation_bop",
     "subType": "template"
   },
   {
@@ -554142,9 +554035,8 @@
   },
   {
     "hash": "004C422170A2FDE2",
-    "path": "",
+    "path": "[assembly:/_pro/effects/templates/smoke/fx_smoke.template?/fx_e_smoke_groundmist_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "fx_e_smoke_groundmist_a",
     "subType": "template"
   },
   {
@@ -554162,16 +554054,14 @@
   },
   {
     "hash": "00AEBC38817E5FC0",
-    "path": "",
+    "path": "[assembly:/_pro/_test/bertz/testscenes/capko_test.template?/act_mr_stand_lean_back_100cm.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_mr_stand_lean_back_100cm",
     "subType": "template"
   },
   {
     "hash": "00067F20819089C9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/electronics/kitchen_electronics_a.template?/kitchen_stove_block_a_accident_vrknob.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "kitchen_stove_block_a_accident_vrknob",
     "subType": "template"
   },
   {
@@ -554252,9 +554142,8 @@
   },
   {
     "hash": "002F249510C09C72",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/utensils/kitchen_utensils_a.template?/food_plate_spaghetti_a_00.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "food_plate_spaghetti_a_00",
     "subType": "template"
   },
   {
@@ -554265,16 +554154,14 @@
   },
   {
     "hash": "007D2CFFB0368E69",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_ghost.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_ghost",
     "subType": "template"
   },
   {
     "hash": "00DC401F18F97B02",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/profession.template?/prof_grog_unique_targetrum.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "prof_grog_unique_targetrum",
     "subType": "template"
   },
   {
@@ -554293,9 +554180,8 @@
   },
   {
     "hash": "00452AACEF126012",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/electronics/kitchen_electronics_a.template?/kitchen_stove_old_b_200cm_00_noknob.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "kitchen_stove_old_b_200cm_00_noknob",
     "subType": "template"
   },
   {
@@ -554326,9 +554212,8 @@
   },
   {
     "hash": "000C04C03FB71335",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_gunpowderdispenser.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_gunpowderdispenser",
     "subType": "template"
   },
   {
@@ -554339,9 +554224,8 @@
   },
   {
     "hash": "0054304DCF228BF2",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/setpieces_hideinplainsight.template?/setpiece_lip_sit_tablering.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_lip_sit_tablering",
     "subType": "template"
   },
   {
@@ -554359,16 +554243,14 @@
   },
   {
     "hash": "00B825E0DD25D6C2",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/climable_vine_a.template?/climbable_vine_b_2m.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "climbable_vine_b_2m",
     "subType": "template"
   },
   {
     "hash": "00B5ACA3287C6719",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/world/levels/s03_l07_dugong.template?/act_grog_fr_stand_drink_100cm.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_grog_fr_stand_drink_100cm",
     "subType": "template"
   },
   {
@@ -554386,9 +554268,8 @@
   },
   {
     "hash": "00415A13D7E9CC97",
-    "path": "",
+    "path": "[assembly:/_pro/_test/bertz/testscenes/capko_test.template?/act_mr_stand_powerstance.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_mr_stand_powerstance",
     "subType": "template"
   },
   {
@@ -554399,9 +554280,8 @@
   },
   {
     "hash": "0080D5A1426ED6B4",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_agent47_chinesenewyear2027_heroa_v0.entitytemplate].pc_entitytemplate",
     "gameFlags": 8,
-    "hint": "outfit_agent47_chinesenewyear2027_heroa_v0",
     "subType": "template"
   },
   {
@@ -554419,9 +554299,8 @@
   },
   {
     "hash": "00FFFD7910243121",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/wet/scenario_gladiolus_overridestartingloc.brick].pc_entitytype",
     "gameFlags": 8,
-    "hint": "scene",
     "subType": "brick"
   },
   {
@@ -554456,9 +554335,8 @@
   },
   {
     "hash": "00AB095AED747794",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/electronics/studio_equipment.template?/electric_guitar_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "electric_guitar_b",
     "subType": "template"
   },
   {
@@ -554504,16 +554382,14 @@
   },
   {
     "hash": "00E3AEB15C3A84A7",
-    "path": "",
+    "path": "[assembly:/_pro/design/templates/ld design assets/helpers_evergreen_selectableitems.template?/helper_evergreen_selectableitem_powerchordaguitar.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "helper_evergreen_selectableitem_powerchordaguitar",
     "subType": "template"
   },
   {
     "hash": "00AE04ED16BFBCDC",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/frontend/videodatabase/videodatabase_grog.entity].pc_entitytemplate",
     "gameFlags": 8,
-    "hint": "scene",
     "subType": "scene"
   },
   {
@@ -554544,9 +554420,8 @@
   },
   {
     "hash": "00B722CA97547F61",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/charset_dugong_grog_startingoutfit_agent47.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "charset_dugong_grog_startingoutfit_agent47",
     "subType": "template"
   },
   {
@@ -554584,9 +554459,8 @@
   },
   {
     "hash": "0036E62A55F2E95F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/electronics/studio_equipment.template?/electric_guitar_c.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "electric_guitar_c",
     "subType": "template"
   },
   {
@@ -554597,9 +554471,8 @@
   },
   {
     "hash": "00E2B4806F54F945",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_agent47_rockpack_dlc_03_heroa_v0.entitytemplate].pc_entitytemplate",
     "gameFlags": 8,
-    "hint": "outfit_agent47_rockpack_dlc_03_heroa_v0",
     "subType": "template"
   },
   {
@@ -554616,9 +554489,8 @@
   },
   {
     "hash": "00B506D3F61FA79C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/climable_vine_a.template?/climbable_vine_b_base.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "climbable_vine_b_base",
     "subType": "template"
   },
   {
@@ -554648,9 +554520,8 @@
   },
   {
     "hash": "0075455C763B21F8",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/pipes/pipefish.template?/pipefish_d20_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "pipefish_d20_b",
     "subType": "template"
   },
   {
@@ -554662,9 +554533,8 @@
   },
   {
     "hash": "00493765454B5233",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/world/levels/s03_l02_bulldog.template?/act_filur_fr_lilith_stand_lean_read_100cm.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_filur_fr_lilith_stand_lean_read_100cm",
     "subType": "template"
   },
   {
@@ -554696,16 +554566,14 @@
   },
   {
     "hash": "004808C554FA94E3",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_grog_unique.template?/tokenid_grog_voodoodollcraftingstation_actorhasingredient.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "tokenid_grog_voodoodollcraftingstation_actorhasingredient",
     "subType": "template"
   },
   {
     "hash": "00C3F9F26CA484A0",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/charset_agent47_rockpack_dlc_02.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "charset_agent47_rockpack_dlc_02",
     "subType": "template"
   },
   {
@@ -554777,16 +554645,14 @@
   },
   {
     "hash": "00C7B1AC716097CE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/furniture/cabinet_fitted_a.template?/cabinet_fitted_wooden_bar_e.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "cabinet_fitted_wooden_bar_e",
     "subType": "template"
   },
   {
     "hash": "006A2F74347C796D",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_destructiblethicket.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_destructiblethicket",
     "subType": "template"
   },
   {
@@ -554926,23 +554792,20 @@
   },
   {
     "hash": "00BFAE4F8E4DF7FB",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_mapmarker.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_mapmarker",
     "subType": "template"
   },
   {
     "hash": "00E8A6B11AC465FE",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/charset_agent47_chinesenewyear2027.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "charset_agent47_chinesenewyear2027",
     "subType": "template"
   },
   {
     "hash": "00D39B9771E8F29C",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/acts/mr_iteminteraction.template?/act_grog_mr_sit_chair_table_eatsoup_enter_b_l_tendteeth.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_grog_mr_sit_chair_table_eatsoup_enter_b_l_tendteeth",
     "subType": "template"
   },
   {
@@ -554954,9 +554817,8 @@
   },
   {
     "hash": "00D68CE8A8AF0E12",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/rocky/scenario_grog_audio.brick].pc_entitytype",
     "gameFlags": 8,
-    "hint": "scene",
     "subType": "brick"
   },
   {
@@ -554987,9 +554849,8 @@
   },
   {
     "hash": "00A802E8A9705DF6",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_grog_unique.template?/setpiecehelper_grog_ghost_visibility.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_grog_ghost_visibility",
     "subType": "template"
   },
   {
@@ -555026,9 +554887,8 @@
   },
   {
     "hash": "002192DEB77D9218",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/paintings/picture_frames_a.template?/picture_frame_40x40mounted_f.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "picture_frame_40x40mounted_f",
     "subType": "template"
   },
   {
@@ -555072,16 +554932,14 @@
   },
   {
     "hash": "0088C9F5E97B0328",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/harbour_props/harbour_props.template?/dugong_net_hanging_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "dugong_net_hanging_a",
     "subType": "template"
   },
   {
     "hash": "00E17176D42CF35C",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_starfishdispenser.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_starfishdispenser",
     "subType": "template"
   },
   {
@@ -555100,9 +554958,8 @@
   },
   {
     "hash": "0006C32BE6468609",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/decorative/vases_mumbai_a.template?/vase_street_palm_c.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "vase_street_palm_c",
     "subType": "template"
   },
   {
@@ -555132,16 +554989,14 @@
   },
   {
     "hash": "008B9D590B5F6075",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/decorative/carpets_a.template?/carpet_big_soft_pattern_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "carpet_big_soft_pattern_a",
     "subType": "template"
   },
   {
     "hash": "00BE8FAB8734C5EE",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/world/levels/s03_l07_dugong.template?/act_grog_fr_sit_deepchair_voodoo.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "act_grog_fr_sit_deepchair_voodoo",
     "subType": "template"
   },
   {
@@ -555166,9 +555021,8 @@
   },
   {
     "hash": "00191EEA0A03F5A9",
-    "path": "",
+    "path": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_generic.template?/ldhelper_incrementaltimer.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "ldhelper_incrementaltimer",
     "subType": "template"
   },
   {
@@ -555179,9 +555033,8 @@
   },
   {
     "hash": "00240028B50F4834",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/plants/plants_potplants_b.template?/pot_plant_bulldog_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "pot_plant_bulldog_a",
     "subType": "template"
   },
   {
@@ -555225,9 +555078,8 @@
   },
   {
     "hash": "009B1A46FA3360C6",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/charset_dugong_grog_reward_agent47.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "charset_dugong_grog_reward_agent47",
     "subType": "template"
   },
   {
@@ -555257,16 +555109,14 @@
   },
   {
     "hash": "00F948B95B21FCB7",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_flagpole.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_grog_flagpole",
     "subType": "template"
   },
   {
     "hash": "00B2676B57D168F6",
-    "path": "",
+    "path": "[assembly:/_pro/design/templates/ld design assets/helpers_evergreen_selectableitems.template?/helper_evergreen_selectableitem_guitarpick.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "helper_evergreen_selectableitem_guitarpick",
     "subType": "template"
   },
   {

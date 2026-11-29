@@ -12021,7 +12021,7 @@
   },
   {
     "hash": "00971F913BF351BA",
-    "path": "",
+    "path": "[assembly:/animationnetworks/world/levels/s03_l07_dugong/grog_mr_stand_load_cannon.aln].pc_rtn",
     "gameFlags": 8
   },
   {
@@ -12036,7 +12036,7 @@
   },
   {
     "hash": "006A305DC9BCE91C",
-    "path": "",
+    "path": "[assembly:/animationnetworks/world/levels/s03_l07_dugong/grog_fr_stand_crying.aln].pc_rtn",
     "gameFlags": 8
   },
   {
@@ -12046,12 +12046,12 @@
   },
   {
     "hash": "000C134B1FB12E10",
-    "path": "",
+    "path": "[assembly:/animationnetworks/world/levels/s03_l07_dugong/grog_fr_sit_deepchair_voodoo.aln].pc_rtn",
     "gameFlags": 8
   },
   {
     "hash": "00AF3D0BBBFFA914",
-    "path": "",
+    "path": "[assembly:/animationnetworks/world/levels/s03_l07_dugong/grog_mr_stand_look_into_distance.aln].pc_rtn",
     "gameFlags": 8
   },
   {
@@ -12071,7 +12071,7 @@
   },
   {
     "hash": "000B99D47BA5C3CB",
-    "path": "",
+    "path": "[assembly:/animationnetworks/world/levels/s03_l07_dugong/grog_mr_stand_wipe_sweat_100cm.aln].pc_rtn",
     "gameFlags": 8
   },
   {
@@ -12096,17 +12096,17 @@
   },
   {
     "hash": "00988CB013F03EAB",
-    "path": "",
+    "path": "[assembly:/animationnetworks/world/levels/s03_l02_bulldog/mr_sit_chair_table_drinkcoffe_075cm.aln].pc_rtn",
     "gameFlags": 8
   },
   {
     "hash": "00FC1AEF714829DC",
-    "path": "",
+    "path": "[assembly:/animationnetworks/world/levels/s03_l07_dugong/grog_mr_stand_fire_cannon.aln].pc_rtn",
     "gameFlags": 8
   },
   {
     "hash": "008CF6C08316B565",
-    "path": "",
+    "path": "[assembly:/animationnetworks/world/levels/s03_l07_dugong/grog_fr_stand_drink_100cm.aln].pc_rtn",
     "gameFlags": 8
   }
 ]
