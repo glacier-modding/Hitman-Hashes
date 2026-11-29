@@ -1,12 +1,12 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-90.03%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-90.04%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-21/71-blue.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-87.98%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.61%25-green.svg)
-![H3 Badge](https://img.shields.io/badge/H3%20Completion-98.53%25-green.svg)
+![H3 Badge](https://img.shields.io/badge/H3%20Completion-98.54%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-54.76%25-red.svg)
 ![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.48%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-77.35%25-yellow.svg)
@@ -69,9 +69,9 @@
 |RTLV     |154            |149          |96.75%            |3    |1.95%          |
 |SCDA     |956            |879          |91.95%            |0    |0.00%          |
 |SDEF     |518            |516          |99.61%            |0    |0.00%          |
-|TBLU     |61589          |60800        |98.72%            |752  |1.22%          |
+|TBLU     |61589          |60824        |98.76%            |728  |1.18%          |
 |TELI     |65725          |35704        |54.32%            |0    |0.00%          |
-|TEMP     |92714          |91074        |98.23%            |883  |0.95%          |
+|TEMP     |92714          |91098        |98.26%            |859  |0.93%          |
 |TEXD     |51527          |49400        |95.87%            |7    |0.01%          |
 |TEXT     |46904          |44805        |95.52%            |7    |0.01%          |
 |UICB     |486            |484          |99.59%            |0    |0.00%          |
