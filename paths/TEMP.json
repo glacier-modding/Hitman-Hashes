@@ -516653,7 +516653,7 @@
   },
   {
     "hash": "00A1C31FEC2956D8",
-    "path": "",
+    "path": "[assembly:/_pro/_test/alanb/geometry/backdrop_signs.wl2?/backdrop_frame_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -519566,9 +519566,8 @@
   },
   {
     "hash": "0066E8DC4717FE95",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/lamps/lamp_rigs_fashionshow_a.wl2?/lamp_fashionshow_rig_shatter_a.linkedprim].pc_entitytype",
     "gameFlags": 128,
-    "hint": "shattersystem",
     "subType": "template"
   },
   {
@@ -536757,10 +536756,9 @@
   },
   {
     "hash": "00F56E6E45AFED6D",
-    "path": "",
+    "path": "[assembly:/_pro/items/geometry/tools/ir_thermometer.wl2?/ir_thermometer_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "ir_thermometer_a"
+    "subType": "template"
   },
   {
     "hash": "003C43DBC221A24B",
@@ -539419,9 +539417,8 @@
   },
   {
     "hash": "00968D3EEDDED4D4",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/clothing/hanging_sports_pack_shirt_a.template?/hanging_sports_pack_shirt_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "hanging_sports_pack_shirt_b",
     "subType": "template"
   },
   {
@@ -539663,9 +539660,8 @@
   },
   {
     "hash": "00B7D54F11C3384A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/clothing/hanging_sports_pack_shirt_a.template?/hanging_sports_pack_shirt_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "hanging_sports_pack_shirt_a",
     "subType": "template"
   },
   {
@@ -539760,9 +539756,8 @@
   },
   {
     "hash": "0088BE6AE352C9EE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/clothing/football_shoe_prop_a.template?/football_shoe_prop_a_right.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "football_shoe_prop_a_right",
     "subType": "template"
   },
   {
@@ -540102,9 +540097,8 @@
   },
   {
     "hash": "000D00F925C34FCA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/clothing/football_shoe_prop_a.template?/football_shoe_prop_a_left.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "football_shoe_prop_a_left",
     "subType": "template"
   },
   {
@@ -540237,7 +540231,7 @@
   },
   {
     "hash": "00CFD8835F57FB79",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/clothing/football_shoe_prop_a.wl2?/football_shoe_prop_a_right.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -540303,9 +540297,8 @@
   },
   {
     "hash": "00F05CFEE62A6FDE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/clothing/hanging_sports_pack_shirt_a.wl2?/hanging_sports_pack_shirt_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -540535,7 +540528,7 @@
   },
   {
     "hash": "00F8591965408D3F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/clothing/football_shoe_prop_a.wl2?/football_shoe_prop_a_left.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -540887,9 +540880,8 @@
   },
   {
     "hash": "00CD1BF668A9E34E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/croquet_set_a.wl2?/croquet_set_stand_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -540968,9 +540960,8 @@
   },
   {
     "hash": "008E9C87C208BE87",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/plants_cannabis_a.template?/template_cannabis_pot_c.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "template_cannabis_pot_c",
     "subType": "template"
   },
   {
@@ -541273,9 +541264,8 @@
   },
   {
     "hash": "0060307DF9AF76E3",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/plants_cannabis_a.template?/template_cannabis_pot_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "template_cannabis_pot_a",
     "subType": "template"
   },
   {
@@ -542016,9 +542006,8 @@
   },
   {
     "hash": "0029168B03E622E6",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/croquet_set_a.template?/croquet_set_mallet_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "croquet_set_mallet_b",
     "subType": "template"
   },
   {
@@ -542219,9 +542208,8 @@
   },
   {
     "hash": "0054F5121F5446A7",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/plants_cannabis_a.template?/template_cannabis_pot_e.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "template_cannabis_pot_e",
     "subType": "template"
   },
   {
@@ -542427,9 +542415,8 @@
   },
   {
     "hash": "00F3C109E5454291",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/croquet_set_a.wl2?/croquet_set_ball_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -542763,9 +542750,8 @@
   },
   {
     "hash": "00A7F83D33F08F21",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/croquet_set_a.template?/croquet_set_ball_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "croquet_set_ball_a",
     "subType": "template"
   },
   {
@@ -542825,9 +542811,8 @@
   },
   {
     "hash": "00C458514219B67C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/croquet_set_a.template?/croquet_set_mallet_c.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "croquet_set_mallet_c",
     "subType": "template"
   },
   {
@@ -543020,7 +543005,7 @@
   },
   {
     "hash": "00498DE0EDDA58E1",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/food/cookie_bag_greentini_a.wl2?/cookie_bag_greentini_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -543174,7 +543159,7 @@
   },
   {
     "hash": "0028F907F5BED2E0",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/croquet_set_a.wl2?/croquet_set_mallet_d.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -543418,9 +543403,8 @@
   },
   {
     "hash": "00C18AD621CC5AB9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/croquet_set_a.template?/croquet_set_stand_a_mallets.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "croquet_set_stand_a_mallets",
     "subType": "template"
   },
   {
@@ -543585,7 +543569,7 @@
   },
   {
     "hash": "00B402E7D76E3A1A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/food/cane_package_greentini_a.wl2?/cane_package_greentini_open_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -544110,7 +544094,7 @@
   },
   {
     "hash": "00C86C8881A6938C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/croquet_set_a.wl2?/croquet_set_mallet_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -544371,9 +544355,8 @@
   },
   {
     "hash": "0079A35EF2FED570",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/croquet_set_a.template?/croquet_set_mallet_d.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "croquet_set_mallet_d",
     "subType": "template"
   },
   {
@@ -544390,9 +544373,8 @@
   },
   {
     "hash": "005E428EA484DF2C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/croquet_set_a.template?/croquet_set_ball_c.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "croquet_set_ball_c",
     "subType": "template"
   },
   {
@@ -544853,9 +544835,8 @@
   },
   {
     "hash": "006DAE08FEFD8D34",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/croquet_set_a.template?/croquet_set_ball_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "croquet_set_ball_b",
     "subType": "template"
   },
   {
@@ -545156,7 +545137,7 @@
   },
   {
     "hash": "0086828986318815",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/croquet_set_a.wl2?/croquet_set_hoop_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -545241,9 +545222,8 @@
   },
   {
     "hash": "00A8654AC888B622",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/plants_cannabis_a.template?/template_cannabis_wire_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "template_cannabis_wire_a",
     "subType": "template"
   },
   {
@@ -545272,7 +545252,7 @@
   },
   {
     "hash": "00F4EA370D7BD7F7",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/accessories/geometry/male_reg_hats.wl2?/hat_cap_mlb_flexfit.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -545517,9 +545497,8 @@
   },
   {
     "hash": "00FD9D1404C5D58C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/croquet_set_a.template?/croquet_set_ball_d.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "croquet_set_ball_d",
     "subType": "template"
   },
   {
@@ -545562,9 +545541,8 @@
   },
   {
     "hash": "002982EA40A195F8",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/croquet_set_a.template?/croquet_set_hoop_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "croquet_set_hoop_a",
     "subType": "template"
   },
   {
@@ -545599,7 +545577,7 @@
   },
   {
     "hash": "00752664CC2BD685",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/croquet_set_a.wl2?/croquet_set_peg_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -545647,7 +545625,7 @@
   },
   {
     "hash": "00025B237BB7BCA4",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/croquet_set_a.wl2?/croquet_set_mallet_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -545677,9 +545655,8 @@
   },
   {
     "hash": "00CE020F4DDEF9F8",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/misc/joint_rolling_tray_a.template?/joint_rolling_tray_a_lbc.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "joint_rolling_tray_a_lbc",
     "subType": "template"
   },
   {
@@ -545703,9 +545680,8 @@
   },
   {
     "hash": "006DE129D9D1BE4F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/plants_cannabis_a.template?/template_cannabis_pot_d.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "template_cannabis_pot_d",
     "subType": "template"
   },
   {
@@ -545766,9 +545742,8 @@
   },
   {
     "hash": "00074E7D7C021D8E",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/body.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -546044,7 +546019,7 @@
   },
   {
     "hash": "00C6FAF29A3F570D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/croquet_set_a.wl2?/croquet_set_mallet_c.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -546173,7 +546148,7 @@
   },
   {
     "hash": "005238F81AF13D09",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/food/cookie_bag_greentini_a.wl2?/cookie_bag_greentini_open_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -546349,9 +546324,8 @@
   },
   {
     "hash": "00243189EAAD0102",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/croquet_set_a.template?/croquet_set_mallet_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "croquet_set_mallet_a",
     "subType": "template"
   },
   {
@@ -546362,9 +546336,8 @@
   },
   {
     "hash": "0050ACBEAB5C9832",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/croquet_set_a.template?/croquet_set_peg_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "croquet_set_peg_a",
     "subType": "template"
   },
   {
@@ -546608,9 +546581,8 @@
   },
   {
     "hash": "007CAB08E484D673",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/croquet_set_a.template?/croquet_set_stand_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "croquet_set_stand_a",
     "subType": "template"
   },
   {
@@ -546705,7 +546677,7 @@
   },
   {
     "hash": "0078311F1C215FD4",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/misc/joint_rolling_tray_a.wl2?/joint_rolling_tray_a_lbc.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -546903,9 +546875,8 @@
   },
   {
     "hash": "00E489FB8AD771C4",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31003_start03.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547033,16 +547004,14 @@
   },
   {
     "hash": "00A494CB00E4298E",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31036_podb1b3cntd.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "00353570B1FF77AE",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31131_podanswrb3nobnobroc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547078,9 +547047,8 @@
   },
   {
     "hash": "002B3F76E0B184FC",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31138_podcnfrntnoc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547117,9 +547085,8 @@
   },
   {
     "hash": "00EEC5C890C1EF72",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31090_outgrdfancht.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547144,9 +547111,8 @@
   },
   {
     "hash": "00AFA118C890FF8B",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/opulent/34000_elusive/34000_greentini/greentini_story/dt34313_frmwrkrscht.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547157,9 +547123,8 @@
   },
   {
     "hash": "0075AF1EBC02E2F5",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31127_podanswra2nob.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547171,9 +547136,8 @@
   },
   {
     "hash": "00385088146D70D6",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31134_podstartnoc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547197,9 +547161,8 @@
   },
   {
     "hash": "00C93441E82BFC74",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31137_podanswra3noc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547222,9 +547185,8 @@
   },
   {
     "hash": "0018E8F0DF3A923F",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31055_srvrchck1.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547302,9 +547264,8 @@
   },
   {
     "hash": "00C2F6CFB4E4B8E9",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31125_podstartnob.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547328,9 +547289,8 @@
   },
   {
     "hash": "00801B2A487B37C5",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31035_podanswrb4.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547378,16 +547338,14 @@
   },
   {
     "hash": "0089E3790A0BDE0F",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31132_podanswrb4nob.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "00B2C2D80FE39B0F",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31044_podpstblckout.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547429,9 +547387,8 @@
   },
   {
     "hash": "007CD6D6FDF305B2",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31017_ndadone.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547632,9 +547589,8 @@
   },
   {
     "hash": "00A6842261C3B5D3",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31133_podb1b3cntdnob.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547773,9 +547729,8 @@
   },
   {
     "hash": "0039CA1C9B76FA11",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31024_podstart.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -547964,9 +547919,8 @@
   },
   {
     "hash": "00817B8716670B25",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/furniture/confrence_room_table_shamrock.template?/confrence_room_table_shamrock.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "confrence_room_table_shamrock",
     "subType": "template"
   },
   {
@@ -548001,16 +547955,14 @@
   },
   {
     "hash": "00A234BA4386761D",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31088_incrwedcht.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "005384E7340080B6",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31023_podsetup.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548021,9 +547973,8 @@
   },
   {
     "hash": "0026A933081CA638",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31050_offcsubstart.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548040,23 +547991,20 @@
   },
   {
     "hash": "00B2F0DBA034226D",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31077_inbrocrvl.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "00EEF28A44551D85",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31032_podanswrb1.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "00C61E7418EF31F5",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31116_offctrgtdthrctoneoff2.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548159,9 +548107,8 @@
   },
   {
     "hash": "00EFC930620F4803",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31034_podanswrb3.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548197,9 +548144,8 @@
   },
   {
     "hash": "007D7D778069E7A5",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31115_offctrgtdthrctoneoff1.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548222,9 +548168,8 @@
   },
   {
     "hash": "00F6885E96BA0D9C",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31087_podcrwcht.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548260,9 +548205,8 @@
   },
   {
     "hash": "00A7A8B4730C86D4",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31020_wlktobsmnt.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548292,9 +548236,8 @@
   },
   {
     "hash": "002EAA6261D0E60D",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31001_start02.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548347,9 +548290,8 @@
   },
   {
     "hash": "00F1862994F75019",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/opulent/34000_elusive/34000_greentini/greentini_story/dt34318_scrdnglhint.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548366,9 +548308,8 @@
   },
   {
     "hash": "00D36D47C3C4ABB3",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31146_podb1b3cntdnocnobroc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548440,9 +548381,8 @@
   },
   {
     "hash": "0061C777BFA6A074",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31041_podbrocfanboy.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548483,9 +548423,8 @@
   },
   {
     "hash": "006CC808D1413AAE",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31136_podanswra2noc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548502,9 +548441,8 @@
   },
   {
     "hash": "0051E02FF360C7BB",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31108_edtrm47approv.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548521,9 +548459,8 @@
   },
   {
     "hash": "003F0CC607B2F20C",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31117_offctrgtdthrctoneoff3.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548601,9 +548538,8 @@
   },
   {
     "hash": "00A6BEF5A1F8AA5F",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31142_podanswra2nobroc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548620,9 +548556,8 @@
   },
   {
     "hash": "000577054F9391AB",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31105_srvrdstrydrct.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548669,16 +548604,14 @@
   },
   {
     "hash": "00423BB6C6A7C875",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_handler/ds31020_exfltrt2.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "0001D31A9BF22DEA",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31029_podanswra3.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548763,9 +548696,8 @@
   },
   {
     "hash": "00759BA5C3A0E7DD",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31139_podanswrb1nocnobroc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548794,9 +548726,8 @@
   },
   {
     "hash": "00A1800F8769A14F",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31008_lvngrmoneoff.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548837,9 +548768,8 @@
   },
   {
     "hash": "00345E1CDAA1C642",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31130_podanswrb2borcnobroc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548952,9 +548882,8 @@
   },
   {
     "hash": "0051B2B402DF77D1",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31033_podanswrb2.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548971,9 +548900,8 @@
   },
   {
     "hash": "00E47E02D639653F",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31143_podanswra3nobroc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -548990,9 +548918,8 @@
   },
   {
     "hash": "001C02453F4526B2",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31004_lvngintrogang.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549052,9 +548979,8 @@
   },
   {
     "hash": "000EA6A12465C34E",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31140_podstartnobroc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549158,9 +549084,8 @@
   },
   {
     "hash": "00F3F12E3176A0AB",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31096_outbasedgrd.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549197,9 +549122,8 @@
   },
   {
     "hash": "00B8667B4285D897",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31019_lvngrm47plays2.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549248,9 +549172,8 @@
   },
   {
     "hash": "00690537E76BB2CF",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31145_podanswrb4nobroc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549344,9 +549267,8 @@
   },
   {
     "hash": "004AC463C749446D",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31028_podanswra2.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549357,9 +549279,8 @@
   },
   {
     "hash": "00EB0DFB57BEAA01",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31109_edtrm47clloutalt.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549558,9 +549479,8 @@
   },
   {
     "hash": "00E70DE629844892",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31110_edtrm47approvalt.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549578,9 +549498,8 @@
   },
   {
     "hash": "00907D597C7DC374",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31046_podpstblckout3.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549629,9 +549548,8 @@
   },
   {
     "hash": "00E58CCDEE3658DC",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31111_srvrcllmom.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549649,9 +549567,8 @@
   },
   {
     "hash": "00E1B08DEACBBCD2",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31031_podcnfrnt.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549669,9 +549586,8 @@
   },
   {
     "hash": "00B19DE419F3D14F",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31072_offc47entrs.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549682,9 +549598,8 @@
   },
   {
     "hash": "00ED6D6D9C6D5D16",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31141_podanswra1nobroc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549708,9 +549623,8 @@
   },
   {
     "hash": "00F6E9CDCF0A89B9",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31018_lvngrm47plays1.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549722,9 +549636,8 @@
   },
   {
     "hash": "00C179BAEDDDF33A",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31043_podrtrnno47.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549754,9 +549667,8 @@
   },
   {
     "hash": "0034754175769A9E",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31027_podanswra1.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549787,9 +549699,8 @@
   },
   {
     "hash": "0070AFC0193CAA67",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31128_podanswra3nob.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549806,9 +549717,8 @@
   },
   {
     "hash": "00468BD0BE31EE59",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_handler/ds31019_rebriefing.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549837,16 +549747,14 @@
   },
   {
     "hash": "00E466BDACBDBF4A",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31126_podanswra1nob.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "006904D443E02272",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31086_ingrdscht.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549882,9 +549790,8 @@
   },
   {
     "hash": "0021C68FB2DE1A7A",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31124_podsetupborcnobroc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549957,9 +549864,8 @@
   },
   {
     "hash": "00A9A7D26D45A2C6",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31129_podcnfrntnob.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -549995,9 +549901,8 @@
   },
   {
     "hash": "00F910C66CB5E2CF",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31060_srvrtrgtchck.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -550180,9 +550085,8 @@
   },
   {
     "hash": "0046C84AFDC06620",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31107_edtrm47cllout.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -550201,9 +550105,8 @@
   },
   {
     "hash": "004A8E1445956AA8",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31135_podanswra1noc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -550320,23 +550223,20 @@
   },
   {
     "hash": "00135768E43F6DF8",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31005_ktcntokitchen.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "001B1300E0EE32FE",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31144_podcnfrntnobroc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "009A47CAF70C247F",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31045_podpstblckout2.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -550372,9 +550272,8 @@
   },
   {
     "hash": "0052C52B4EA798BC",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_handler/ds31021_exfltrt3.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -550656,9 +550555,8 @@
   },
   {
     "hash": "008508717A449A8D",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46286_rumbarcry.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -550675,16 +550573,14 @@
   },
   {
     "hash": "000653D085A2B56A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/music_records_a.template?/music_lp_recordcover_c.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "music_lp_recordcover_c",
     "subType": "template"
   },
   {
     "hash": "009710304801612B",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46313_meetingstndalnleaveboom.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -550701,7 +550597,7 @@
   },
   {
     "hash": "00CE61CC78621391",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/music_records_a.wl2?/music_lp_record_d.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -550719,9 +550615,8 @@
   },
   {
     "hash": "0021451789863E64",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/music_records_a.template?/music_lp_recordcover_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "music_lp_recordcover_a",
     "subType": "template"
   },
   {
@@ -550756,7 +550651,7 @@
   },
   {
     "hash": "00FC590E5B33B9EF",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/music_records_a.wl2?/music_lp_recordcover_e.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -550786,16 +550681,14 @@
   },
   {
     "hash": "00F4A1F88DCE3BE9",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46253_boomdiamondarrivesolo.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "0058860F39BCE79E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/music_records_a.template?/framed_lp_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "framed_lp_a",
     "subType": "template"
   },
   {
@@ -550961,9 +550854,8 @@
   },
   {
     "hash": "00F47C2E9054D63F",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46285_rumschlorchat.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -550998,23 +550890,20 @@
   },
   {
     "hash": "0086CE731FAA41A9",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46307_meetingstart.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "009683577B826604",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46205_outro.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "003FB7021680D389",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46249_boomdiamond01a.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551025,9 +550914,8 @@
   },
   {
     "hash": "0002DC5E29D9D4DE",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46200_foundgrog.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551117,9 +551005,8 @@
   },
   {
     "hash": "00FF88B8C7FD23D5",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46329_stryflag02close.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551160,9 +551047,8 @@
   },
   {
     "hash": "00212903DCD2E8E0",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46311_meetingbnsfirst.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551251,9 +551137,8 @@
   },
   {
     "hash": "0087B8374E9D6068",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46210_vdoobreath.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551313,9 +551198,8 @@
   },
   {
     "hash": "00386B820376B524",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46208_vdooexpln01.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551346,9 +551230,8 @@
   },
   {
     "hash": "0016A952BD0F575E",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_ambience/dta46201_tlklgnd.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551359,9 +551242,8 @@
   },
   {
     "hash": "00CFC42FD274F45D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/music_records_a.template?/framed_lp_d.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "framed_lp_d",
     "subType": "template"
   },
   {
@@ -551408,16 +551290,14 @@
   },
   {
     "hash": "00B140EA886472CA",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46328_stryflag01.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "00F3829DF09AB8FA",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46233_soupchefserve.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551494,9 +551374,8 @@
   },
   {
     "hash": "0023661F80FD93FA",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46310_meetingbnrfirst.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551525,16 +551404,14 @@
   },
   {
     "hash": "0069A98974C83153",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/music_records_a.template?/music_lp_recordcover_e.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "music_lp_recordcover_e",
     "subType": "template"
   },
   {
     "hash": "00E8A7786D9E5CB5",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_ambience/dta46204_prttlk.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551551,9 +551428,8 @@
   },
   {
     "hash": "0081F23CFF824745",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46234_soupeat.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551570,9 +551446,8 @@
   },
   {
     "hash": "005736FDD67CE98F",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46228_soup47assspfnshd.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551583,9 +551458,8 @@
   },
   {
     "hash": "00F5BD3772C64D53",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46225_soupasstlk.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551681,9 +551555,8 @@
   },
   {
     "hash": "00108C0800F837F5",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46252_boomdiamondarrive.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551736,30 +551609,26 @@
   },
   {
     "hash": "00BDD2666135FA8C",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46270_rumloopxpldrumstart.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "00AE20313ECD6784",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46315_meetingstndalnleavesoup.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "006FE372C2B8152C",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46325_stryfishbuy.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "006D5B5E9AE6E527",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_ambience/dta46208_rumshortage.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551891,9 +551760,8 @@
   },
   {
     "hash": "00EBB5BD54B89E83",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46257_boomnobuy.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551947,9 +551815,8 @@
   },
   {
     "hash": "001200D9C2410C2A",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46250_boomdiamond01b.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -551966,9 +551833,8 @@
   },
   {
     "hash": "00B4492737A68FCB",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/music_records_a.template?/music_lp_record_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "music_lp_record_a",
     "subType": "template"
   },
   {
@@ -552021,9 +551887,8 @@
   },
   {
     "hash": "00C27373E41D9AEA",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_ambience/dta46206_grdjungleentrnc.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -552034,7 +551899,7 @@
   },
   {
     "hash": "00A41916E8EB092E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/music_records_a.wl2?/music_lp_record_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -552136,9 +552001,8 @@
   },
   {
     "hash": "0035037B37E084F2",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46264_boomdiamondarrivesmkonly.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -552276,7 +552140,7 @@
   },
   {
     "hash": "003849A72C26626B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/music_records_a.wl2?/music_lp_record_c.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -552454,9 +552318,8 @@
   },
   {
     "hash": "00C1AF0F99FF0AE9",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46235_souptissuepickup.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -552547,23 +552410,20 @@
   },
   {
     "hash": "00FF2A2F0B46E6AE",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46238_soupslp.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "00B7D1AF9E95338C",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46245_boomintro.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "001ECDA5A3A5CEF4",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46231_souptooth.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -552574,9 +552434,8 @@
   },
   {
     "hash": "00AF5146A5C165B9",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46331_stryflag03.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -552703,15 +552562,14 @@
   },
   {
     "hash": "009EF61279067285",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/music_records_a.wl2?/music_lp_recordcover_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
   {
     "hash": "005FF1641EB8F8C7",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46287_rumbarparottlk.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -552734,7 +552592,7 @@
   },
   {
     "hash": "008AA0D669645829",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/music_records_a.wl2?/music_lp_record_e.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -552758,7 +552616,7 @@
   },
   {
     "hash": "00C19F6CC23809C9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/music_records_a.wl2?/music_lp_recordcover_c.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -552776,9 +552634,8 @@
   },
   {
     "hash": "001B85CA52035D64",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/music_records_a.template?/framed_lp_c.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "framed_lp_c",
     "subType": "template"
   },
   {
@@ -552801,9 +552658,8 @@
   },
   {
     "hash": "005AE342FA5FE620",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46248_boomdigsmoke.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -552840,7 +552696,7 @@
   },
   {
     "hash": "00882621FF6E400D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/music_records_a.wl2?/music_lp_recordcover_d.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -552991,9 +552847,8 @@
   },
   {
     "hash": "008BF1A5777B5E8B",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46232_soupfinally.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -553004,9 +552859,8 @@
   },
   {
     "hash": "0025FF6DE33B9216",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46306_meetingpresoup.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -553017,9 +552871,8 @@
   },
   {
     "hash": "00D347A81DAFB391",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_ambience/dta46200_getoffisle.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -553128,9 +552981,8 @@
   },
   {
     "hash": "00F53C55731A3C0A",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46314_meetingstndalnleaverum.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -553147,7 +552999,7 @@
   },
   {
     "hash": "009490E3533B02E5",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/music_records_a.wl2?/music_lp_recordcover_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -553201,9 +553053,8 @@
   },
   {
     "hash": "00E2E96AB3312903",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46237_souprtntohm.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -553250,7 +553101,7 @@
   },
   {
     "hash": "00C1EC92BB7F6DF1",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/accessories/geometry/male_reg_hats.wl2?/hat_sailor.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -553340,9 +553191,8 @@
   },
   {
     "hash": "00143778D5CC64F6",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46258_boombuy.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -553533,9 +553383,8 @@
   },
   {
     "hash": "0021FDC197601A0D",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_ambience/dta46202_souvenirs.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -553595,9 +553444,8 @@
   },
   {
     "hash": "005CB79A330227CA",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46330_stryflag02far.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -553633,7 +553481,7 @@
   },
   {
     "hash": "00447F3ACF31F251",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/leisure/music_records_a.wl2?/music_lp_record_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -553718,9 +553566,8 @@
   },
   {
     "hash": "002769D64F155D96",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46308_meetingend.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -553846,9 +553693,8 @@
   },
   {
     "hash": "004106CC8AD1D0FA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/music_records_a.template?/music_lp_record_c.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "music_lp_record_c",
     "subType": "template"
   },
   {
@@ -554101,23 +553947,20 @@
   },
   {
     "hash": "00AAB568027E61AF",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/music_records_a.template?/music_lp_record_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "music_lp_record_b",
     "subType": "template"
   },
   {
     "hash": "0083B45A2ACB23C8",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/music_records_a.template?/music_lp_record_d.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "music_lp_record_d",
     "subType": "template"
   },
   {
     "hash": "00CC11147DCCD050",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46326_stryfishbuypay.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -554165,16 +554008,14 @@
   },
   {
     "hash": "00C863AD5F13B54D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/music_records_a.template?/framed_lp_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "framed_lp_b",
     "subType": "template"
   },
   {
     "hash": "001C6F8F66474640",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46293_rumbardrinkto.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -554251,9 +554092,8 @@
   },
   {
     "hash": "00B28897AC7E0676",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_ambience/dta46205_bluwdow.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -554264,9 +554104,8 @@
   },
   {
     "hash": "00393651084BB886",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46305_meetingprerum.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -554315,16 +554154,14 @@
   },
   {
     "hash": "00960E61E2BE93E1",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/music_records_a.template?/music_lp_recordcover_d.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "music_lp_recordcover_d",
     "subType": "template"
   },
   {
     "hash": "007A5DDC31D749D8",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/music_records_a.template?/music_lp_record_e.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "music_lp_record_e",
     "subType": "template"
   },
   {
@@ -554402,9 +554239,8 @@
   },
   {
     "hash": "00F305143366D071",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46316_stryskltn.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -554421,16 +554257,14 @@
   },
   {
     "hash": "001B9BFC552DEADF",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46312_meetingrnsbump.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
     "hash": "0039A1E00DD4886A",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46220_soupintro.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -554447,9 +554281,8 @@
   },
   {
     "hash": "0012AC876DB13AA1",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46209_vdooexpln02.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -554466,9 +554299,8 @@
   },
   {
     "hash": "002A34EE7BBBB353",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46309_meetingrnsfirst.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -554612,9 +554444,8 @@
   },
   {
     "hash": "00D3EDAE5EBE28A4",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46265_rumnorum.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -554667,9 +554498,8 @@
   },
   {
     "hash": "00871A1667B71883",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/leisure/music_records_a.template?/music_lp_recordcover_b.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "music_lp_recordcover_b",
     "subType": "template"
   },
   {
@@ -554716,9 +554546,8 @@
   },
   {
     "hash": "00D9554A70577BED",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46206_vdoogreet.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {
@@ -554759,9 +554588,8 @@
   },
   {
     "hash": "00729EC9311CB7E6",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/rocky/46000_elusive/46200_grog/46200_story/dt46327_stryfishbuynopay.sweetdialog].pc_entitytype",
     "gameFlags": 8,
-    "hint": "conversation",
     "subType": "template"
   },
   {

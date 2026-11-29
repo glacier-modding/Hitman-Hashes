@@ -47216,7 +47216,7 @@
   },
   {
     "hash": "0088EC5767B6A595",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/llama/modern_winery_fermentingroom_kit_a.wl2?/modern_int_ceiling_publicarea_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -47611,7 +47611,7 @@
   },
   {
     "hash": "008B62111D1C89CD",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/kits/llama/modern_winery_fermentingroom_kit_a.wl2?/modern_int_ceiling_publicarea_a.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -68861,7 +68861,7 @@
   },
   {
     "hash": "007F03AEA5386C94",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/electronics/loudspeaker_a.wl2?/loudspeaker_b_00.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69246,7 +69246,7 @@
   },
   {
     "hash": "00059275841ECE73",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/electronics/loudspeaker_a.wl2?/loudspeaker_a_00.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69411,7 +69411,7 @@
   },
   {
     "hash": "00872B4FF9070A7F",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/levels/coastal_town_italy/tv_air_ramp_control.wl2?/movieset_crane_control_display_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69461,17 +69461,17 @@
   },
   {
     "hash": "00D782151F55758A",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/hospital/hospital_lifesupport_b.wl2?/hospital_lifesupport_monitor_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "000278CCFFF3D54C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/desk_laboratory_a.wl2?/desk_laboratory_hightech_monitor_main_francesca_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00A9A9F2F10C4040",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zactorpicker.class].entitytype,[assembly:/_pro/design/templates/ld design assets/ld_helpers_filur.template?/helper_filur_dynamicleaderfollowingsituation_runtime.entitytemplate].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69481,7 +69481,7 @@
   },
   {
     "hash": "000E51FEF4A53D1F",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/architecture/windows/windows_modern_consulate.wl2?/consulate_windowsection_3x4m_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69506,7 +69506,7 @@
   },
   {
     "hash": "00CA0764FBB5C5AC",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/assets/elusivetargets/filur/lillith/geometry/lillith_ring.wl2?/ring_filur.prim].entitytype,[modules:/zglowinheritentity.class].entitytype,[modules:/zvisibilitysaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69526,7 +69526,7 @@
   },
   {
     "hash": "000C3AADA1A0A440",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/desk_laboratory_a.wl2?/desk_laboratory_hightech_a_monitor_main_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69591,22 +69591,22 @@
   },
   {
     "hash": "0027FC5E0990F1FB",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/items/geometry/melee/bust_a.wl2?/bust_a.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00CDBD1A091D4BBF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/decorative/carpet_hippie_apartment_a.wl2?/carpet_hippie_apartment_a_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00A1FA74A153DD3C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/office_apartment_modern_a.wl2?/wooden_cupboard_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "005D70A7388780BA",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/decorative/peacock_a.wl2?/peacock_head_a_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69616,12 +69616,12 @@
   },
   {
     "hash": "00E7273AC7078FEC",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/effects/geometry/gameplay/fx_gameplay_invisibleshotcoli.wl2?/invisibleshotcoli_box30cm.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00029A824C07CF77",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/decorative/vase_italy_a.wl2?/vase_italy_b_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69631,12 +69631,12 @@
   },
   {
     "hash": "005C42009B5CF76E",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/sculpture_thai_elephant_a.wl2?/scupture_thai_elephant_small_a.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00ADC327431BFE0F",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/decorative/plates_decorative_ceramic_a.wl2?/plate_decorative_ceramic_b.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69646,12 +69646,12 @@
   },
   {
     "hash": "00219685761112FB",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/food/wine_bottles_a.wl2?/wine_bottle_church_a_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00F4579ED71C204E",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/coffee_table_modern_d.wl2?/coffee_table_modern_d_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69661,7 +69661,7 @@
   },
   {
     "hash": "00E59AB44D4B7603",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/food/bottle_ketchup_a.wl2?/bottle_ketchup_a.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69671,27 +69671,27 @@
   },
   {
     "hash": "00D2972879E77044",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/food/champagne_bottles_a.wl2?/champagne_bottle_a_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00A2DFF9C62DF328",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/food/wine_bottles_a.wl2?/wine_bottle_a_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00D7A190DFC33366",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/gym/fitness_modular_mat_a.wl2?/fitness_mat_modular_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "005E7F416451E03E",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/food/bottle_vodka_c.wl2?/vodka_bottle_c_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00DB2945AD2F7175",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/decorative/plates_decorative_ceramic_b.wl2?/plate_decorative_ceramic_f_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69706,7 +69706,7 @@
   },
   {
     "hash": "00BD267551C10C42",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/food/canned_food_a.wl2?/canned_fruit_a_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69721,22 +69721,22 @@
   },
   {
     "hash": "00FA671AA19BEC00",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/food/beer_bottles_a.wl2?/beer_bottle_a_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00F22749F0FB1C6C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/decorative/pots_decorative_ceramic_c.wl2?/pot_decorative_ceramic_e_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00718A42CEF99438",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/gym/mma_cage_a.wl2?/mma_cage_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00905D6B3FF35750",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/electronics/hifi_speaker_a.wl2?/hifi_speaker_d.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69746,7 +69746,7 @@
   },
   {
     "hash": "009C28C3BCD4D6F4",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/decorative/paintings_modern_a.wl2?/painting_bangkok_c_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69756,17 +69756,17 @@
   },
   {
     "hash": "00429A8D1679AEB4",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/food/food_jars_a.wl2?/food_jar_a_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "005A29ED5DF9DEA9",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/utensils/tray_bowls_a.wl2?/bowl_small_chinese_food_a.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "005A6BAB6850574C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_a.wl2?/bed_penthouse_clean_a_00.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69776,27 +69776,27 @@
   },
   {
     "hash": "00AF7EDB7ED320D4",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/office_chair_b.wl2?/office_chair_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "003094A10BC65C38",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/food/vegetables_a.wl2?/pumpkin_a_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "000A263118DCFD4D",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/food/bottle_water_glass_a.wl2?/bottle_water_glass_closed_a_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00CF37D42C825ADD",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/food/bottle_gin_a.wl2?/gin_bottle_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "001B7868FA6E576F",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/food/bottle_tequila_a.wl2?/tequila_bottle_a_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69806,17 +69806,17 @@
   },
   {
     "hash": "008968580ECCCFA7",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/decorative/pots_ceramic_a.wl2?/teapot_ceramic_a.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0089E1ABA1D994B5",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/electronics/hifi_speaker_a.wl2?/hifi_speaker_a_high.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "007663BC98869AF9",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/decorative/vase_italy_a.wl2?/vase_italy_a_small_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69826,7 +69826,7 @@
   },
   {
     "hash": "008D6577BDE3FC0C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_a.wl2?/bed_penthouse_clean_a_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69841,27 +69841,27 @@
   },
   {
     "hash": "00DE5E20F651A45C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/garden_props/pot_ceramic_simple_a.wl2?/pot_ceramic_simple_sizea_a_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "006740666D813847",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/electronics/hifi_speaker_a.wl2?/hifi_speaker_b_high.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00632E17F73B5FFE",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/food/fruits_a.wl2?/watermelon_half_a_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "004E280B4D996707",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/clothing/hanging_sports_pack_shirt_a.wl2?/hanging_sports_pack_shirt_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00328DE2872C0905",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/office_apartment_modern_a.wl2?/wooden_cupboard_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69871,17 +69871,17 @@
   },
   {
     "hash": "008C52A79D9A3D17",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/sculpture_table_horse_a.wl2?/sculpture_table_horse_b_00.linkedprim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype,[modules:/zvrignorelodinfoclampaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00D7194D0277795D",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/lamps/lamp_table_modern_b.wl2?/lamp_table_modern_base_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00E9846D084F8A2A",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/electronics/hifi_speaker_a.wl2?/hifi_speaker_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69916,12 +69916,12 @@
   },
   {
     "hash": "00DA7065DDEC2E57",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/office_desks_modern_a.wl2?/desk_modern_divider_1m.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00A076BC955F2D6D",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/body.prim](materials).entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69931,7 +69931,7 @@
   },
   {
     "hash": "00E6F1CF6E0D40F0",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/foliage/bush_cordyline_a.wl2?/tropical_bush_cordyline_a.prim](materials).entitytype,[modules:/zdepthprepassentity.class].entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69956,7 +69956,7 @@
   },
   {
     "hash": "00E562A55DB6BA67",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/table_workshop_wood_a.wl2?/shelf_workshop_wood_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70026,7 +70026,7 @@
   },
   {
     "hash": "004C280265CCDEB1",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/leisure/croquet_set_a.wl2?/croquet_set_stand_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70046,12 +70046,12 @@
   },
   {
     "hash": "00A7AD52C6A3CABF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/leisure/croquet_set_a.wl2?/croquet_set_ball_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "002382A2402D9600",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[assembly:/_pro/environment/geometry/foliage/bush_cordyline_a.wl2?/tropical_bush_cordyline_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70061,7 +70061,7 @@
   },
   {
     "hash": "00E2FEB4031DD213",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/architecture/railing/railing_hokkaido_a.wl2?/railing_hokkaido_corridor_300_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70076,12 +70076,12 @@
   },
   {
     "hash": "006950C81093C9A2",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zcoverplane.class].entitytype,[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_dynamiccoveraspect.entitytemplate].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0095A12BEB9415E0",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/pipes/pipes_tileset_yellow_a.wl2?/gauge_yellow_small_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70101,7 +70101,7 @@
   },
   {
     "hash": "00AB43DADCF8A556",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/office_desks_modern_a.wl2?/desk_modern_3m_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70126,7 +70126,7 @@
   },
   {
     "hash": "005B7EE09A0AEBBF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/office_props/office_documents.wl2?/documents_b_wolverine.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70156,7 +70156,7 @@
   },
   {
     "hash": "000765838DD15DFF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/office_desks_modern_a.wl2?/desk_modern_3m_b.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70166,7 +70166,7 @@
   },
   {
     "hash": "001B772D6A94E6D1",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/body.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70186,12 +70186,12 @@
   },
   {
     "hash": "00D65D1C423C13B7",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/evergreen/lakehouse_a.wl2?/lakehouse_ext_wall_320x275_slanted_c.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "007B5AA8F8F7D89C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/paintings/posters_stingray_a.wl2?/poster_stingray_gym_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70201,7 +70201,7 @@
   },
   {
     "hash": "0004D08163A99DCD",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/qa/geometry/mockupblocks/mockup_buildingblocks.wl2?/mockup_box_1x1x1_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70311,7 +70311,7 @@
   },
   {
     "hash": "004BAF8E286F8FC3",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/lamps/lamp_ceiling_long_b.wl2?/lamp_ceiling_long_b_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70346,7 +70346,7 @@
   },
   {
     "hash": "00D7DEEF700E8F3B",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/accessories/photobackground_a.wl2?/photobackground_a_greenscreen.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70376,12 +70376,12 @@
   },
   {
     "hash": "002CC9C168483469",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/display_case_electronics_a.wl2?/display_case_electronics_a_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00E950348282FACE",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/desk_chair_mat_transparent_a.wl2?/desk_chair_mat_transparent_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70396,7 +70396,7 @@
   },
   {
     "hash": "004101BF9EC1AAC7",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/office_apartment_modern_a.wl2?/wooden_desk_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70421,7 +70421,7 @@
   },
   {
     "hash": "0017BAAC1548A206",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/office_apartment_modern_a.wl2?/wooden_desk_a.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70546,7 +70546,7 @@
   },
   {
     "hash": "0009A52764D7B4B0",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/office_props/paper_note_a.wl2?/paper_note_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70566,7 +70566,7 @@
   },
   {
     "hash": "00228F758AEA3E05",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/display_case_electronics_b.wl2?/display_case_electronics_b_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70616,17 +70616,17 @@
   },
   {
     "hash": "0040896AF131825B",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[assembly:/_pro/environment/geometry/foliage/jungle_groundplant_e.wl2?/junglevine_tall_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "004BE8E825129FDF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/containers/crates_wooden_a.wl2?/crate_open_1x1x2_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00ADA502C270FBD3",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/decorative/taxidermy_collection_a.wl2?/taxidermy_boarhead_a_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70636,7 +70636,7 @@
   },
   {
     "hash": "00AFCB677FE34DDE",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/foliage/climbing_vines_a.wl2?/climbable_vine_a_base.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70651,17 +70651,17 @@
   },
   {
     "hash": "002EE4A90F19CF7F",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/decorative/taxidermy_collection_a.wl2?/taxidermy_rhinohead_a_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0001A4B776155CE1",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/foliage/lemon_trees.wl2?/lemon_tree_i.prim](materials).entitytype,[modules:/zshadowlodaspect.class].entitytype,[modules:/zdepthprepassentity.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "005070D6ECA417EF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/containers/crates_wooden_a.wl2?/crate_wooden_1x1x1_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70671,22 +70671,22 @@
   },
   {
     "hash": "00AA5119863CDFCE",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[assembly:/_pro/environment/geometry/foliage/vines_grapevines.wl2?/vines_hanging_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0085C47EECFBF177",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/electronics/electric_guitar_a.wl2?/electric_guitar_a001.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0038CE8E1E75632E",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/decorative/taxidermy_moosehead_a.wl2?/taxidermy_moosehead_a_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0050EFA16515D64E",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/architecture/windows/mumbai_windows_slums_b.wl2?/slum_window_g.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70721,7 +70721,7 @@
   },
   {
     "hash": "0075F561AD7E3AED",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/containers/crates_wooden_a.wl2?/crate_wooden_1x1x1_00.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70741,22 +70741,22 @@
   },
   {
     "hash": "00637B43089F9A9F",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/containers/crates_wooden_a.wl2?/crate_open_1x1x2_00.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0004E6204891BD8C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/decorative/bird_cage_mumbai_a.wl2?/bird_cage_stingray_c.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00372A9DF06D61A6",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/misc/feather_a.wl2?/feather_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "001229C0A575725A",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[assembly:/_pro/environment/geometry/foliage/vines_grapevines.wl2?/vines_grapevines_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70766,7 +70766,7 @@
   },
   {
     "hash": "002F14E4341171E1",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/paintings/family_photos_a.wl2?/family_photos_e.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70776,17 +70776,17 @@
   },
   {
     "hash": "00A061EE5FE79244",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[assembly:/_pro/environment/geometry/foliage/vines_grapevines.wl2?/vines_ledge_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "008FBBDFC69A94D3",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[assembly:/_pro/environment/geometry/foliage/vines_grapevines.wl2?/vines_ledge_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0012C3F93DB3F807",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/misc/feather_a.wl2?/feather_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70821,7 +70821,7 @@
   },
   {
     "hash": "005E1CA921D1CF02",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/misc/feather_a.wl2?/feather_c.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70836,12 +70836,12 @@
   },
   {
     "hash": "00117ED5DFBC3079",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/foliage/lemon_trees.wl2?/lemon_tree_e.prim](materials).entitytype,[modules:/zshadowlodaspect.class].entitytype,[modules:/zdepthprepassentity.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0006D99F1D9585CF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/coffee_table_modern_c.wl2?/coffee_table_modern_c_00.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70891,7 +70891,7 @@
   },
   {
     "hash": "00D2BF2F90C094E2",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/_licensed/quixel/geometry/levels/evergreen/quixel_forest_assemblies_a.wl2?/quixel_mossy_embankment_assembly_c.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70911,12 +70911,12 @@
   },
   {
     "hash": "008F830225F8A0C4",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/coffee_table_modern_c.wl2?/coffee_table_modern_c_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "009F416BA10503F7",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/gravestone_italy_e.wl2?/gravestone_italy_e_00.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70931,22 +70931,22 @@
   },
   {
     "hash": "00C1A99EBA2B7DC9",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/levels/colombia/buildings/ruins_stonewall_a.wl2?/altar_table_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "004FB989A5870530",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/_licensed/quixel/geometry/levels/cockatoo/quixel_aset_nature_rock_venrdcgga_a.wl2?/aset_nature_rock_xl_venrdcgga_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00C3226FEC86E1F5",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[assembly:/_pro/environment/geometry/foliage/vines_grapevines.wl2?/vines_hanging_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0050E731D4409F64",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/_licensed/quixel/geometry/levels/cockatoo/quixel_aset_nature_rock_venrdcgga_a.wl2?/aset_nature_rock_xl_venrdcgga_a.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70956,7 +70956,7 @@
   },
   {
     "hash": "009EEB9CB475D9FF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[assembly:/_pro/environment/geometry/foliage/jungle_groundplant_f.wl2?/jungle_groundplant_f_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70966,7 +70966,7 @@
   },
   {
     "hash": "003BD2603D89E6A6",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/foliage/lemon_trees.wl2?/lemon_tree_d.prim](materials).entitytype,[modules:/zshadowlodaspect.class].entitytype,[modules:/zdepthprepassentity.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70986,7 +70986,7 @@
   },
   {
     "hash": "00251151B92280A1",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/utensils/kitchen_utensils_a.wl2?/kitchen_pot_g_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70996,12 +70996,12 @@
   },
   {
     "hash": "00DD3D54A271ECDE",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/sculptures/gravestone_italy_e.wl2?/gravestone_italy_e_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00CC38A7D456671D",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/foliage/lemon_trees.wl2?/lemon_tree_i.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -71051,7 +71051,7 @@
   },
   {
     "hash": "0092716B1F9342C4",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/foliage/lemon_trees.wl2?/lemon_tree_e.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -71061,12 +71061,12 @@
   },
   {
     "hash": "00AE0D4A10B74D07",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/electronics/electric_bass_guitar_a.wl2?/electric_bass_guitar_a001.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0078FE2AF09D11B2",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/foliage/jungle_groundplant_f.wl2?/jungle_groundplant_f_a.prim](materials).entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -71081,7 +71081,7 @@
   },
   {
     "hash": "00E986FBA7F08FE5",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_unique_bluewidow_f_actor_v0.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect.entitytemplate].entitytype,[modules:/zdontdrawinmaincameraaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -71091,7 +71091,7 @@
   },
   {
     "hash": "00E3CB778A3CF772",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/decorative/bird_cage_mumbai_a.wl2?/bird_cage_stingray_c.prim](materials).entitytype,[modules:/zdepthprepassentity.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -71111,12 +71111,12 @@
   },
   {
     "hash": "00E9956D10EF5E3F",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[assembly:/_pro/environment/geometry/foliage/jungle_groundplant_e.wl2?/junglevine_ground_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0012884614D9B100",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/decorative/taxidermy_collection_a.wl2?/taxidermy_zebrahead_a_00.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -71131,7 +71131,7 @@
   },
   {
     "hash": "00ECB86BD75FC4FC",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/foliage/climbing_vines_a.wl2?/climbable_vine_a_2m.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {

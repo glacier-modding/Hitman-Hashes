@@ -27891,9 +27891,8 @@
   },
   {
     "hash": "0000E794EBE3D67E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "judge_dress"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/baiju/judge/materials/judge_dress.mi].pc_entitytype",
+    "gameFlags": 8
   },
   {
     "hash": "00CD63E1BEACE639",
@@ -27932,9 +27931,8 @@
   },
   {
     "hash": "00B115201C5A4410",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "finger_spikes_01"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/baiju/supreme_leader/materials/finger_spikes_01.mi].pc_entitytype",
+    "gameFlags": 8
   },
   {
     "hash": "003162BDC9E338BD",
@@ -28160,9 +28158,8 @@
   },
   {
     "hash": "00AD2BE6245A2DC3",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_eminem_beard"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/bellini/male_reg_eminem_beard.mi].pc_entitytype",
+    "gameFlags": 8
   },
   {
     "hash": "00DEC67E0CDFBC47",
@@ -28171,9 +28168,8 @@
   },
   {
     "hash": "00C5D3F7C6A88C4E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_strait_jacket"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/bellini/male_reg_strait_jacket.mi].pc_entitytype",
+    "gameFlags": 8
   },
   {
     "hash": "008D510F2FB7D494",
@@ -28202,9 +28198,8 @@
   },
   {
     "hash": "00EFF0FC882AD204",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_strait_jacket_buckles"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/bellini/male_reg_strait_jacket_buckles.mi].pc_entitytype",
+    "gameFlags": 8
   },
   {
     "hash": "00647A44C74F44BB",
@@ -28248,9 +28243,8 @@
   },
   {
     "hash": "00B25EA5BBFACE55",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_strait_jacket_straps"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/bellini/male_reg_strait_jacket_straps.mi].pc_entitytype",
+    "gameFlags": 8
   },
   {
     "hash": "00265B8AA81520C1",
@@ -28269,9 +28263,8 @@
   },
   {
     "hash": "00E6C75DEF422DFC",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "head_slim_shady"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/bellini/head_slim_shady.mi].pc_entitytype",
+    "gameFlags": 8
   },
   {
     "hash": "00178233C672A250",
@@ -28331,9 +28324,8 @@
   },
   {
     "hash": "00E894DCBBE5F4BA",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_head_eminem"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/bellini/male_reg_head_eminem.mi].pc_entitytype",
+    "gameFlags": 8
   },
   {
     "hash": "000F9EDE72E937AF",
@@ -28387,9 +28379,8 @@
   },
   {
     "hash": "00768DE521BEFA37",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "female_reg_head_milla"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/filur/lillith/materials/female_reg_head_milla.mi].pc_entitytype",
+    "gameFlags": 8
   },
   {
     "hash": "003996C8ABB3469B",
@@ -28523,7 +28514,7 @@
   },
   {
     "hash": "00D7740D3386C719",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/pomada/male_reg_wiz_fur_shoetops.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -28538,7 +28529,7 @@
   },
   {
     "hash": "0012B51E969BCC6C",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/pomada/male_reg_wiz_head.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -28563,7 +28554,7 @@
   },
   {
     "hash": "00AB6EA3707EA595",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/pomada/male_reg_hair_dreadlocks.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -28578,7 +28569,7 @@
   },
   {
     "hash": "00B94714D89005D0",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/pomada/male_reg_wiz_jacket.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -28643,7 +28634,7 @@
   },
   {
     "hash": "00DB5C6424EC4A6B",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/pomada/male_reg_wiz_thestarpowerfit_pants.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -28873,7 +28864,7 @@
   },
   {
     "hash": "004883FF5BFCBB4D",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/materials/drone_industrial_a/drone_industrial_a_emissive.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -28893,7 +28884,7 @@
   },
   {
     "hash": "0023FCA367C4190F",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/greentini/greentini_snoop_dogg_necklace.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -28913,7 +28904,7 @@
   },
   {
     "hash": "00BD785AC03F2ED7",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/hero/agent47_outfits/agent47_opulent_greentini/materials/agent47_opulent_greentini_sandals.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -28948,7 +28939,7 @@
   },
   {
     "hash": "0052792F48791C0E",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/greentini/greentini_snoop_dogg_coat.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29068,7 +29059,7 @@
   },
   {
     "hash": "004691A0F4AC1273",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/greentini/greentini_snoop_dogg_head.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29343,12 +29334,12 @@
   },
   {
     "hash": "0089DD93183417E5",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/voodoo_queen/materials/fem_reg_voodoo_queen_top.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "003AE2802BC5E16B",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/hero/agent47_outfits/agent47_dugong_grog/materials/agent47_dugong_grog_shirt.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29378,12 +29369,12 @@
   },
   {
     "hash": "009A6513C8CFFD02",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/generic/rock/magpie_rock_stone_slate_a.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00D2E3405D78242E",
-    "path": "",
+    "path": "[assembly:/_pro/characters/materialinstances/grog_ghost_a_dresstorso.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29418,12 +29409,12 @@
   },
   {
     "hash": "00F26283F15CCDE4",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/voodoo_queen/materials/fem_reg_voodoo_queen_body.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00F20F7ED6870609",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/voodoo_queen/materials/fem_reg_voodoo_queen_hiptie.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29453,7 +29444,7 @@
   },
   {
     "hash": "00FF794DF4D3F675",
-    "path": "",
+    "path": "[assembly:/materials/props/inside/grog_cow_skull_00_ml.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29468,12 +29459,12 @@
   },
   {
     "hash": "003D97A573000CFA",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/voodoo_queen/materials/fem_reg_voodoo_queen_head.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "004517889D9AC35F",
-    "path": "",
+    "path": "[assembly:/_pro/characters/materialinstances/grog_ghost_a_dress.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29488,7 +29479,7 @@
   },
   {
     "hash": "003F04FB9BD5FE6A",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/rumtarget/materials/lens_basic.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29553,7 +29544,7 @@
   },
   {
     "hash": "00127CEB6421C8F7",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/rumtarget/materials/fem_reg_grog_rumtarget_head.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29568,7 +29559,7 @@
   },
   {
     "hash": "00F94891DD4ED93A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/props/leisure/music_records_cover_a.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29603,7 +29594,7 @@
   },
   {
     "hash": "009D1D3221473050",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/bawma/materials/male_reg_grog_bawma_head.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29638,7 +29629,7 @@
   },
   {
     "hash": "00A92D3E512ACD0F",
-    "path": "",
+    "path": "[assembly:/_pro/_licensed/quixel/materials/props/rocks/quixel_nordic_coastal_cliff_umriahgfa_a_v3.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29673,7 +29664,7 @@
   },
   {
     "hash": "0010D82D35745A6B",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/headwear/materials/male_reg_headwrap_sahara_grog.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29698,7 +29689,7 @@
   },
   {
     "hash": "00DDD3053CC513FD",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/bombadier/materials/male_reg_bombadier_head.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29708,7 +29699,7 @@
   },
   {
     "hash": "008D81235109A02A",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/dress_shirt/materials/male_reg_military_shoulder_patches.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29718,7 +29709,7 @@
   },
   {
     "hash": "0076B58EE688AB00",
-    "path": "",
+    "path": "[assembly:/_pro/characters/materialinstances/grog_ghost_a_hair.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29738,7 +29729,7 @@
   },
   {
     "hash": "00A8109EADBFA67F",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/generic/hair/materials/base_hair_beard_curly.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29758,7 +29749,7 @@
   },
   {
     "hash": "006793E3119E78FA",
-    "path": "",
+    "path": "[assembly:/_pro/characters/materialinstances/grog_ghost_a_body.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29793,7 +29784,7 @@
   },
   {
     "hash": "00A9AED4F5CB4C41",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/rumtarget/materials/fem_reg_grog_body_rumtarget.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29833,7 +29824,7 @@
   },
   {
     "hash": "00595E5EFDB1779F",
-    "path": "",
+    "path": "[assembly:/_pro/characters/materialinstances/grog_ghost_a_head.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29863,12 +29854,12 @@
   },
   {
     "hash": "0094145BA8E92E34",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/props/sculptures/sculpture_buddha_a_displacement.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0078C46B6BF63959",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/bawma/materials/male_reg_grog_bawma_pants.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29878,7 +29869,7 @@
   },
   {
     "hash": "00FF74FA93E56D24",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/voodoo_queen/materials/fem_reg_voodoo_queen_accessories.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29923,7 +29914,7 @@
   },
   {
     "hash": "000BB5A9FAB2D631",
-    "path": "",
+    "path": "[assembly:/_pro/_licensed/quixel/materials/generic/rock/quixel_nature_rock_beach_a_v2.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -29963,7 +29954,7 @@
   },
   {
     "hash": "00F20C80786FE012",
-    "path": "",
+    "path": "[assembly:/_pro/environment/materials/props/leisure/music_records_label_a.mi].pc_entitytype",
     "gameFlags": 8
   },
   {
