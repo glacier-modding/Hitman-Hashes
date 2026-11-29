@@ -137454,9 +137454,8 @@
   },
   {
     "hash": "0092D498EAADB448",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_baiju_entrence_fountain"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_bangkok/et_baiju/play_baiju_entrence_fountain.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "003E731D9B33BB1A",
@@ -137511,9 +137510,8 @@
   },
   {
     "hash": "00A5033563070FEA",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_baiju_meditation_bids"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_bangkok/et_baiju/play_baiju_meditation_bids.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00591EE26672CBF4",
@@ -137675,9 +137673,8 @@
   },
   {
     "hash": "0053E350F080876A",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_baiju_meditation_fountain"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_bangkok/et_baiju/play_baiju_meditation_fountain.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0013060C8E2C4346",
@@ -137876,9 +137873,8 @@
   },
   {
     "hash": "0051B2E791304270",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_baiju_meditation_large_canvas"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_bangkok/et_baiju/play_baiju_meditation_large_canvas.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "006F26E2905224C0",
@@ -137978,9 +137974,8 @@
   },
   {
     "hash": "00E72FE63644F76C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_baiju_bangkokgroundfloor_lobby_3darbitrary"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_bangkok/et_baiju/play_baiju_bangkokgroundfloor_lobby_3darbitrary.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00C157AC908FC43C",
@@ -138053,9 +138048,8 @@
   },
   {
     "hash": "001193B58D594AFE",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_meditation_fountain"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_bangkok/et_baiju/play_meditation_fountain.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00C3475D326554A9",
@@ -138131,9 +138125,8 @@
   },
   {
     "hash": "002AB5C3CCAFFA43",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_pos_amb_et_baiju_jungle"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_bangkok/et_baiju/play_pos_amb_et_baiju_jungle.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00F49171C399FEA6",
@@ -138161,9 +138154,8 @@
   },
   {
     "hash": "00E23292A4BAD161",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_baiju_dojo_bg"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_bangkok/et_baiju/play_baiju_dojo_bg.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0053F57181340D54",
@@ -138294,9 +138286,8 @@
   },
   {
     "hash": "0041400BDF76BE99",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_pos_amb_et_baiju_jungle_close"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_bangkok/et_baiju/play_pos_amb_et_baiju_jungle_close.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0006BFFF0D1E2AAE",
@@ -138326,9 +138317,8 @@
   },
   {
     "hash": "00CA340F9C5E0065",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_baiju_dojo_bg_roomtone"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_bangkok/et_baiju/play_baiju_dojo_bg_roomtone.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "005F1423204FDC38",
@@ -138438,9 +138428,8 @@
   },
   {
     "hash": "0067D9802B52878F",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_mrpig_explosive_planted"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/mrpig/play_mrpig_explosive_planted.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00F5E955098AE443",
@@ -138455,9 +138444,8 @@
   },
   {
     "hash": "0059CFD6FCDDA4F7",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_portalmirror_loop"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/portal_mirror/play_portalmirror_loop.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "000D48B43A05DE5D",
@@ -138490,9 +138478,8 @@
   },
   {
     "hash": "008E4227D27314F3",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_portalmirror_enter"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/portal_mirror/play_portalmirror_enter.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00047C063D5051A7",
@@ -138512,9 +138499,8 @@
   },
   {
     "hash": "00A836976AAE83E5",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_portalmirror_appear"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/portal_mirror/play_portalmirror_appear.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "007A9BCBCFF7F60C",
@@ -138554,15 +138540,13 @@
   },
   {
     "hash": "00A5DEB09F9AA6E6",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_fol_kidspcp_glassdown"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_kidspcp/play_fol_kidspcp_glassdown.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00327438C49C82FA",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_fol_kidspcp_bottle_grab"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_kidspcp/play_fol_kidspcp_bottle_grab.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00F1E438FF96EE27",
@@ -138578,9 +138562,8 @@
   },
   {
     "hash": "00CB4E4D5A58E85A",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_portalmirror_disappear"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/portal_mirror/play_portalmirror_disappear.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0078287530898875",
@@ -138590,9 +138573,8 @@
   },
   {
     "hash": "00C890517EE68029",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_fol_kidspcp_liquid_pour_shortest"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_kidspcp/play_fol_kidspcp_liquid_pour_shortest.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00BFF161DDDCD093",
@@ -138623,21 +138605,18 @@
   },
   {
     "hash": "009AFF0946CAA5DE",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_fol_kidspcp_liquid_pour_short"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_kidspcp/play_fol_kidspcp_liquid_pour_short.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0024013FD5DCDC36",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_mrpig_explosion"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/mrpig/play_mrpig_explosion.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "001408006D0F21C5",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_fol_kidspcp_mixing_poof"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_kidspcp/play_fol_kidspcp_mixing_poof.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "003E2A10529D3E37",
@@ -138657,9 +138636,8 @@
   },
   {
     "hash": "006488EE68655FB0",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_portalmirror_break"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/portal_mirror/play_portalmirror_break.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00DABA7142A74462",
@@ -138707,27 +138685,23 @@
   },
   {
     "hash": "0060B88790D526F8",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_et_bellini_sandwichreplicator_setpiece_end"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/sandwichreplicator/play_et_bellini_sandwichreplicator_setpiece_end.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00F7D0F0379D5F0C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_et_bellini_sandwichreplicator_setpiece"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/sandwichreplicator/play_et_bellini_sandwichreplicator_setpiece.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00109370BC4B03C4",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_gui_outbreak_contaminationcounter_started"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/gui_events/ingame_gui/outbreak/play_gui_outbreak_contaminationcounter_started.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00A1D371C5A1209F",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_outbreak_clock2"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/gui_events/ingame_gui/outbreak/play_outbreak_clock2.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0013368C8242580A",
@@ -138736,9 +138710,8 @@
   },
   {
     "hash": "0015493C38902287",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_amb_2d_ventilation_01"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_england/et_filur/bg/play_amb_2d_ventilation_01.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00E2DD1AFE56C03B",
@@ -138753,9 +138726,8 @@
   },
   {
     "hash": "0098855A9826ED2A",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_et_filur_laserframe_gearbox_start"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_england/et_filur/pos/play_et_filur_laserframe_gearbox_start.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00F464E09091E5B8",
@@ -138770,15 +138742,13 @@
   },
   {
     "hash": "00A22E49EF18D182",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_outbreak_infectionthreat_lp"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/gui_events/ingame_gui/outbreak/play_outbreak_infectionthreat_lp.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00741E8B741A74F5",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_gui_outbreak_contaminationcounter_decrease"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/gui_events/ingame_gui/outbreak/play_gui_outbreak_contaminationcounter_decrease.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00F3E7CC06556B13",
@@ -138788,27 +138758,23 @@
   },
   {
     "hash": "0086F9B2B229D573",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_amb_drone_dark_guardoffice_01"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_england/et_filur/bg/play_amb_drone_dark_guardoffice_01.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00BB1BC11DC7A86A",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_et_filur_pz_stinger"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_england/et_filur/pos/play_et_filur_pz_stinger.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0014A1CD579EA92D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_amb_drone_dark_02"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_england/et_filur/bg/play_amb_drone_dark_02.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00524462E343473D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "stop_secretlablaser_lp"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_england/et_filur/pos/stop_secretlablaser_lp.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00C2866A9FB991ED",
@@ -138817,33 +138783,28 @@
   },
   {
     "hash": "006D254C5AD96508",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_secretlab_lasers_stop"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_england/et_filur/pos/play_secretlab_lasers_stop.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00AB1E31706A858F",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_gui_outbreak_contaminationcounter_increase"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/gui_events/ingame_gui/outbreak/play_gui_outbreak_contaminationcounter_increase.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "001B04DF81CE5984",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_outbreak_47infected"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/gui_events/ingame_gui/outbreak/play_outbreak_47infected.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00A958E47A9B2365",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_outbreak_47cured"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/gui_events/ingame_gui/outbreak/play_outbreak_47cured.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00E28B1B0851F2CF",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_secretlab_lasers_start"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_england/et_filur/pos/play_secretlab_lasers_start.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0096A1BFECB28F8E",
@@ -138858,9 +138819,8 @@
   },
   {
     "hash": "00A6910ECCB3C087",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_secretlab_lampflicker"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_england/et_filur/pos/play_secretlab_lampflicker.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00F77E7A4230CE66",
@@ -138869,9 +138829,8 @@
   },
   {
     "hash": "0061D60D6DBB586E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_secretlablaser_lp"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_england/et_filur/pos/play_secretlablaser_lp.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00A21C659BB6C377",
@@ -138887,9 +138846,8 @@
   },
   {
     "hash": "001C3AB44FE000DA",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_outbreak_clock1"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/gui_events/ingame_gui/outbreak/play_outbreak_clock1.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0039258BF06A82EE",
@@ -138904,15 +138862,13 @@
   },
   {
     "hash": "007854A362995FE2",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_et_filur_injection"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_england/et_filur/pos/play_et_filur_injection.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0076FB939690D7DC",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "set_state_outbreak_infected"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/gui_events/ingame_gui/outbreak/set_state_outbreak_infected.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "004C023AA2E655C9",
@@ -138922,9 +138878,8 @@
   },
   {
     "hash": "00F121A78EDA5351",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "set_state_outbreak_normal"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/gui_events/ingame_gui/outbreak/set_state_outbreak_normal.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00EDA7BBC20D3DC6",
@@ -138934,15 +138889,13 @@
   },
   {
     "hash": "002A154CC47584C6",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_amb_2d_staticnoiselaboratory_01"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_england/et_filur/bg/play_amb_2d_staticnoiselaboratory_01.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "000047AA4A79A769",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_et_filur_laserframe_gearbox_stop"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_england/et_filur/pos/play_et_filur_laserframe_gearbox_stop.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00F5F9DD0376083E",
@@ -139084,9 +139037,8 @@
   },
   {
     "hash": "00C5D75FE4ABC77F",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_ui_leaving_escort"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/gui_events/ingame_gui/escort/play_ui_leaving_escort.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00884A92AAB9B08E",
@@ -139101,9 +139053,8 @@
   },
   {
     "hash": "0013FDBAFACFFDCE",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_sfx_drone_flying"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/stingray/et_greentini/drones/play_sfx_drone_flying.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00294B05FDAB1AFF",
@@ -139113,15 +139064,13 @@
   },
   {
     "hash": "00BAE78AB3836044",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_ui_left_escort"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/gui_events/ingame_gui/escort/play_ui_left_escort.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0075E45D7A6905EA",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_greentini_drone_tray_attach"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/stingray/et_greentini/drones/play_greentini_drone_tray_attach.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00EAA962B9CAE4A2",
@@ -139142,9 +139091,8 @@
   },
   {
     "hash": "00C03BC277C0CAD9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "stop_sfx_drone_flying"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/stingray/et_greentini/drones/stop_sfx_drone_flying.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00E846EFECD3C840",
@@ -139164,9 +139112,8 @@
   },
   {
     "hash": "0095DF68BA4D59B7",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_greentini_drone_tray_detach"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/stingray/et_greentini/drones/play_greentini_drone_tray_detach.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0082FDBFB30B4B56",
@@ -139232,9 +139179,8 @@
   },
   {
     "hash": "00DBCECB5469CB94",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_ui_being_escorted"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/gui_events/ingame_gui/escort/play_ui_being_escorted.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00559E477815D09C",
@@ -139255,47 +139201,47 @@
   },
   {
     "hash": "00DC9E9DEB91E62C",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_new_zealand/et_shamrock/amb/play_amb_bg_shamrock_looksmaxxing_room.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
     "hash": "00ED4DF9ED569844",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_looksmaxxing/play_fol_looksmaxxing_hammer_hit.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
     "hash": "008A2AD93CCF37A1",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_new_zealand/et_shamrock/pos/play_amb_pos_blackout.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
     "hash": "00447F8955F17036",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_new_zealand/et_shamrock/amb/play_amb_bg_shamrock_basement.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
     "hash": "00F0052BEC7DB8F0",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_evergreen/evergreen_safehouse_interior/amb/play_amb_pos_tv_kaneandlynch_lp.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
     "hash": "0005367F098F538C",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_new_zealand/et_shamrock/amb/play_amb_bg_shamrock_bunnyroom.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
     "hash": "0081A37AE716DFFE",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_beerpong/fol_beerpong_fail.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
     "hash": "0081EE00A78EB1B7",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_new_zealand/et_shamrock/amb/play_amb_bg_shamrock_server_room.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
     "hash": "00EEB038D7E76523",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/sfx_utilities/sfx_airconditioners/stop_airconditionershaker.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
@@ -139315,12 +139261,12 @@
   },
   {
     "hash": "0079BC313F035D76",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_cutscenes/sfx_cutscenes_sheep/play_sfx_cutscenes_shamrock_exit_toy.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
     "hash": "005DD91E5D9FEE14",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_new_zealand/et_shamrock/pos/play_amb_pos_shamrock_tvwall_lp.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
@@ -139330,17 +139276,17 @@
   },
   {
     "hash": "000E6A2A840C8D97",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/ingame_music_event/musiccore_s2/discretecompositions/play_nz_shamrock.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
     "hash": "00F3AF3A4CCF7A36",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_new_zealand/et_shamrock/pos/stop_amb_pos_vhstape_lp.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
     "hash": "0030F644F5081A72",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_beerpong/fol_beerpong_success.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
@@ -139350,7 +139296,7 @@
   },
   {
     "hash": "001C040BC1F74FFE",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_new_zealand/et_shamrock/pos/play_amb_pos_vhstape_lp.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
@@ -139360,12 +139306,12 @@
   },
   {
     "hash": "00058A379E218A22",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_new_zealand/et_shamrock/pos/stop_amb_pos_shamrock_tvwall_lp.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
     "hash": "00A8A55986607D56",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_beerpong/fol_beerpong_table_hit.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
@@ -139405,7 +139351,7 @@
   },
   {
     "hash": "00B481377C02D05B",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_cutscenes/sfx_cutscenes_dugong/play_hippo_exitcut_fishingboat_grog.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
@@ -139435,7 +139381,7 @@
   },
   {
     "hash": "0025C6442EECACEB",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_rockydugong/et_grog/amb/play_sfx_amb_bg_grog_village_outside_lp.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
@@ -139455,7 +139401,7 @@
   },
   {
     "hash": "00B3830132EBBD19",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/ingame_music_event/musiccore_s3_live/discretecompositions/play_dugong_grog.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   },
   {
@@ -139530,7 +139476,7 @@
   },
   {
     "hash": "00D614117216133C",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_rockydugong/et_grog/amb/play_sfx_bg_ha_grog_graveyard_oneshots_lp.wwiseevent].pc_wwisebank",
     "gameFlags": 8
   }
 ]
