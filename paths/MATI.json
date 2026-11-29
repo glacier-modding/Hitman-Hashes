@@ -97673,9 +97673,8 @@
   },
   {
     "hash": "00D685BC3E2C1D50",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "decal_blood_smudge_a_b"
+    "path": "[assembly:/_pro/environment/materials/decals/markings/decal_blood_smudge_a_b.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "004B0D92EE2D548E",
@@ -97684,9 +97683,8 @@
   },
   {
     "hash": "001E27DF9EFD4737",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_ghost_a_dress"
+    "path": "[assembly:/_pro/characters/materialinstances/grog_ghost_a_dress.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00BD38D1C50F12CB",
@@ -97695,15 +97693,13 @@
   },
   {
     "hash": "004B10A811FF7F42",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_ghost_a_body"
+    "path": "[assembly:/_pro/characters/materialinstances/grog_ghost_a_body.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0013197A0B4757C7",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "gravestone_grog"
+    "path": "[assembly:/_pro/environment/materials/props/sculptures/gravestone_grog.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "005CF2A065B53199",
@@ -97729,15 +97725,13 @@
   },
   {
     "hash": "004738C301749858",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "framed_records_c"
+    "path": "[assembly:/_pro/environment/materials/props/leisure/framed_records_c.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0052CB2440DC6831",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_mumbai_graffiti_w"
+    "path": "[assembly:/_pro/environment/materials/decals/graffiti/grog_mumbai_graffiti_w.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00D2F713E06B439C",
@@ -97747,15 +97741,13 @@
   },
   {
     "hash": "00385BA69E46F664",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "photo_spoon_a"
+    "path": "[assembly:/_pro/environment/materials/props/paintings/photo_spoon_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00649F09DBE95E01",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "painting_grog_ducks_a"
+    "path": "[assembly:/_pro/environment/materials/props/paintings/painting_grog_ducks_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0000501E07507BB2",
@@ -97777,51 +97769,43 @@
   },
   {
     "hash": "0091DDB46C7256D5",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "quixel_nordic_coastal_cliff_umriahgfa_a_v3"
+    "path": "[assembly:/_pro/_licensed/quixel/materials/props/rocks/quixel_nordic_coastal_cliff_umriahgfa_a_v3.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00025F6820444655",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "l04b_dufflebag_01"
+    "path": "[assembly:/materials/props/inside/l04b_dufflebag_01.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00FE5735BBF4D6F8",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_cow_skull_00_ml"
+    "path": "[assembly:/materials/props/inside/grog_cow_skull_00_ml.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00897C274997A0F9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "russian_bust_a"
+    "path": "[assembly:/_pro/environment/materials/props/decorative/russian_bust_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "009A913216838686",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "wood_birch_b"
+    "path": "[assembly:/_pro/environment/materials/generic/wood/wood_birch_b.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00939CBB884844D1",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "painting_grog_ships_a"
+    "path": "[assembly:/_pro/environment/materials/props/paintings/painting_grog_ships_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "004EC1867983D420",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "refrigerator_beverage_b"
+    "path": "[assembly:/_pro/environment/materials/props/electronic/refrigerator_beverage_b.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "001A1942799ECB9D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_military_shoulder_patches"
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/dress_shirt/materials/male_reg_military_shoulder_patches.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "005BAFF545A7DFCA",
@@ -97836,15 +97820,13 @@
   },
   {
     "hash": "0003D78F7B842208",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "painting_grog_tigers_a"
+    "path": "[assembly:/_pro/environment/materials/props/paintings/painting_grog_tigers_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0062AE90F38A068D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "carpet_big_soft_pattern_a"
+    "path": "[assembly:/_pro/environment/materials/props/decorative/carpet_big_soft_pattern_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00131E880B497D37",
@@ -97883,9 +97865,8 @@
   },
   {
     "hash": "00B23D6B4EBDA0D3",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "framed_records_b"
+    "path": "[assembly:/_pro/environment/materials/props/leisure/framed_records_b.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "001410E9434D607C",
@@ -97900,15 +97881,13 @@
   },
   {
     "hash": "00740DA06DC33BEA",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "acacia_a_remaster"
+    "path": "[assembly:/_pro/environment/materials/foliage/acacia_a_remaster.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00355ACCD80E4C2B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_mumbai_graffiti_v"
+    "path": "[assembly:/_pro/environment/materials/decals/graffiti/grog_mumbai_graffiti_v.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00CD6E3BFE6F8BF6",
@@ -97917,21 +97896,18 @@
   },
   {
     "hash": "00C3789EFF7EC719",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "quixel_rock_grog_skull_cave_a"
+    "path": "[assembly:/_pro/_licensed/quixel/materials/props/rocks/quixel_rock_grog_skull_cave_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00732DFCBB26870A",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "music_records_a"
+    "path": "[assembly:/_pro/environment/materials/props/leisure/music_records_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "000F4C121A99606B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "luggagecart_01a"
+    "path": "[assembly:/materials/props/inside/luggagecart_01a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0022B1736B5502E6",
@@ -97941,15 +97917,13 @@
   },
   {
     "hash": "0097347F7C980908",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "music_records_cover_a"
+    "path": "[assembly:/_pro/environment/materials/props/leisure/music_records_cover_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0041F8B896B0D4F5",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "glass_discoball_a"
+    "path": "[assembly:/_pro/environment/materials/props/decorative/glass_discoball_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00B34D68047AE45F",
@@ -97990,27 +97964,23 @@
   },
   {
     "hash": "001445E8330418D8",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_bombadier_shirt_01"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/bombadier/materials/male_reg_bombadier_shirt_01.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0080AB89E9D037A1",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "decal_bloody_hand_print_a"
+    "path": "[assembly:/_pro/environment/materials/decals/markings/decal_bloody_hand_print_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0097C43FD73C5196",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "quixel_aset_nature_rock_a_sandblend"
+    "path": "[assembly:/_pro/_licensed/quixel/materials/generic/rock/quixel_aset_nature_rock_a_sandblend.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "008F2311929B1CDA",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "decal_hand_outline_drawing_a"
+    "path": "[assembly:/_pro/environment/materials/decals/markings/decal_hand_outline_drawing_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00A848A657074E79",
@@ -98026,15 +97996,13 @@
   },
   {
     "hash": "009E66428B030D3C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "l06d_evidence_bag_01"
+    "path": "[assembly:/materials/basicmaterials/other/l06d_evidence_bag_01.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00B856EC49BB17AE",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "quixel_book_a"
+    "path": "[assembly:/_pro/environment/materials/props/books/quixel_book_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0089EED30E2B008F",
@@ -98054,15 +98022,13 @@
   },
   {
     "hash": "00E61CEAB7C0A187",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "gravestone_italy_e_darker"
+    "path": "[assembly:/_pro/environment/materials/props/sculptures/gravestone_italy_e_darker.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "007C38A1008D5003",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "decal_grog_terrorbeak_nameplate"
+    "path": "[assembly:/_pro/environment/materials/decals/signs/decal_grog_terrorbeak_nameplate.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00C237AFBB9688C8",
@@ -98076,15 +98042,13 @@
   },
   {
     "hash": "00A8E77DC593493C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_headwrap_sahara_grog"
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/headwear/materials/male_reg_headwrap_sahara_grog.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00E8226A4FF5E1C8",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "poster_food_c"
+    "path": "[assembly:/_pro/environment/materials/props/papers/poster_food_c.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00F49081F427D7C5",
@@ -98099,15 +98063,13 @@
   },
   {
     "hash": "00B796AC4602A656",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "poster_food_b"
+    "path": "[assembly:/_pro/environment/materials/props/papers/poster_food_b.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "004C6B1B9083CEAF",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "alder_a_remaster"
+    "path": "[assembly:/_pro/environment/materials/foliage/alder_a_remaster.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "007AD63D586F8BF3",
@@ -98116,9 +98078,8 @@
   },
   {
     "hash": "00BF5CA08AB4C8C9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_bracelets_grog"
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/accessories/materials/male_reg_bracelets_grog.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00A5F75E79C85B27",
@@ -98132,9 +98093,8 @@
   },
   {
     "hash": "00CB561EBBB2A67F",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "poster_food_a"
+    "path": "[assembly:/_pro/environment/materials/props/papers/poster_food_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0041F8C3E0B64541",
@@ -98143,9 +98103,8 @@
   },
   {
     "hash": "0096900B1527F637",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "bird_cage_mumbai_wood_c_no_lock"
+    "path": "[assembly:/_pro/environment/materials/props/decorative/bird_cage_mumbai_wood_c_no_lock.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00E3B87A7D4EAE69",
@@ -98171,9 +98130,8 @@
   },
   {
     "hash": "008FB9BAB8E2BA96",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "framed_records_d"
+    "path": "[assembly:/_pro/environment/materials/props/leisure/framed_records_d.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "004C37672002C2DC",
@@ -98183,9 +98141,8 @@
   },
   {
     "hash": "001B370D658FC424",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_ghost_a_dresstorso"
+    "path": "[assembly:/_pro/characters/materialinstances/grog_ghost_a_dresstorso.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00D8404A4AF0B5B0",
@@ -98194,15 +98151,13 @@
   },
   {
     "hash": "00BFE287847EA0A7",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "painting_grog_monkeys_a"
+    "path": "[assembly:/_pro/environment/materials/props/paintings/painting_grog_monkeys_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00126463DDB9BC96",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "quixel_nature_rock_beach_a_v2"
+    "path": "[assembly:/_pro/_licensed/quixel/materials/generic/rock/quixel_nature_rock_beach_a_v2.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "001CE12D9701738C",
@@ -98216,9 +98171,8 @@
   },
   {
     "hash": "0023D7B830F408B7",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_bombadier_head"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/bombadier/materials/male_reg_bombadier_head.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "007E278EC31FC037",
@@ -98228,15 +98182,13 @@
   },
   {
     "hash": "00F40CAC89040276",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "sculpture_buddha_a_displacement"
+    "path": "[assembly:/_pro/environment/materials/props/sculptures/sculpture_buddha_a_displacement.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0074DA75A63868BF",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "base_hair_beard_curly"
+    "path": "[assembly:/_pro/characters/assets/_sourcefiles/generic/hair/materials/base_hair_beard_curly.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "002CF1652889F1C7",
@@ -98272,9 +98224,8 @@
   },
   {
     "hash": "00E8C1FD5FBA0242",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_ghost_a_head"
+    "path": "[assembly:/_pro/characters/materialinstances/grog_ghost_a_head.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "009D279313065A09",
@@ -98289,9 +98240,8 @@
   },
   {
     "hash": "0078213B47D503CC",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "fx_par_smoke_incensedense_8x4_loop"
+    "path": "[assembly:/_pro/effects/materials/smoke/fx_par_smoke_incensedense_8x4_loop.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "004A2902CE7FD217",
@@ -98306,15 +98256,13 @@
   },
   {
     "hash": "00F789267A32D29C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "agent47_pirate_satchel"
+    "path": "[assembly:/_pro/characters/assets/hero/agent47_outfits/agent47_pirateoutfit/material/agent47_pirate_satchel.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0046FBC1DAA320AC",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "magpie_rock_stone_slate_a"
+    "path": "[assembly:/_pro/environment/materials/generic/rock/magpie_rock_stone_slate_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "009C5D25AA662D32",
@@ -98324,9 +98272,8 @@
   },
   {
     "hash": "0018895E986FBAE7",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "music_records_label_a"
+    "path": "[assembly:/_pro/environment/materials/props/leisure/music_records_label_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00B8314CA5B7EDD2",
@@ -98336,9 +98283,8 @@
   },
   {
     "hash": "007A1824A74AC6A3",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "wooden_panel_gold_ornate_a_normals"
+    "path": "[assembly:/_pro/environment/materials/generic/wall/wooden_panel_gold_ornate_a_normals.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0014B01E9B55C5FA",
@@ -98360,9 +98306,8 @@
   },
   {
     "hash": "005177BE0F9A3499",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "wooden_panel_gold_ornate_b_normals"
+    "path": "[assembly:/_pro/environment/materials/generic/wall/wooden_panel_gold_ornate_b_normals.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00409148A91C0CEF",
@@ -98377,9 +98322,8 @@
   },
   {
     "hash": "00398C4F5DD5B40A",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "wooden_boards_barn_a_weathered_no_relief_b"
+    "path": "[assembly:/_pro/environment/materials/generic/wood/wooden_boards_barn_a_weathered_no_relief_b.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "000E6A224B80AEE5",
@@ -98410,9 +98354,8 @@
   },
   {
     "hash": "00C20CF3217E3ADB",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "framed_records_a"
+    "path": "[assembly:/_pro/environment/materials/props/leisure/framed_records_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0033201D9D2AF43E",
@@ -98433,15 +98376,13 @@
   },
   {
     "hash": "002C7793EBBBB238",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_sailor_hat"
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/hats/materials/male_reg_sailor_hat.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "001CFFCAC6D2958A",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_cowboy_rockpack_belt"
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/belt/materials/male_reg_cowboy_rockpack_belt.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0073FB1BF2276F55",
@@ -98450,9 +98391,8 @@
   },
   {
     "hash": "00F02879009D268C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_ghost_a_hair"
+    "path": "[assembly:/_pro/characters/materialinstances/grog_ghost_a_hair.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "001346199EFA787A",
@@ -98478,8 +98418,7 @@
   },
   {
     "hash": "002AB8954C1A1627",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "quixel_mossy_rocks_embankment_dugong_a_wet"
+    "path": "[assembly:/_pro/_licensed/quixel/materials/props/forest/quixel_mossy_rocks_embankment_dugong_a_wet.mi].pc_mi",
+    "gameFlags": 8
   }
 ]
