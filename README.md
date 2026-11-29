@@ -1,12 +1,12 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-89.99%25-yellow.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-90.01%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-21/71-blue.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-87.98%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.61%25-green.svg)
-![H3 Badge](https://img.shields.io/badge/H3%20Completion-98.46%25-green.svg)
+![H3 Badge](https://img.shields.io/badge/H3%20Completion-98.49%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-54.76%25-red.svg)
 ![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.48%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-77.35%25-yellow.svg)
@@ -59,7 +59,7 @@
 |MATI     |19652          |19407        |98.75%            |125  |0.64%          |
 |MATT     |5994           |5802         |96.80%            |18   |0.30%          |
 |MJBA     |21790          |20148        |92.46%            |0    |0.00%          |
-|MRTN     |2422           |2318         |95.71%            |0    |0.00%          |
+|MRTN     |2422           |2326         |96.04%            |0    |0.00%          |
 |MRTR     |874            |843          |96.45%            |0    |0.00%          |
 |NAVP     |90             |90           |100.00%           |0    |0.00%          |
 |ORES     |9              |9            |100.00%           |0    |0.00%          |
@@ -69,9 +69,9 @@
 |RTLV     |154            |149          |96.75%            |3    |1.95%          |
 |SCDA     |956            |879          |91.95%            |0    |0.00%          |
 |SDEF     |518            |516          |99.61%            |0    |0.00%          |
-|TBLU     |61589          |60458        |98.16%            |683  |1.11%          |
+|TBLU     |61589          |60608        |98.41%            |944  |1.53%          |
 |TELI     |65725          |35704        |54.32%            |0    |0.00%          |
-|TEMP     |92714          |90730        |97.86%            |815  |0.88%          |
+|TEMP     |92714          |90880        |98.02%            |1077 |1.16%          |
 |TEXD     |51527          |49400        |95.87%            |7    |0.01%          |
 |TEXT     |46904          |44805        |95.52%            |7    |0.01%          |
 |UICB     |486            |484          |99.59%            |0    |0.00%          |
