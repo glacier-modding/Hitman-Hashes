@@ -364723,9 +364723,8 @@
   },
   {
     "hash": "0034CF0752D0F3BF",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "accessoryitem_table_tennis_ball_a"
+    "path": "[assembly:/_pro/items/templates/accessories/table_tennis_ball_a.template?/accessoryitem_table_tennis_ball_a.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0086A795ADC1AB97",
@@ -365853,9 +365852,8 @@
   },
   {
     "hash": "006A9884205E5F2E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "disco_ball_a"
+    "path": "[assembly:/_pro/environment/templates/props/decorative/disco_ball_a.template?/disco_ball_a.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "005E493E3C3EF113",
@@ -366107,9 +366105,8 @@
   },
   {
     "hash": "00FC8B5B998D624B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "setpiecehelper_grog_voodoodoll_eventreceiver"
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_grog_unique.template?/setpiecehelper_grog_voodoodoll_eventreceiver.entitytemplate](tokenid+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_grog_unique.template?/tokenid_grog_voodoodoll_knockeddownbythrow.entitytemplate].entitytype).pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00D5811C82A85CFF",
@@ -366864,9 +366861,8 @@
   },
   {
     "hash": "0024F3307BA5C1CD",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "disco_ball_motor_a"
+    "path": "[assembly:/_pro/environment/templates/props/decorative/disco_ball_a.template?/disco_ball_motor_a.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00871E0415B0EF06",
