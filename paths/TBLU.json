@@ -365007,9 +365007,8 @@
   },
   {
     "hash": "00A68E8959903AE5",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_bawma_m_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_bawma_m_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00F6E4462DD5B3E9",
@@ -365033,9 +365032,8 @@
   },
   {
     "hash": "008EA38B0E9F57AC",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v13"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v13.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0031382137391B58",
@@ -365044,9 +365042,8 @@
   },
   {
     "hash": "00944C83EDD3DBF4",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_heroa_v3"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_heroa_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "004F593A9015DB69",
@@ -365056,9 +365053,8 @@
   },
   {
     "hash": "00D7BD9A54361C1C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v1"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "007842B39CDCED0F",
@@ -365072,9 +365068,8 @@
   },
   {
     "hash": "00EADA82FD5D3147",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0005960968F5E97C",
@@ -365129,9 +365124,8 @@
   },
   {
     "hash": "008263A14BD23250",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_actor_v1"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_actor_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0031B032650A6029",
@@ -365176,9 +365170,8 @@
   },
   {
     "hash": "002C219B42464EF9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_nude_v5"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_nude_v5.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00CC68A3D30D8F09",
@@ -365203,9 +365196,8 @@
   },
   {
     "hash": "0007104DFB155DF7",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_actor_v6"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_actor_v6.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0021EC0030630CE0",
@@ -365261,9 +365253,8 @@
   },
   {
     "hash": "00AAB077FDB639F8",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v3"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_actor_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00ABF4CE2ED7AB99",
@@ -365277,9 +365268,8 @@
   },
   {
     "hash": "00635DE34353E783",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_dugong_grog_unique_brother_m"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/charset_dugong_grog_unique_brother_m.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00DDB60C699ABE3C",
@@ -365299,9 +365289,8 @@
   },
   {
     "hash": "00D2FA85A9BEC38D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v5"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v5.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00030765C4CEB9AA",
@@ -365358,9 +365347,8 @@
   },
   {
     "hash": "004E8968F9CF4545",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v2"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00CCBB9A23071B6E",
@@ -365376,15 +365364,13 @@
   },
   {
     "hash": "00BB6C1AD5B9504B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v7"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v7.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0056CD5618C8348E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v11"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v11.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0094BCD49185D457",
@@ -365410,9 +365396,8 @@
   },
   {
     "hash": "0046D081E8566AA7",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v7"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v7.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0056E69E5F54CE1A",
@@ -365493,9 +365478,8 @@
   },
   {
     "hash": "00EBBC89ABA35A44",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v6"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v6.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "004F20DDB7F244C9",
@@ -365505,9 +365489,8 @@
   },
   {
     "hash": "0094DAECFBC8EF80",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v6"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v6.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0004F55AC10A894B",
@@ -365605,15 +365588,13 @@
   },
   {
     "hash": "0069AD3378FF4556",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_dugong_grog_unique_bluewidow_f"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/charset_dugong_grog_unique_bluewidow_f.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00EC57A2A0096A9F",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v5"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v5.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "005F4A1069819FC3",
@@ -365627,9 +365608,8 @@
   },
   {
     "hash": "007C6BB7FC757ABC",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v6"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_nude_v6.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0040DBCD4F3F4867",
@@ -365664,15 +365644,13 @@
   },
   {
     "hash": "00F202FE23AA197D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00824B0CA5CCABB3",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v8"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_nude_v8.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00BA54685768B4A5",
@@ -365693,9 +365671,8 @@
   },
   {
     "hash": "00F8BAAC4D2C26E2",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v4"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_heroa_v4.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "001B9B040ACEAB65",
@@ -365724,9 +365701,8 @@
   },
   {
     "hash": "00F90A28D9EA95C5",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v4"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v4.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00C9A7A24C6CC25B",
@@ -365774,9 +365750,8 @@
   },
   {
     "hash": "00007D6BC49EAE89",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_dugong_grog_unique_target_rum_f"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/charset_dugong_grog_unique_target_rum_f.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00F3BB8968BD16A3",
@@ -365785,15 +365760,13 @@
   },
   {
     "hash": "004F10E2DB2137A8",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_heroa_v5"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_heroa_v5.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00EABC72090D4A2B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_unique_brother_m_heroa_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_unique_brother_m_heroa_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "000F87CC6C896481",
@@ -365802,15 +365775,13 @@
   },
   {
     "hash": "008826AB8DDD8D55",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_dugong_grog_bawma_m"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/charset_dugong_grog_bawma_m.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00A470DBCA5C2AC4",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_nude_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_nude_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00E35B009D387DBA",
@@ -365860,9 +365831,8 @@
   },
   {
     "hash": "002EB90312BB244D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_unique_target_bombadier_m_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_unique_target_bombadier_m_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "003FE3C0CAB9884D",
@@ -365877,9 +365847,8 @@
   },
   {
     "hash": "00F259AF57C82A9C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v8"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v8.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "007C21E5AAD6933D",
@@ -365888,9 +365857,8 @@
   },
   {
     "hash": "00C190F283ECFD22",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v8"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_actor_v8.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00BF57FF97D9EED4",
@@ -365915,15 +365883,13 @@
   },
   {
     "hash": "00BCF471CA420D8C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_dugong_grog_unique_target_bombadier_m"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/charset_dugong_grog_unique_target_bombadier_m.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00FCB045143EA7C0",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_gorument_m_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_gorument_m_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "007BA7EFB7BA3EFF",
@@ -366002,9 +365968,8 @@
   },
   {
     "hash": "005E493E3C3EF113",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_actor_v3"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_actor_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00FA9B1A2EE1F602",
@@ -366013,9 +365978,8 @@
   },
   {
     "hash": "00BB52D8ABB12A34",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v4"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v4.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "003C9152F18B3B7C",
@@ -366048,9 +366012,8 @@
   },
   {
     "hash": "001C0DF12AE4F20C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_heroa_v1"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_heroa_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00A75E103860358B",
@@ -366157,9 +366120,8 @@
   },
   {
     "hash": "00BE30EA9DAAC2D9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v6"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_heroa_v6.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "009EB5FF4588A856",
@@ -366173,9 +366135,8 @@
   },
   {
     "hash": "0063BAA5D6B015A8",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_unique_sage_f_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_unique_sage_f_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0067215C477353D0",
@@ -366225,15 +366186,13 @@
   },
   {
     "hash": "005AB7C5E38A6FDB",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v5"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_actor_v5.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00773A76EA59AB1D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_unique_brother_m_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_unique_brother_m_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0049ABAE07E17B1E",
@@ -366299,9 +366258,8 @@
   },
   {
     "hash": "005195296C5CCEA8",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_dugong_grog_unique_sage_f"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/charset_dugong_grog_unique_sage_f.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00B2E4F32598F6B4",
@@ -366378,9 +366336,8 @@
   },
   {
     "hash": "00E6181AFB53EADE",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v2"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_heroa_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "000CFEACBCD9D1FA",
@@ -366404,9 +366361,8 @@
   },
   {
     "hash": "00546E959770B893",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v12"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v12.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "002ADD1B88AB3478",
@@ -366441,9 +366397,8 @@
   },
   {
     "hash": "00C661AF06213B00",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_nude_v6"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_nude_v6.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "000D11A69DAD75EE",
@@ -366457,9 +366412,8 @@
   },
   {
     "hash": "00C3D71BE4329438",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v5"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_nude_v5.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00F0211BC146DB1D",
@@ -366473,9 +366427,8 @@
   },
   {
     "hash": "002B0875BE53E938",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_heroa_v6"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_heroa_v6.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "003CEC6464E07026",
@@ -366499,9 +366452,8 @@
   },
   {
     "hash": "002EE5E8AB7E72EC",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_nude_v2"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_nude_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00C92D50C8335F73",
@@ -366558,9 +366510,8 @@
   },
   {
     "hash": "0095D1933ACFF7F9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v4"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_actor_v4.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00CA0638734C0407",
@@ -366591,9 +366542,8 @@
   },
   {
     "hash": "00DE2AB84470E4B9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v4"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_nude_v4.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "000F1FB1E85C3C34",
@@ -366662,9 +366612,8 @@
   },
   {
     "hash": "005DF94CCC381A56",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v1"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_nude_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00DFE827D020BEBE",
@@ -366690,15 +366639,13 @@
   },
   {
     "hash": "005257C21834AD89",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_dugong_grog_gorument_m"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/charset_dugong_grog_gorument_m.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0048B40D9A632A2C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v10"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v10.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "002649DBC590B79A",
@@ -366741,9 +366688,8 @@
   },
   {
     "hash": "00663178B415ED9D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v14"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v14.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0039A66F62C6FC98",
@@ -366791,9 +366737,8 @@
   },
   {
     "hash": "006FD73582256349",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v9"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v9.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00727F8593F6959A",
@@ -366812,9 +366757,8 @@
   },
   {
     "hash": "000DCF7CCCCD483C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_heroa_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00D509419B360282",
@@ -366830,9 +366774,8 @@
   },
   {
     "hash": "002288EFEF059FE1",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v3"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00C99FEF72555207",
@@ -366846,9 +366789,8 @@
   },
   {
     "hash": "0088B611D9C1DD70",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v3"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_heroa_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00E4A396A02EECBC",
@@ -366884,9 +366826,8 @@
   },
   {
     "hash": "000AFB3835A4943E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_dugong_grog_civilian_local_m"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/charset_dugong_grog_civilian_local_m.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00AF7E6ADB8C809D",
@@ -366918,9 +366859,8 @@
   },
   {
     "hash": "00ED5A0265B77AD0",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_unique_bluewidow_f_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_unique_bluewidow_f_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "009052B583103002",
@@ -366934,9 +366874,8 @@
   },
   {
     "hash": "0026FB140993FCA6",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_actor_v5"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_actor_v5.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "001A4A64161A7129",
@@ -366998,9 +366937,8 @@
   },
   {
     "hash": "000C159E0A2805AD",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_nude_v3"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_nude_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "008D9B6E8D160DA7",
@@ -367019,9 +366957,8 @@
   },
   {
     "hash": "005F200A4548C094",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_heroa_v2"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_heroa_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0033B10384578BCE",
@@ -367031,9 +366968,8 @@
   },
   {
     "hash": "00DF713670CAFBD1",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v3"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_nude_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00E3F77394F91107",
@@ -367058,9 +366994,8 @@
   },
   {
     "hash": "0091B37105584E1F",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v10"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v10.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00C5EE9E53B3732B",
@@ -367075,9 +367010,8 @@
   },
   {
     "hash": "003B44C90EB24431",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v2"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00BF76000660294D",
@@ -367087,9 +367021,8 @@
   },
   {
     "hash": "004642F8B83AD7B1",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v10"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_nude_v10.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00F3DD01B42908A0",
@@ -367109,9 +367042,8 @@
   },
   {
     "hash": "00D23C34AC58AF09",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v3"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v3.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "004BBAEE40D9DE12",
@@ -367126,9 +367058,8 @@
   },
   {
     "hash": "0043AF8E85C97F35",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v5"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_heroa_v5.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0032B75D08A50A6C",
@@ -367172,9 +367103,8 @@
   },
   {
     "hash": "004404F820ADC190",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v8"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_heroa_v8.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0033CC61861A1124",
@@ -367282,9 +367212,8 @@
   },
   {
     "hash": "00A6ADF4DB58971D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v12"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v12.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00783B6E19AF83D0",
@@ -367293,15 +367222,13 @@
   },
   {
     "hash": "007D08134072EA5F",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v2"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_actor_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00D161D544488910",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v14"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v14.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00EDD05125622586",
@@ -367310,9 +367237,8 @@
   },
   {
     "hash": "00F3D6032A122404",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_unique_brother_m_nude_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_unique_brother_m_nude_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00917911BEFFFE7A",
@@ -367327,15 +367253,13 @@
   },
   {
     "hash": "009CA01AE2AC18A9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v15"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v15.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "005A3C0B1F2F1D3D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v1"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_actor_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "000A1A72F1DB4FFA",
@@ -367367,9 +367291,8 @@
   },
   {
     "hash": "00BDD167BB7C87F3",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_nude_v4"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_nude_v4.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0043A468E0163DE1",
@@ -367378,9 +367301,8 @@
   },
   {
     "hash": "00A3E03C8C54FFBF",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00EF634FC6CA2C7B",
@@ -367389,9 +367311,8 @@
   },
   {
     "hash": "00B312D7A1303309",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v6"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_actor_v6.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "001DDAF0D9136512",
@@ -367432,9 +367353,8 @@
   },
   {
     "hash": "00173F653316E9E5",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0046010E33570128",
@@ -367455,9 +367375,8 @@
   },
   {
     "hash": "000D427AA9739561",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_heroa_v4"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_heroa_v4.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0093052F4FCBAD44",
@@ -367472,9 +367391,8 @@
   },
   {
     "hash": "00F2A65E8938D9F1",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_nude_v1"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_nude_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "009E076F8D3FF7FB",
@@ -367484,9 +367402,8 @@
   },
   {
     "hash": "006F2AA08297D6F8",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v11"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v11.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0006923A9CFCF0EB",
@@ -367502,9 +367419,8 @@
   },
   {
     "hash": "00D5AB94E664F2C6",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v13"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v13.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "005DFBDA9AF7CBF8",
@@ -367550,9 +367466,8 @@
   },
   {
     "hash": "00EB3757B4F33BAD",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_actor_v4"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_actor_v4.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0094090A7CD023CF",
@@ -367578,9 +367493,8 @@
   },
   {
     "hash": "008117449F063391",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v8"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v8.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00707C4532F99158",
@@ -367750,9 +367664,8 @@
   },
   {
     "hash": "00C018A06916336F",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v1"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_heroa_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00455564DA7F61FB",
@@ -367762,9 +367675,8 @@
   },
   {
     "hash": "009B589038528013",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v2"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_nude_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0062BD7D57F00FC8",
@@ -367794,9 +367706,8 @@
   },
   {
     "hash": "00E940C3E4073C6E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_f_actor_v1"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_f_actor_v1.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "005BB3510525BEFF",
@@ -367805,9 +367716,8 @@
   },
   {
     "hash": "005CE22B7512D85D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_heroa_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_heroa_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "002FE90C9AE483CC",
@@ -367822,21 +367732,18 @@
   },
   {
     "hash": "0089DE185764065A",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_civilian_local_m_actor_v9"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_civilian_local_m_actor_v9.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "006C4394DCCDCC9D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_imperial_m_actor_v2"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_imperial_m_actor_v2.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0037CFAD0E1F5B24",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_nude_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_nude_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0004C5D1239DF139",
@@ -367845,9 +367752,8 @@
   },
   {
     "hash": "00C4A07E3F184CE7",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_dugong_grog_civilian_local_f"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/charset_dugong_grog_civilian_local_f.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "004ADBCA32730031",
@@ -367856,9 +367762,8 @@
   },
   {
     "hash": "00E42FD537A47D0E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_unique_target_rum_f_actor_v0"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_unique_target_rum_f_actor_v0.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00856505352C120B",
@@ -367932,9 +367837,8 @@
   },
   {
     "hash": "00CA562B5CB69540",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_heroa_v7"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_heroa_v7.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00E768B03043976E",
@@ -367955,9 +367859,8 @@
   },
   {
     "hash": "0014DEDDF58062B3",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_dugong_grog_guard_pirate_m"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/charset_dugong_grog_guard_pirate_m.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00A9EA21461DB0B9",
@@ -368036,9 +367939,8 @@
   },
   {
     "hash": "0078436B48964DF2",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "outfit_dugong_grog_guard_pirate_m_actor_v7"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/outfit_dugong_grog_guard_pirate_m_actor_v7.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "009E4A1B32D7E60F",
@@ -368084,9 +367986,8 @@
   },
   {
     "hash": "00DA7FF9525951BA",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "charset_dugong_grog_guard_imperial_m"
+    "path": "[assembly:/_pro/characters/templates/dugong/char_dugong_elusivetarget_grog.template?/charset_dugong_grog_guard_imperial_m.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00DE4F4DED58D97A",
