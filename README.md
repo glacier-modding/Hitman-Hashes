@@ -1,12 +1,12 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.01%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.02%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-23/71-blue.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.33%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.63%25-green.svg)
-![H3 Badge](https://img.shields.io/badge/H3%20Completion-99.20%25-green.svg)
+![H3 Badge](https://img.shields.io/badge/H3%20Completion-99.21%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.30%25-red.svg)
 ![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.56%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-78.24%25-yellow.svg)
@@ -24,8 +24,8 @@
 |AIBZ     |5              |5            |100.00%           |0    |0.00%          |
 |AIRG     |63             |63           |100.00%           |0    |0.00%          |
 |ALOC     |27529          |26920        |97.79%            |0    |0.00%          |
-|ASEB     |6194           |6102         |98.51%            |0    |0.00%          |
-|ASET     |14228          |13980        |98.26%            |0    |0.00%          |
+|ASEB     |6194           |6125         |98.89%            |0    |0.00%          |
+|ASET     |14228          |14004        |98.43%            |0    |0.00%          |
 |ASVA     |290            |288          |99.31%            |0    |0.00%          |
 |ATMD     |18923          |17713        |93.61%            |0    |0.00%          |
 |BLOB     |1              |1            |100.00%           |0    |0.00%          |

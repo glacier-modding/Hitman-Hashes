@@ -30006,7 +30006,7 @@
   },
   {
     "hash": "00FB6A80582F9060",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/foliage/palmetto_med_a_tropical_dither.wl2?/palmetto_med_a_tropical_dither.prim](materials).entitytype,[modules:/zdepthprepassentity.class].entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30071,7 +30071,7 @@
   },
   {
     "hash": "0085FACBD49FE247",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/foliage/palmetto_med_a_tropical_dither.wl2?/palmetto_med_a_tropical_dither.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30291,7 +30291,7 @@
   },
   {
     "hash": "000B0176F951DED8",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_formal_03_male_actor_v0.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30301,17 +30301,17 @@
   },
   {
     "hash": "00FC1D0F5D594CCA",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_fem_formal_02_actor_v0.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
     "hash": "004F69D47F535B0C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_hawk_civilian_weddingguest_m_actor_v8.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
     "hash": "00494D19E1D9FAFB",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_formal_03_male_actor_v4.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30346,7 +30346,7 @@
   },
   {
     "hash": "00F073726D383C65",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_fem_formal_01_actor_v0.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30356,7 +30356,7 @@
   },
   {
     "hash": "00647184574F8ADD",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_fem_formal_04_actor_v1.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30366,7 +30366,7 @@
   },
   {
     "hash": "00C329A7C37C2387",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_hawk_civilian_weddingguest_m_actor_v4.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30376,7 +30376,7 @@
   },
   {
     "hash": "0095AC57195CE3E9",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_hawk_civilian_weddingguest_m_actor_v6.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30406,7 +30406,7 @@
   },
   {
     "hash": "00A6E70305DE0F83",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_formal_01_male_actor_v0.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30421,12 +30421,12 @@
   },
   {
     "hash": "003173270DFD7630",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_fem_formal_03_actor_v0.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
     "hash": "0063DA41592803F1",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_hawk_civilian_weddingguest_m_actor_v5.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30436,7 +30436,7 @@
   },
   {
     "hash": "0078CF8B6F75E203",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_hawk_civilian_weddingguest_m_actor_v7.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30461,7 +30461,7 @@
   },
   {
     "hash": "0072C8C1579FED3B",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/stool_shamrock_a.wl2?/stool_shamrock_a.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30476,7 +30476,7 @@
   },
   {
     "hash": "00B2F7AE0E2819B8",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_formal_03_male_actor_v8.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30491,7 +30491,7 @@
   },
   {
     "hash": "008B697D31A56D54",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_formal_02_male_actor_v1.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30511,7 +30511,7 @@
   },
   {
     "hash": "002AE660EF8CBB77",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_fem_formal_03_actor_v1.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30521,7 +30521,7 @@
   },
   {
     "hash": "00491E37FBF0D6C3",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_formal_01_male_actor_v1.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30591,7 +30591,7 @@
   },
   {
     "hash": "0075AAEA3DB9CDAF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_fem_formal_06_actor_v0.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30641,7 +30641,7 @@
   },
   {
     "hash": "001CE8A95E16C3D9",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_fem_formal_05_actor_v0.entitytemplate].entitytype,[assembly:/templates/_viewers/animplayeraspect.template?/anim player aspect cutsequence only.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30761,7 +30761,7 @@
   },
   {
     "hash": "0074209827B4CCCB",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/decorative/disco_ball_a.wl2?/disco_ball_motor_a.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30941,7 +30941,7 @@
   },
   {
     "hash": "001EDE64AC32CE73",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/decorative/disco_ball_a.wl2?/disco_ball_a.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
