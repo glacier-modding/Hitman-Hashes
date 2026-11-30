@@ -1,16 +1,16 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.00%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.01%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-23/71-blue.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.32%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.63%25-green.svg)
-![H3 Badge](https://img.shields.io/badge/H3%20Completion-99.18%25-green.svg)
+![H3 Badge](https://img.shields.io/badge/H3%20Completion-99.20%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.30%25-red.svg)
 ![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.56%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-78.24%25-yellow.svg)
-![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-89.89%25-yellow.svg)
+![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-89.91%25-yellow.svg)
 <!-- BADGES_END -->
 ## Statistics
 <details>
@@ -23,14 +23,14 @@
 |AIBX     |1              |1            |100.00%           |0    |0.00%          |
 |AIBZ     |5              |5            |100.00%           |0    |0.00%          |
 |AIRG     |63             |63           |100.00%           |0    |0.00%          |
-|ALOC     |27529          |26911        |97.76%            |0    |0.00%          |
-|ASEB     |6194           |6101         |98.50%            |0    |0.00%          |
-|ASET     |14228          |13977        |98.24%            |0    |0.00%          |
+|ALOC     |27529          |26920        |97.79%            |0    |0.00%          |
+|ASEB     |6194           |6102         |98.51%            |0    |0.00%          |
+|ASET     |14228          |13980        |98.26%            |0    |0.00%          |
 |ASVA     |290            |288          |99.31%            |0    |0.00%          |
-|ATMD     |18923          |17656        |93.30%            |0    |0.00%          |
+|ATMD     |18923          |17713        |93.61%            |0    |0.00%          |
 |BLOB     |1              |1            |100.00%           |0    |0.00%          |
 |BMSK     |61             |60           |98.36%            |0    |0.00%          |
-|BORG     |7814           |7220         |92.40%            |0    |0.00%          |
+|BORG     |7814           |7226         |92.48%            |0    |0.00%          |
 |BOXC     |58             |58           |100.00%           |0    |0.00%          |
 |CBLU     |2888           |2887         |99.97%            |0    |0.00%          |
 |CLNG     |4              |4            |100.00%           |0    |0.00%          |
@@ -39,8 +39,8 @@
 |DITL     |4              |4            |100.00%           |0    |0.00%          |
 |DLGE     |56169          |56164        |99.99%            |0    |0.00%          |
 |DSWB     |5              |5            |100.00%           |0    |0.00%          |
-|ECPB     |3028           |2969         |98.05%            |0    |0.00%          |
-|ECPT     |3028           |2969         |98.05%            |0    |0.00%          |
+|ECPB     |3028           |2974         |98.22%            |0    |0.00%          |
+|ECPT     |3028           |2974         |98.22%            |0    |0.00%          |
 |ENUM     |2              |2            |100.00%           |0    |0.00%          |
 |ERES     |407            |406          |99.75%            |0    |0.00%          |
 |FXAC     |4              |4            |100.00%           |0    |0.00%          |
@@ -51,29 +51,29 @@
 |GIDX     |1              |1            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |100.00%           |0    |0.00%          |
 |JSON     |3355           |3136         |93.47%            |19   |0.57%          |
-|LINE     |34445          |32924        |95.58%            |0    |0.00%          |
+|LINE     |34445          |32928        |95.60%            |0    |0.00%          |
 |LOCM     |18             |16           |88.89%            |0    |0.00%          |
 |LOCR     |10564          |7497         |70.97%            |0    |0.00%          |
 |MATB     |5995           |5939         |99.07%            |8    |0.13%          |
 |MATE     |1152           |1078         |93.58%            |0    |0.00%          |
 |MATI     |19652          |19550        |99.48%            |99   |0.50%          |
 |MATT     |5994           |5938         |99.07%            |8    |0.13%          |
-|MJBA     |21790          |20438        |93.80%            |0    |0.00%          |
+|MJBA     |21790          |20443        |93.82%            |0    |0.00%          |
 |MRTN     |2422           |2367         |97.73%            |0    |0.00%          |
 |MRTR     |874            |845          |96.68%            |0    |0.00%          |
 |NAVP     |90             |90           |100.00%           |0    |0.00%          |
 |ORES     |9              |9            |100.00%           |0    |0.00%          |
 |PREL     |155            |155          |100.00%           |0    |0.00%          |
-|PRIM     |45746          |43651        |95.42%            |1    |0.00%          |
+|PRIM     |45746          |43673        |95.47%            |1    |0.00%          |
 |REPO     |3              |2            |66.67%            |0    |0.00%          |
 |RTLV     |154            |150          |97.40%            |2    |1.30%          |
 |SCDA     |956            |902          |94.35%            |0    |0.00%          |
 |SDEF     |518            |516          |99.61%            |0    |0.00%          |
-|TBLU     |61589          |61069        |99.16%            |487  |0.79%          |
+|TBLU     |61589          |61097        |99.20%            |461  |0.75%          |
 |TELI     |65725          |42679        |64.94%            |0    |0.00%          |
-|TEMP     |92714          |91465        |98.65%            |614  |0.66%          |
-|TEXD     |51527          |49770        |96.59%            |7    |0.01%          |
-|TEXT     |46904          |45175        |96.31%            |7    |0.01%          |
+|TEMP     |92714          |91501        |98.69%            |588  |0.63%          |
+|TEXD     |51527          |49792        |96.63%            |7    |0.01%          |
+|TEXT     |46904          |45196        |96.36%            |7    |0.01%          |
 |UICB     |486            |484          |99.59%            |0    |0.00%          |
 |UICT     |486            |484          |99.59%            |0    |0.00%          |
 |VIDB     |107            |107          |100.00%           |0    |0.00%          |
