@@ -2,7 +2,7 @@
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
 ![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.02%25-green.svg)
-![Formats Badge](https://img.shields.io/badge/Formats%20completed-23/71-blue.svg)
+![Formats Badge](https://img.shields.io/badge/Formats%20completed-24/71-blue.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.33%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.63%25-green.svg)
@@ -65,7 +65,7 @@
 |ORES     |9              |9            |100.00%           |0    |0.00%          |
 |PREL     |155            |155          |100.00%           |0    |0.00%          |
 |PRIM     |45746          |43673        |95.47%            |1    |0.00%          |
-|REPO     |3              |2            |66.67%            |0    |0.00%          |
+|REPO     |3              |3            |100.00%           |0    |0.00%          |
 |RTLV     |154            |150          |97.40%            |2    |1.30%          |
 |SCDA     |956            |902          |94.35%            |0    |0.00%          |
 |SDEF     |518            |516          |99.61%            |0    |0.00%          |
