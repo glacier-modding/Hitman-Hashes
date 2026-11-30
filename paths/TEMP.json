@@ -515008,7 +515008,7 @@
   },
   {
     "hash": "00340B418A256FA8",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/movie_set/movieset_trailers_a.template?/ladder_aluminium_trailer_a_00.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -515053,7 +515053,7 @@
   },
   {
     "hash": "0072788B6FF00E80",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/movie_set/movieset_trailers_a.template?/movie_set_trailer_star_door.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -519062,9 +519062,8 @@
   },
   {
     "hash": "003448C7E9591EDE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/gameplay/activators/winch_electric_a.template?/winch_electric_a.entitytemplate].pc_entitytype",
     "gameFlags": 128,
-    "hint": "winch_electric_a",
     "subType": "template"
   },
   {
@@ -521503,9 +521502,8 @@
   },
   {
     "hash": "0018858143150A35",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/gameplay/activators/winch_electric_a.template?/winch_electric_mount.entitytemplate].pc_entitytype",
     "gameFlags": 128,
-    "hint": "winch_electric_mount",
     "subType": "template"
   },
   {
@@ -540498,7 +540496,7 @@
   },
   {
     "hash": "00AE281CA9DC4D30",
-    "path": "",
+    "path": "[assembly:/geometry/weapons/cc_baseballbat.wl2?/cc_baseballbat.linkedprim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -541387,9 +541385,8 @@
   },
   {
     "hash": "001ECA597CBCB364",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/palmetto_med_a_tropical_dither.wl2?/palmetto_med_a_tropical_dither.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -541558,9 +541555,8 @@
   },
   {
     "hash": "002B5909CE5D2422",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/office_props/office_documents.wl2?/documents_a_wolverine.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -542932,7 +542928,7 @@
   },
   {
     "hash": "0068AD7805DF5199",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/containers/garbage_bin_a_empty.wl2?/garbage_bin_a_empty.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -544458,7 +544454,7 @@
   },
   {
     "hash": "0078C49DC0E9D312",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/greentini_weed_plant_a.wl2?/greentini_weed_plant_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -545006,9 +545002,8 @@
   },
   {
     "hash": "00B3157C50E45CA4",
-    "path": "",
+    "path": "[assembly:/templates/collections/props/l09_props_b.template?/template_l09_tenniscourt_broom_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "template_l09_tenniscourt_broom_a",
     "subType": "template"
   },
   {
@@ -546929,9 +546924,8 @@
   },
   {
     "hash": "006BF3CE3AFE3026",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_formal_03_male_actor_v0.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_civ_formal_03_male_actor_v0",
     "subType": "template"
   },
   {
@@ -547142,9 +547136,8 @@
   },
   {
     "hash": "00D78047353EF7BD",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_formal_03_male_actor_v8.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_civ_formal_03_male_actor_v8",
     "subType": "template"
   },
   {
@@ -547503,9 +547496,8 @@
   },
   {
     "hash": "00C8812BC51AA53C",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_fem_formal_06_actor_v0.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_civ_fem_formal_06_actor_v0",
     "subType": "template"
   },
   {
@@ -548015,9 +548007,8 @@
   },
   {
     "hash": "00FBA40B05B43606",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_fem_formal_02_actor_v0.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_civ_fem_formal_02_actor_v0",
     "subType": "template"
   },
   {
@@ -548034,9 +548025,8 @@
   },
   {
     "hash": "00638B035C59B3D5",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_hawk_civilian_weddingguest_m_actor_v7.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_hawk_civilian_weddingguest_m_actor_v7",
     "subType": "template"
   },
   {
@@ -548125,9 +548115,8 @@
   },
   {
     "hash": "0049C0702FD193EE",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_hawk_civilian_weddingguest_m_actor_v4.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_hawk_civilian_weddingguest_m_actor_v4",
     "subType": "template"
   },
   {
@@ -548350,9 +548339,8 @@
   },
   {
     "hash": "006A3DCCCE33900B",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_fem_formal_01_actor_v0.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_civ_fem_formal_01_actor_v0",
     "subType": "template"
   },
   {
@@ -548875,9 +548863,8 @@
   },
   {
     "hash": "0078DE7DBED65D74",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_fem_formal_03_actor_v0.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_civ_fem_formal_03_actor_v0",
     "subType": "template"
   },
   {
@@ -549046,9 +549033,8 @@
   },
   {
     "hash": "004167447997777D",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_formal_01_male_actor_v0.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_civ_formal_01_male_actor_v0",
     "subType": "template"
   },
   {
@@ -549059,9 +549045,8 @@
   },
   {
     "hash": "000ADAECBA263210",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_formal_03_male_actor_v4.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_civ_formal_03_male_actor_v4",
     "subType": "template"
   },
   {
@@ -549090,9 +549075,8 @@
   },
   {
     "hash": "00089B1E2690F64A",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_hawk_civilian_weddingguest_m_actor_v5.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_hawk_civilian_weddingguest_m_actor_v5",
     "subType": "template"
   },
   {
@@ -549191,9 +549175,8 @@
   },
   {
     "hash": "003C5B37D17E76E1",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_hawk_civilian_weddingguest_m_actor_v8.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_hawk_civilian_weddingguest_m_actor_v8",
     "subType": "template"
   },
   {
@@ -549442,9 +549425,8 @@
   },
   {
     "hash": "002613D450FB8011",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_fem_formal_04_actor_v1.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_civ_fem_formal_04_actor_v1",
     "subType": "template"
   },
   {
@@ -549504,9 +549486,8 @@
   },
   {
     "hash": "009D6B87285A3EBD",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_fem_formal_03_actor_v1.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_civ_fem_formal_03_actor_v1",
     "subType": "template"
   },
   {
@@ -549610,9 +549591,8 @@
   },
   {
     "hash": "00C73109937E10CD",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_formal_02_male_actor_v1.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_civ_formal_02_male_actor_v1",
     "subType": "template"
   },
   {
@@ -549882,9 +549862,8 @@
   },
   {
     "hash": "009A5A2584D2EB9A",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_fem_formal_05_actor_v0.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_civ_fem_formal_05_actor_v0",
     "subType": "template"
   },
   {
@@ -549913,7 +549892,7 @@
   },
   {
     "hash": "00F9C88892BEA1F5",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/clothing/clothbundle_01.wl2?/clothbundle_01.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -549968,9 +549947,8 @@
   },
   {
     "hash": "004D1952E3A2623A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/stool_shamrock_a.wl2?/stool_shamrock_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -550066,9 +550044,8 @@
   },
   {
     "hash": "00D00A5C684E1F33",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_civ_formal_01_male_actor_v1.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_civ_formal_01_male_actor_v1",
     "subType": "template"
   },
   {
@@ -550266,7 +550243,7 @@
   },
   {
     "hash": "0067EA90ACB29D44",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/misc/rainbow_b.wl2?/rainbow_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -550346,9 +550323,8 @@
   },
   {
     "hash": "00D408589CB0CBFA",
-    "path": "",
+    "path": "[assembly:/_pro/characters/templates/peacock/char_peacock_civilians.template?/outfit_hawk_civilian_weddingguest_m_actor_v6.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "outfit_hawk_civilian_weddingguest_m_actor_v6",
     "subType": "template"
   },
   {
@@ -550993,7 +550969,7 @@
   },
   {
     "hash": "00D4BE6048A1C117",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_hand_left.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -552281,9 +552257,8 @@
   },
   {
     "hash": "007914A29EAC1A7E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/disco_ball_a.wl2?/disco_ball_motor_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -553340,7 +553315,7 @@
   },
   {
     "hash": "007A02435BC9992D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/lamps/draufganger_neon_light_b.wl2?/draufganger_neon_light_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -554407,9 +554382,8 @@
   },
   {
     "hash": "00A45CB6477BC6AD",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/disco_ball_a.wl2?/disco_ball_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -554606,7 +554580,7 @@
   },
   {
     "hash": "000D650B559CD3D7",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/farm_props/fruit_crate_a.wl2?/fruit_crate_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },

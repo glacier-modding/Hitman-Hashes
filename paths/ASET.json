@@ -67871,7 +67871,7 @@
   },
   {
     "hash": "00A953583DA81C1B",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/lamps/lamp_rigs_fashionshow_a.wl2?/lamp_fashionshow_rig_shatter_a.linkedprim].entitytype,[modules:/runtime.crowds.moduleinfo?zcrowdkillboxaspect.class].entitytype).pc_entitytype",
     "gameFlags": 128
   },
   {
@@ -70211,7 +70211,7 @@
   },
   {
     "hash": "00E7DE48BBE95D82",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/office_props/office_documents.wl2?/documents_a_wolverine.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70926,7 +70926,7 @@
   },
   {
     "hash": "00EA205F47E4BEFA",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_hand_left.prim].entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
