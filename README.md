@@ -4,7 +4,7 @@
 ![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.01%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-23/71-blue.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
-![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.32%25-yellow.svg)
+![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.33%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.63%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/H3%20Completion-99.20%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.30%25-red.svg)
@@ -37,7 +37,7 @@
 |CPPT     |2888           |2887         |99.97%            |0    |0.00%          |
 |CRMD     |62             |62           |100.00%           |0    |0.00%          |
 |DITL     |4              |4            |100.00%           |0    |0.00%          |
-|DLGE     |56169          |56164        |99.99%            |0    |0.00%          |
+|DLGE     |56169          |56168        |100.00%           |0    |0.00%          |
 |DSWB     |5              |5            |100.00%           |0    |0.00%          |
 |ECPB     |3028           |2974         |98.22%            |0    |0.00%          |
 |ECPT     |3028           |2974         |98.22%            |0    |0.00%          |
