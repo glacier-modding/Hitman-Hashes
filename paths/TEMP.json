@@ -484735,10 +484735,9 @@
   },
   {
     "hash": "000DE295997C5220",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/hospital/interrogation_drugs_a.wl2?/interrogation_drugs_a.prim].pc_entitytype",
     "gameFlags": 12,
-    "subType": "template",
-    "hint": "interrogation_drugs_a"
+    "subType": "template"
   },
   {
     "hash": "000DE7D5E29FB6E0",
@@ -532920,10 +532919,9 @@
   },
   {
     "hash": "0017B9319E2C96CD",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/misc/head_mask_a.wl2?/head_mask_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "head_mask_a"
+    "subType": "template"
   },
   {
     "hash": "00764C99E026A3FA",
@@ -536992,10 +536990,9 @@
   },
   {
     "hash": "003FAAACC2EA1FCF",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/bulldog/filur_laser_rig_a.wl2?/filur_laser_rig_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "filur_laser_rig_a"
+    "subType": "template"
   },
   {
     "hash": "000133E025AFFE75",
@@ -537282,10 +537279,9 @@
   },
   {
     "hash": "000253A1EFF2FCFD",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/bulldog/filur_basement_elevator_a.wl2?/filur_basement_elevator_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "filur_basement_elevator_a"
+    "subType": "template"
   },
   {
     "hash": "00CDA41C44080011",
