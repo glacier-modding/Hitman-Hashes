@@ -29806,7 +29806,7 @@
   },
   {
     "hash": "0097BA23C31EECE4",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/electronics/door_sensor_a.wl2?/door_sensor_b.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30481,7 +30481,7 @@
   },
   {
     "hash": "00A22A4F1CB6E0AA",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/utensils/kitchen_utensils_e.wl2?/kitchen_cutting_board_b.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
