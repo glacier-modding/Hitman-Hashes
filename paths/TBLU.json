@@ -352378,9 +352378,8 @@
   },
   {
     "hash": "00CAF18E167399D5",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/door_sensor_a.wl2?/door_sensor_b.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -363651,9 +363650,8 @@
   },
   {
     "hash": "00E6A91FCFF5481A",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "geomentity01"
+    "path": "[assembly:/_pro/environment/geometry/props/utensils/kitchen_utensils_e.wl2?/kitchen_cutting_board_b.prim](materials).pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "004A1AC6D30B3478",
