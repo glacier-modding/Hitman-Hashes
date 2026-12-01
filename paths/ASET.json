@@ -44156,7 +44156,7 @@
   },
   {
     "hash": "0072AE61F66EC6D0",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_a.wl2?/pillow_hotel_bed_h_flat_cloth.prim].entitytype,[modules:/zclothcustommeshentity.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -61096,7 +61096,7 @@
   },
   {
     "hash": "00E78A33747572B5",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_a.wl2?/pillow_hotel_bed_e_00_flat_cloth.prim].entitytype,[modules:/zclothcustommeshentity.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70256,7 +70256,7 @@
   },
   {
     "hash": "0009C6ED61FCD3D2",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerout_020x4_a.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70271,7 +70271,7 @@
   },
   {
     "hash": "0012AA95DD8AC88B",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_1x4_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70291,22 +70291,22 @@
   },
   {
     "hash": "00249E52A2B56484",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerin_1x4_a.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "009E3C1B4A0F1355",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_door_2x4_a.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "0080AD8541091610",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_ceiling_4x4_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "008C1B1BFB68817A",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_fan_4x4_a.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70321,7 +70321,7 @@
   },
   {
     "hash": "0009879CFCCFC8F1",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_1m_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70336,7 +70336,7 @@
   },
   {
     "hash": "007E4CAB2C42F120",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_1x4_a.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70351,12 +70351,12 @@
   },
   {
     "hash": "0015B5E6DF1FDFEF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_door_2x4_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00E079CC4FD3E4BF",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerout_1x4_a.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70386,7 +70386,7 @@
   },
   {
     "hash": "00E4D14AABD243B8",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_4x4_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70401,12 +70401,12 @@
   },
   {
     "hash": "00DD4B31A340F068",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_fan_4x4_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "006E6EBECFDF0E58",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_2x4_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70416,7 +70416,7 @@
   },
   {
     "hash": "00FD0BB12E2FF498",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_2m_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70431,7 +70431,7 @@
   },
   {
     "hash": "0086BF7D538BCB1F",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_4x4_a.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70446,12 +70446,12 @@
   },
   {
     "hash": "000261F3A2CCCB7B",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_4x4_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "006850E7C06DCCA1",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerin_1x4_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70466,7 +70466,7 @@
   },
   {
     "hash": "000D829C0ABCE40D",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerout_1x4_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70476,7 +70476,7 @@
   },
   {
     "hash": "006EC7B491E6ADDA",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerout_020x4_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70486,7 +70486,7 @@
   },
   {
     "hash": "00B2F96DF6A1BA1B",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerout_1x4_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70496,7 +70496,7 @@
   },
   {
     "hash": "00E62873D8493068",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerout_020x4_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70516,7 +70516,7 @@
   },
   {
     "hash": "003301E00E748B58",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_1x4_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70551,17 +70551,17 @@
   },
   {
     "hash": "00A9C1CB0957E026",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_door_4x4_d.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "005BF9EE3B7729DA",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_4m_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00724DC5B9C32C91",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_door_2x4_d.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70586,7 +70586,7 @@
   },
   {
     "hash": "006E0EDE4C195B7A",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_2x4_a.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70596,7 +70596,7 @@
   },
   {
     "hash": "008CE087D27D2018",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_2x4_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70611,7 +70611,7 @@
   },
   {
     "hash": "0095621058F42BB9",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerin_1x4_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70641,7 +70641,7 @@
   },
   {
     "hash": "003EDE3339BF39CB",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_ilium.prim].entitytype,[modules:/zshadowlodaspect.class].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70771,7 +70771,7 @@
   },
   {
     "hash": "004C56DD34166405",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_ribcage.prim].entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70791,7 +70791,7 @@
   },
   {
     "hash": "007E1265AAF04D75",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_lowerarm.prim].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70801,7 +70801,7 @@
   },
   {
     "hash": "00B176A17D813475",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_skull.prim].entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70861,7 +70861,7 @@
   },
   {
     "hash": "00DBA2BC585165E0",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/items/geometry/melee/orange_grog_a.wl2?/orange_grog_static_a.prim].entitytype,[modules:/zgeomscalesaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70881,12 +70881,12 @@
   },
   {
     "hash": "00540C3B22721553",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_upperarm.prim].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00B8CEA26DC6989D",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/paintings/paintings_grog.wl2?/painting_grog_parrot_macaw_a_canvas.prim].entitytype,[modules:/zvisibilitysaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70896,7 +70896,7 @@
   },
   {
     "hash": "002DEAF9245348E2",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_femur.prim].entitytype,[modules:/zshadowlodaspect.class].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -70921,7 +70921,7 @@
   },
   {
     "hash": "001626B832411797",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_femur.prim].entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -71076,7 +71076,7 @@
   },
   {
     "hash": "0090953649E5F76B",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_lowerarm.prim].entitytype,[modules:/zshadowlodaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -71086,7 +71086,7 @@
   },
   {
     "hash": "0039DC51A4F3AC2C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/foliage/acacia_a.wl2?/acacia_10m_a_remastered.prim].entitytype,[modules:/zshadowlodaspect.class].entitytype,[modules:/zdepthprepassentity.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -71096,12 +71096,12 @@
   },
   {
     "hash": "00289CD7305D6058",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_skull.prim].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
     "hash": "00761FF8FC39432F",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/foliage/acacia_a.wl2?/acacia_10m_b_remastered.prim].entitytype,[modules:/zshadowlodaspect.class].entitytype,[modules:/zdepthprepassentity.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -71121,7 +71121,7 @@
   },
   {
     "hash": "0007DCA844ABB561",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_ribcage.prim].entitytype,[modules:/zshadowlodaspect.class].entitytype,[modules:/zspatialsaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {

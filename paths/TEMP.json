@@ -369398,9 +369398,8 @@
   },
   {
     "hash": "003D45E382E541DA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_a.wl2?/pillow_hotel_bed_e_00_flat_cloth.prim].pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -423817,9 +423816,8 @@
   },
   {
     "hash": "00E1CFD28435D12B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/bed_penthouse_a.wl2?/pillow_hotel_bed_h_flat_cloth.prim].pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -522508,7 +522506,7 @@
   },
   {
     "hash": "00626250AF8C4AB4",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/office_props/office_metalbox_a.wl2?/office_metalbox_small_red_a.prim].pc_entitytype",
     "gameFlags": 128,
     "subType": "template"
   },
@@ -532876,10 +532874,9 @@
   },
   {
     "hash": "00B74DE6B672C58B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/laboratory/laboratory_handles_a.wl2?/laboratory_handles_d_00.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "laboratory_handles_d"
+    "subType": "template"
   },
   {
     "hash": "009AF7E61C92C432",
@@ -540825,7 +540822,7 @@
   },
   {
     "hash": "00A4A291F9CB3E08",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/food/burger_a.wl2?/burger_cheese_a_flat.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -541021,7 +541018,7 @@
   },
   {
     "hash": "00BE2A805208CB62",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/greentini_weed_plant_a.wl2?/greentini_weed_plant_pile_a_corner_180.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -541508,7 +541505,7 @@
   },
   {
     "hash": "00510FE4DE8C5E95",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/greentini_weed_plant_a.wl2?/greentini_weed_plant_a_crate_buds.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -541817,7 +541814,7 @@
   },
   {
     "hash": "0096928A9124250A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/plants_cannabis_a.wl2?/cannabis_pot_c.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -541911,7 +541908,7 @@
   },
   {
     "hash": "00C645B68F76B850",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/misc/joint_rolling_tray_a.wl2?/joint_rolling_tray_a_joints.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -543284,7 +543281,7 @@
   },
   {
     "hash": "00802B8DC37102D7",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/greentini_weed_plant_a.wl2?/greentini_weed_plant_pile_a_strip_2m_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -543821,7 +543818,7 @@
   },
   {
     "hash": "006D32C336EADD10",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/greentini_weed_plant_a.wl2?/greentini_weed_plant_pile_a_corner_90_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -544340,7 +544337,7 @@
   },
   {
     "hash": "00400E3B1B814E01",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/cowskull_b.wl2?/bull_skull_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -544370,7 +544367,7 @@
   },
   {
     "hash": "00E66601B026B62D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/greentini_weed_plant_a.wl2?/greentini_weed_plant_crate_leaves_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -544394,7 +544391,7 @@
   },
   {
     "hash": "00D89FA1316D73C9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/table_drawer_antique_a.wl2?/table_drawer_antique_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -545481,7 +545478,7 @@
   },
   {
     "hash": "0086F8F28533AEE1",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/plants_cannabis_a.wl2?/cannabis_pot_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -545555,7 +545552,7 @@
   },
   {
     "hash": "008FA04136948EF9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/greentini_weed_plant_a.wl2?/greentini_weed_plant_a_root_ball.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -545804,7 +545801,7 @@
   },
   {
     "hash": "00746EE5014A9D55",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/food/burger_a.wl2?/burger_tomato_slices_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -545895,13 +545892,13 @@
   },
   {
     "hash": "009EE031F5FE7B79",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/greentini_weed_plant_a.wl2?/greentini_weed_plant_pile_a_corner_90_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
   {
     "hash": "00696B3073EAC340",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/drone_industrial_a/drone_industrial_a.wl2?/drone_industrial_a_magnet.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -546015,7 +546012,7 @@
   },
   {
     "hash": "00AEB76E58C3FFBE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/cowskull_b.wl2?/horn_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -546395,7 +546392,7 @@
   },
   {
     "hash": "00D31190696FCF51",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/plants_cannabis_a.wl2?/cannabis_pot_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -546829,7 +546826,7 @@
   },
   {
     "hash": "009D6CB683A51461",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/food/burger_a.wl2?/burger_lettuce_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -546925,9 +546922,8 @@
   },
   {
     "hash": "00BFDACE74E89490",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_1m_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -546938,7 +546934,7 @@
   },
   {
     "hash": "00B73BA309C1F6D0",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_handrail_1m_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -547048,9 +547044,8 @@
   },
   {
     "hash": "00AEBED7F083B015",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerin_1x4_b.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -547093,9 +547088,8 @@
   },
   {
     "hash": "00F840C8C762CBB3",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_door_2x4_d.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -547161,7 +547155,7 @@
   },
   {
     "hash": "00BAA9267427CF25",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_railing_050x1_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -547191,9 +547185,8 @@
   },
   {
     "hash": "00EA419621E462E6",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_door_4x4_d.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -547258,7 +547251,7 @@
   },
   {
     "hash": "00BAED0F69B0AC66",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_railing_1x1_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -547338,15 +547331,14 @@
   },
   {
     "hash": "003A4FFE3F85AD03",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_trim_corner_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
   {
     "hash": "00F3DC482D53C237",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_1x4_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -547601,9 +547593,8 @@
   },
   {
     "hash": "00B648AB678911CB",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_2m_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -547626,7 +547617,7 @@
   },
   {
     "hash": "00EF7BF8BA170874",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_railing_4m_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -547656,7 +547647,7 @@
   },
   {
     "hash": "001DB5E11907B175",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_railing_corner_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -547722,9 +547713,8 @@
   },
   {
     "hash": "002BD9EF123E45E2",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerout_1x4_b.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -547749,7 +547739,7 @@
   },
   {
     "hash": "0011550BE8046186",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_trim_4x1_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -547894,7 +547884,7 @@
   },
   {
     "hash": "00C2EEE1B64F1C2B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_handrail_4m_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -548044,7 +548034,7 @@
   },
   {
     "hash": "0000AE5B76C477F3",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_trim_1x1_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -548605,7 +548595,7 @@
   },
   {
     "hash": "0033F2D4B74B657A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_railing_2m_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -548642,7 +548632,7 @@
   },
   {
     "hash": "005C00AD834D9920",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_trim_2x1_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -548782,9 +548772,8 @@
   },
   {
     "hash": "0039BA5D1D09E8F1",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_door_2x4_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -548795,7 +548784,7 @@
   },
   {
     "hash": "00B07E787680BF51",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_railing_4x1_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -548820,16 +548809,14 @@
   },
   {
     "hash": "008CAFB5208D5F34",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_1x4_b.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
     "hash": "00D14D1C30F2074C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_2x4_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -548924,9 +548911,8 @@
   },
   {
     "hash": "004766DC81275D5A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_ceiling_4x4_b.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -549022,7 +549008,7 @@
   },
   {
     "hash": "00A4CEB4FE20E42A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_trim_050x1_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -549088,9 +549074,8 @@
   },
   {
     "hash": "00A1B28D199A3252",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_4x4_b.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -549107,9 +549092,8 @@
   },
   {
     "hash": "00331E353E3CE56F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerout_020x4_b.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -549120,15 +549104,14 @@
   },
   {
     "hash": "00CD7DFBE18A10FF",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_railing_2x1_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
   {
     "hash": "00A35A7714AD019B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_4x4_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -549145,7 +549128,7 @@
   },
   {
     "hash": "004CAA1DA6045055",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_railing_1m_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -549400,9 +549383,8 @@
   },
   {
     "hash": "008B09DB47F86F6B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_2x4_b.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -549666,9 +549648,8 @@
   },
   {
     "hash": "000D301184ACF6BA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_4m_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -549788,7 +549769,7 @@
   },
   {
     "hash": "00A65D6D03E86DC0",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_handrail_4m_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -549824,9 +549805,8 @@
   },
   {
     "hash": "00F5125A49ECC592",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerout_020x4_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -549922,9 +549902,8 @@
   },
   {
     "hash": "0040C20B41230A14",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_fan_4x4_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -549965,7 +549944,7 @@
   },
   {
     "hash": "007B17070907C218",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_handrail_1m_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -549983,9 +549962,8 @@
   },
   {
     "hash": "00F10FF526B3E50A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerout_1x4_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -550069,9 +550047,8 @@
   },
   {
     "hash": "005BE8323B75F2AE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_int_wall_cornerin_1x4_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -550182,7 +550159,7 @@
   },
   {
     "hash": "006BF1B5505354BF",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/apartment/shamrock_kit_a.wl2?/shamrock_stairs_railing_end_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -550434,7 +550411,7 @@
   },
   {
     "hash": "000CB1A256603001",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_skull.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -550633,7 +550610,7 @@
   },
   {
     "hash": "00ACF7BBBE4EFD3C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/paintings/paintings_grog.wl2?/painting_grog_monkeys_a_canvas.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -550706,7 +550683,7 @@
   },
   {
     "hash": "00414CB17FDB79BC",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/chair_wood_rustic_a.wl2?/chair_wood_rustic_a_static.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -550743,7 +550720,7 @@
   },
   {
     "hash": "00F7E146CDFE15B4",
-    "path": "",
+    "path": "[assembly:/_pro/items/geometry/melee/orange_grog_a.wl2?/orange_grog_static_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -551011,7 +550988,7 @@
   },
   {
     "hash": "000245A5B115125F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_upperarm.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -551035,7 +551012,7 @@
   },
   {
     "hash": "0059EC95931BD012",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_lowerarm.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -551350,7 +551327,7 @@
   },
   {
     "hash": "00C8514F9177A690",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/paintings/paintings_grog.wl2?/painting_grog_tigers_a_canvas.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -551779,7 +551756,7 @@
   },
   {
     "hash": "00FBCB54DA7C2CB2",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/acacia_a.wl2?/acacia_10m_a_remastered.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -552068,7 +552045,7 @@
   },
   {
     "hash": "00327EEE5F848764",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_ribcage.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -552477,7 +552454,7 @@
   },
   {
     "hash": "009510ABCC9C6121",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/paintings/paintings_grog.wl2?/painting_grog_parrot_macaw_a_canvas.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -552671,7 +552648,7 @@
   },
   {
     "hash": "00636A62F65B3A80",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_femur.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -553112,7 +553089,7 @@
   },
   {
     "hash": "00A5FF05FA6CD780",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/cushion_couch_a.wl2?/cushion_couch_a_dynamic.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -553577,7 +553554,7 @@
   },
   {
     "hash": "00439DC664502378",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/acacia_a.wl2?/acacia_10m_b_remastered.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -553680,13 +553657,13 @@
   },
   {
     "hash": "0038C2FD2B49312A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/paintings/paintings_grog.wl2?/painting_grog_ducks_a_canvas.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
   {
     "hash": "00EEE20E5C70B53B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_ilium.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -553862,7 +553839,7 @@
   },
   {
     "hash": "006D93B0F6DBA26F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/paintings/paintings_grog.wl2?/painting_grog_ships_a_canvas.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
