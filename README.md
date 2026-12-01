@@ -2,14 +2,14 @@
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
 ![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.02%25-green.svg)
-![Formats Badge](https://img.shields.io/badge/Formats%20completed-24/71-blue.svg)
+![Formats Badge](https://img.shields.io/badge/Formats%20completed-25/71-blue.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.33%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.63%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/H3%20Completion-99.21%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.30%25-red.svg)
 ![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.56%25-green.svg)
-![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-78.24%25-yellow.svg)
+![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-89.91%25-yellow.svg)
 <!-- BADGES_END -->
 ## Statistics
@@ -29,7 +29,7 @@
 |ASVA     |290            |288          |99.31%            |0    |0.00%          |
 |ATMD     |18923          |17713        |93.61%            |0    |0.00%          |
 |BLOB     |1              |1            |100.00%           |0    |0.00%          |
-|BMSK     |61             |60           |98.36%            |0    |0.00%          |
+|BMSK     |61             |61           |100.00%           |0    |0.00%          |
 |BORG     |7814           |7226         |92.48%            |0    |0.00%          |
 |BOXC     |58             |58           |100.00%           |0    |0.00%          |
 |CBLU     |2888           |2887         |99.97%            |1    |0.03%          |
@@ -46,7 +46,7 @@
 |FXAC     |4              |4            |100.00%           |0    |0.00%          |
 |FXAS     |372096         |369495       |99.30%            |6    |0.00%          |
 |GFXF     |45             |45           |100.00%           |0    |0.00%          |
-|GFXI     |13560          |13451        |99.20%            |2    |0.01%          |
+|GFXI     |13560          |13491        |99.49%            |2    |0.01%          |
 |GFXV     |340            |334          |98.24%            |0    |0.00%          |
 |GIDX     |1              |1            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |100.00%           |0    |0.00%          |
