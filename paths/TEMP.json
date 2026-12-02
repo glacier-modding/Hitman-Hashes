@@ -526631,10 +526631,9 @@
   },
   {
     "hash": "00FA72F516B96F5E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_holder_b.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "tournament_bracket_holder_b"
+    "subType": "template"
   },
   {
     "hash": "00490DA64368B495",
@@ -528383,9 +528382,8 @@
   },
   {
     "hash": "00E0821C362AC617",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_board_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -530728,10 +530726,9 @@
   },
   {
     "hash": "0062CBB2E79ADC32",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_holder_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "tournament_bracket_holder_a"
+    "subType": "template"
   },
   {
     "hash": "005E039DA2AE08D8",
@@ -533204,10 +533201,9 @@
   },
   {
     "hash": "000CE26FD13DD00E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/microphone_a.wl2?/microphone_a001.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "microphone_a"
+    "subType": "template"
   },
   {
     "hash": "005A2DAF68318B8B",
@@ -535745,9 +535741,8 @@
   },
   {
     "hash": "00F620CB480B8FD5",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/bulldog/filur_door_window_a.wl2?/filur_door_window_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -536106,10 +536101,9 @@
   },
   {
     "hash": "003E9CD94F3099BE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/church_coffin_c_open.wl2?/church_coffin_c_open_00.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "church_coffin_c_open"
+    "subType": "template"
   },
   {
     "hash": "00B9DF612DA350C9",
@@ -536343,10 +536337,9 @@
   },
   {
     "hash": "00510C99C0EEF6CA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/church_coffin_c_open.wl2?/church_coffin_c_lid_00.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "church_coffin_c_lid"
+    "subType": "template"
   },
   {
     "hash": "007C4AD8139A7628",
@@ -537438,10 +537431,9 @@
   },
   {
     "hash": "00A35864A5150FE7",
-    "path": "",
+    "path": "[assembly:/_pro/items/geometry/items/hand_statue_a.wl2?/hand_statue_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "helper_filur_intriguingobject_geometry_hand"
+    "subType": "template"
   },
   {
     "hash": "005F67ECB9E53157",
@@ -540093,7 +540085,7 @@
   },
   {
     "hash": "007F828DD9140BE9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/signs/sign_uturn_a.wl2?/sign_uturn_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -540686,7 +540678,7 @@
   },
   {
     "hash": "001F9AC5B0C8CE43",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/greentini_weed_plant_a.wl2?/greentini_weed_plant_pile_a_strip_2m_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -540821,7 +540813,7 @@
   },
   {
     "hash": "0014D26B1F83175E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/greentini_weed_plant_a.wl2?/greentini_weed_plant_a_garbage_bin_leaves.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -540961,9 +540953,8 @@
   },
   {
     "hash": "00928FA4029C04EA",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/db.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -540986,9 +540977,8 @@
   },
   {
     "hash": "00D25628D467F7D3",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/dr_l.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -541017,7 +541007,7 @@
   },
   {
     "hash": "009A195E70AB8B2F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/greentini_weed_plant_a.wl2?/greentini_weed_plant_pile_a_medium.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -541047,7 +541037,7 @@
   },
   {
     "hash": "00C44E3CC784B91B",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/american_cabriolet_hm_wheel.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -541260,7 +541250,7 @@
   },
   {
     "hash": "0071D00D01E90F9F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/pipes/nutrient_reservoir_a.wl2?/nutrient_reservoir_lid_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -541278,9 +541268,8 @@
   },
   {
     "hash": "00479A8CD50833A0",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/door_r_glass.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -541880,9 +541869,8 @@
   },
   {
     "hash": "002FF3471AC0A3C9",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/dr_r.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -542778,7 +542766,7 @@
   },
   {
     "hash": "004527820088F9DB",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/greentini_weed_plant_a.wl2?/greentini_weed_plant_a_wheelbarrow_leaves.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -542996,7 +542984,7 @@
   },
   {
     "hash": "00371889F8A0066F",
-    "path": "",
+    "path": "[assembly:/geometry/collections/cutsceneprops/hotel_alarmclock.wl2?/hotel_alarmclock.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -543253,9 +543241,8 @@
   },
   {
     "hash": "0071287ABC8DCB04",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/architecture/fireplaces/fireplace_rustic_a.wl2?/fireplace_rustic_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -543412,9 +543399,8 @@
   },
   {
     "hash": "005E3CD65C8CC76E",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/shift.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -543856,7 +543842,7 @@
   },
   {
     "hash": "000F227A8DB4AFC2",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/maldives_server_bunker_a/greentini_server_bunker_a.wl2?/greentini_server_bunker_room_c.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -544619,7 +544605,7 @@
   },
   {
     "hash": "0095114155E0674F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/maldives_server_bunker_a/greentini_server_bunker_a.wl2?/greentini_server_bunker_room_d.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -544729,9 +544715,8 @@
   },
   {
     "hash": "00061D265FD6B9D4",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/sw.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -544827,9 +544812,8 @@
   },
   {
     "hash": "00DBF211F3251440",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/car_glass.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -544992,7 +544976,7 @@
   },
   {
     "hash": "00D7C04E4EB8DE6C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/lamps/lamp_oil_outdoor.wl2?/lamp_oil_palace_a_00.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -546147,9 +546131,8 @@
   },
   {
     "hash": "00C8E938672131F3",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/door_l_glass.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -546763,7 +546746,7 @@
   },
   {
     "hash": "00B5CAA4211E0EC6",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/pipes/nutrient_reservoir_a.wl2?/nutrient_reservoir_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -546922,7 +546905,7 @@
   },
   {
     "hash": "006DD5B15F4028E6",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/the_icon_a.wl2?/the_icon_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -547243,9 +547226,8 @@
   },
   {
     "hash": "00BE66D0E1D72799",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/lamps/ring_light_a.wl2?/ring_light_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -547402,7 +547384,7 @@
   },
   {
     "hash": "00E45432D4EC2277",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/minion_monster_a.wl2?/minion_monster_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -547432,7 +547414,7 @@
   },
   {
     "hash": "00A24F642F064565",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/neon_drink_or_dare_a.wl2?/neon_drink_or_dare_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -548145,7 +548127,7 @@
   },
   {
     "hash": "002E983BCD30F223",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/minion_monster_a.wl2?/minion_monster_gun_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -549514,9 +549496,8 @@
   },
   {
     "hash": "00A7F9B13A9ACBA4",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/tablet_nda_a.wl2?/tablet_nda_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -550350,9 +550331,8 @@
   },
   {
     "hash": "0026989CEAC480F9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/colombia/buildings/grog_voodoo_hut.wl2?/grog_voodoo_hut_exterior_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -550580,7 +550560,7 @@
   },
   {
     "hash": "00DA6034C78A6EA5",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/weaponry/cannon_grog_a.wl2?/cannon_grog_a_cart_remains.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -551502,7 +551482,7 @@
   },
   {
     "hash": "0034EA536DA95428",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/colombia/buildings/grog_voodoo_hut.wl2?/grog_voodoo_hut_patio_interior_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -551707,9 +551687,8 @@
   },
   {
     "hash": "0076F060CA992FC3",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/framed_lp_a.wl2?/framed_lp_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -551900,7 +551879,7 @@
   },
   {
     "hash": "00695894F533FB08",
-    "path": "",
+    "path": "[assembly:/geometry/collections/plants/bamboo_plants_a.wl2?/bamboo_plant_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -552082,7 +552061,7 @@
   },
   {
     "hash": "007530F5268DBD42",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_bone.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -552732,7 +552711,7 @@
   },
   {
     "hash": "00DA402043F6C189",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_foot_right.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -553206,7 +553185,7 @@
   },
   {
     "hash": "00F53CB5DF94E800",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_foot_left.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -553797,7 +553776,7 @@
   },
   {
     "hash": "003CDDEFDDDD1EE9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/colombia/buildings/grog_voodoo_hut.wl2?/grog_voodoo_hut_interior_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -554045,7 +554024,7 @@
   },
   {
     "hash": "0091C7A4B4DE21C6",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_sacrum.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -554167,7 +554146,7 @@
   },
   {
     "hash": "009FE56F0934E200",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/colombia/buildings/grog_voodoo_hut.wl2?/grog_voodoo_hut_patio_roof_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -554227,7 +554206,7 @@
   },
   {
     "hash": "00530299B9B49AA4",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/dugong/grog_startinglocation_terrain_a.wl2?/grog_startinglocation_terrain_a_tree.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -554311,7 +554290,7 @@
   },
   {
     "hash": "00CE67C9D05B21DA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/sculptures/grog_human_skeleton_pieces_dynamic.wl2?/grog_human_skeleton_neckspine.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
