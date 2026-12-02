@@ -2,7 +2,7 @@
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
 ![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.20%25-green.svg)
-![Formats Badge](https://img.shields.io/badge/Formats%20completed-26/71-blue.svg)
+![Formats Badge](https://img.shields.io/badge/Formats%20completed-28/71-blue.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.35%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.63%25-green.svg)
@@ -83,8 +83,8 @@
 |WMDA     |9              |9            |100.00%           |0    |0.00%          |
 |WSGB     |152            |149          |98.03%            |0    |0.00%          |
 |WSGT     |152            |149          |98.03%            |0    |0.00%          |
-|WSWB     |65             |64           |98.46%            |0    |0.00%          |
-|WSWT     |70             |69           |98.57%            |0    |0.00%          |
+|WSWB     |65             |65           |100.00%           |0    |0.00%          |
+|WSWT     |70             |70           |100.00%           |0    |0.00%          |
 |WWEM     |385750         |281442       |72.96%            |75275|19.51%         |
 |WWES     |201673         |201673       |100.00%           |0    |0.00%          |
 |WWEV     |27843          |27358        |98.26%            |265  |0.95%          |
