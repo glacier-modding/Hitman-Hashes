@@ -1,7 +1,7 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.20%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.22%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-28/71-blue.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.35%25-yellow.svg)
@@ -10,7 +10,7 @@
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.30%25-red.svg)
 ![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.56%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
-![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-93.36%25-green.svg)
+![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-93.77%25-green.svg)
 <!-- BADGES_END -->
 ## Statistics
 <details>
@@ -88,7 +88,7 @@
 |WWEM     |385750         |281442       |72.96%            |75275|19.51%         |
 |WWES     |201673         |201673       |100.00%           |0    |0.00%          |
 |WWEV     |27843          |27358        |98.26%            |265  |0.95%          |
-|WWFX     |18803          |18279        |97.21%            |0    |0.00%          |
+|WWFX     |18803          |18571        |98.77%            |0    |0.00%          |
 |YSHP     |4              |4            |100.00%           |0    |0.00%          |
 <!-- STATISTICS_TABLE_END -->
 </details>
