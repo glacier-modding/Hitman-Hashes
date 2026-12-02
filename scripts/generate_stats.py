@@ -4,6 +4,17 @@ from pytablewriter import MarkdownTableWriter
 from pytablewriter.style import Style
 from common import GAME_FLAGS, ioi_hash
 
+GAME_DISPLAY_NAMES = {
+    "alphaJuly2015": "July Alpha (2015)",
+    "H1": "HITMAN (2016)",
+    "H2": "HITMAN 2 (2018)",
+    "H3": "HITMAN 3 (2021)",
+    "Beta": "HITMAN Beta (2016)",
+    "SA": "HITMAN Sniper Assassin (2018)",
+    "Unknown": "Unknown",
+    "alphaJan2015": "January Alpha (2015)"
+}
+
 def generate_badge_url(label, value, colour):
     label = label.replace(" ", "%20")
     return f"https://img.shields.io/badge/{label}-{value}-{colour}.svg"
@@ -70,7 +81,7 @@ def generate_game_statistics_tables(game_type_statistics):
 
         sections.append(
             f"<details>\n"
-            f"<summary>{game} "
+            f"<summary>{GAME_DISPLAY_NAMES.get(game, game)} "
             f"({total_missing:,} missing paths)</summary>\n\n"
             f"{writer.dumps()}\n"
             f"</details>\n\n"
