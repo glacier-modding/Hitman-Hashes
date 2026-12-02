@@ -2,7 +2,7 @@
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
 ![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.20%25-green.svg)
-![Formats Badge](https://img.shields.io/badge/Formats%20completed-25/71-blue.svg)
+![Formats Badge](https://img.shields.io/badge/Formats%20completed-26/71-blue.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.35%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.63%25-green.svg)
@@ -44,7 +44,7 @@
 |ENUM     |2              |2            |100.00%           |0    |0.00%          |
 |ERES     |407            |406          |99.75%            |0    |0.00%          |
 |FXAC     |4              |4            |100.00%           |0    |0.00%          |
-|FXAS     |372096         |372090       |100.00%           |6    |0.00%          |
+|FXAS     |372096         |372096       |100.00%           |0    |0.00%          |
 |GFXF     |45             |45           |100.00%           |0    |0.00%          |
 |GFXI     |13560          |13495        |99.52%            |2    |0.01%          |
 |GFXV     |340            |334          |98.24%            |0    |0.00%          |
