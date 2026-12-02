@@ -16,6 +16,68 @@ def total_completion_colour(percentage):
     else:
         return "red"
 
+def generate_game_statistics_tables(game_type_statistics):
+    sections = []
+
+    for game, type_statistics in game_type_statistics.items():
+        value_matrix = []
+
+        sorted_statistics = sorted(type_statistics.items())
+
+        for file_type, stats in sorted_statistics:
+            total = stats['total_resources']
+            correct = stats['correct_paths']
+            missing = total - correct
+            hints = stats['hints']
+
+            value_matrix.append([
+                file_type,
+                total,
+                correct,
+                missing,
+                f"{correct / total * 100:.2f}%",
+                hints,
+                f"{hints / total * 100:.2f}%"
+            ])
+
+        writer = MarkdownTableWriter(
+            headers=[
+                "File Type",
+                "Total Resources",
+                "Correct Paths",
+                "Missing Paths",
+                "Correct Percentage",
+                "Hints",
+                "Hint Percentage"
+            ],
+            value_matrix=value_matrix,
+            column_styles=[
+                Style(align="left") for _ in range(7)
+            ]
+        )
+
+        total_resources = sum(
+            s['total_resources']
+            for s in type_statistics.values()
+        )
+
+        total_correct = sum(
+            s['correct_paths']
+            for s in type_statistics.values()
+        )
+
+        total_missing = total_resources - total_correct
+
+        sections.append(
+            f"<details>\n"
+            f"<summary>{game} "
+            f"({total_missing:,} missing paths)</summary>\n\n"
+            f"{writer.dumps()}\n"
+            f"</details>\n\n"
+        )
+
+    return "\n".join(sections)
+
 def generate_statistics_table():
     input_directory = "paths"
     json_files = [os.path.join(input_directory, f) for f in sorted(os.listdir(input_directory)) if f.endswith(".json")]
@@ -24,17 +86,34 @@ def generate_statistics_table():
     total_resources_all = 0
     total_correct_all = 0
     game_statistics = {game: {'total_resources': 0, 'correct_paths': 0} for game in GAME_FLAGS}
+    game_type_statistics = {game: {} for game in GAME_FLAGS}
 
     for json_file in json_files:
         file_type = os.path.basename(json_file).split('.')[0]
         with open(json_file, 'r') as f:
             data = json.load(f)
             for entry in data:
+                is_correct = entry['hash'] == ioi_hash(entry['path'])
+                has_hint = bool(entry.get('hint'))
+
                 for game, flag in GAME_FLAGS.items():
-                    if entry['gameFlags'] & flag:
-                        game_statistics[game]['total_resources'] += 1
-                        if entry['hash'] == ioi_hash(entry['path']):
-                            game_statistics[game]['correct_paths'] += 1
+                    if not entry['gameFlags'] & flag:
+                        continue
+
+                    game_statistics[game]['total_resources'] += 1
+
+                    if is_correct:
+                        game_statistics[game]['correct_paths'] += 1
+
+                    stats = game_type_statistics[game].setdefault(file_type, {
+                        'total_resources': 0,
+                        'correct_paths': 0,
+                        'hints': 0
+                    })
+
+                    stats['total_resources'] += 1
+                    stats['correct_paths'] += int(is_correct)
+                    stats['hints'] += int(has_hint)
             total_resources = len(data)
             correct_paths = sum(1 for entry in data if entry['hash'] == ioi_hash(entry['path']))
             hints = sum(1 for entry in data if entry.get('hint') and entry['hint'] != "")
@@ -94,7 +173,18 @@ def generate_statistics_table():
         game_badge_url = generate_badge_url(f"{game.capitalize()} Completion", f"{game_completion_percentage:.2f}%25", colour)
         game_badge_urls[game] = game_badge_url
 
-    return writer.dumps(), completion_badge_url, resources_badge_url, formats_badge_url, game_badge_urls
+    game_statistics_tables = generate_game_statistics_tables(
+        game_type_statistics
+    )
+
+    return (
+        writer.dumps(),
+        completion_badge_url,
+        resources_badge_url,
+        formats_badge_url,
+        game_badge_urls,
+        game_statistics_tables
+    )
 
 def add_to_readme(start_marker, end_marker, addition_str):
     with open("README.md", "r") as f:
@@ -118,7 +208,21 @@ def add_badges_to_readme(badges_md):
     badges_str = "\n".join(badges_md) + "\n"
     add_to_readme("<!-- BADGES_START -->", "<!-- BADGES_END -->", badges_str)
 
-statistics_table, completion_badge_url, resources_badges_url, formats_badge_url, game_badge_urls = generate_statistics_table()
+def add_game_statistics_to_readme(game_statistics_tables):
+    add_to_readme(
+        "<!-- GAME_STATISTICS_START -->",
+        "<!-- GAME_STATISTICS_END -->",
+        "\n" + game_statistics_tables + "\n"
+    )
+
+(
+    statistics_table,
+    completion_badge_url,
+    resources_badges_url,
+    formats_badge_url,
+    game_badge_urls,
+    game_statistics_tables
+) = generate_statistics_table()
 
 badges_md = [
     f"![Resources Badge]({resources_badges_url})",
@@ -131,3 +235,4 @@ for game, badge_url in game_badge_urls.items():
 
 add_badges_to_readme(badges_md)
 add_statistics_table_to_readme(statistics_table)
+add_game_statistics_to_readme(game_statistics_tables)

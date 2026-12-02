@@ -93,6 +93,11 @@
 <!-- STATISTICS_TABLE_END -->
 </details>
 
+## Statistics by build
+
+<!-- GAME_STATISTICS_START -->
+<!-- GAME_STATISTICS_END -->
+
 ## Game flags
 | Game          | Bit Representation (Binary) |
 |---------------|-----------------------------|
