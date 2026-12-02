@@ -1,7 +1,7 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.06%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.20%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-25/71-blue.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.35%25-yellow.svg)
@@ -10,7 +10,7 @@
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.30%25-red.svg)
 ![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.56%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
-![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-89.91%25-yellow.svg)
+![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-93.36%25-green.svg)
 <!-- BADGES_END -->
 ## Statistics
 <details>
@@ -44,7 +44,7 @@
 |ENUM     |2              |2            |100.00%           |0    |0.00%          |
 |ERES     |407            |406          |99.75%            |0    |0.00%          |
 |FXAC     |4              |4            |100.00%           |0    |0.00%          |
-|FXAS     |372096         |369657       |99.34%            |6    |0.00%          |
+|FXAS     |372096         |372090       |100.00%           |6    |0.00%          |
 |GFXF     |45             |45           |100.00%           |0    |0.00%          |
 |GFXI     |13560          |13495        |99.52%            |2    |0.01%          |
 |GFXV     |340            |334          |98.24%            |0    |0.00%          |
