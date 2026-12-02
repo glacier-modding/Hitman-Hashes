@@ -98,7 +98,7 @@
 <!-- GAME_STATISTICS_START -->
 
 <details>
-<summary>alphaJuly2015 (0 missing paths)</summary>
+<summary>July Alpha (2015) (0 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -533,7 +533,7 @@
 
 
 <details>
-<summary>alphaJan2015 (4,073 missing paths)</summary>
+<summary>January Alpha (2015) (4,073 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
