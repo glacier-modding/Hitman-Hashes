@@ -94872,9 +94872,8 @@
   },
   {
     "hash": "00F34E337DFA84A6",
-    "path": "",
-    "gameFlags": 136,
-    "hint": "concrete_wall_airport_b_01"
+    "path": "[assembly:/materials/wide_airport/architecture/concrete_wall_airport_b_01.mi].pc_mi",
+    "gameFlags": 136
   },
   {
     "hash": "00D3ED69E16619EB",
@@ -97338,9 +97337,8 @@
   },
   {
     "hash": "008801B48056D67E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "custom_treadmill"
+    "path": "[assembly:/_pro/environment/materials/custom/custom_treadmill.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00F46D2BBD115FD3",
@@ -97573,9 +97571,8 @@
   },
   {
     "hash": "00B29F1298037831",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "shamrock_floor_concrete_polished_b_zmapped"
+    "path": "[assembly:/_pro/environment/materials/custom/shamrock_floor_concrete_polished_b_zmapped.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00F9FA74DC5ACA52",
@@ -98139,9 +98136,8 @@
   },
   {
     "hash": "002CF1652889F1C7",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_skullreveal_foliage"
+    "path": "[assembly:/_pro/environment/materials/custom/grog_skullreveal_foliage.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00ABAC6126C3E156",
