@@ -6,12 +6,12 @@ from common import GAME_FLAGS, ioi_hash
 
 GAME_DISPLAY_NAMES = {
     "alphaJuly2015": "July Alpha (2015)",
-    "H1": "HITMAN (2016)",
-    "H2": "HITMAN 2 (2018)",
-    "H3": "HITMAN 3 (2021)",
-    "Beta": "HITMAN Beta (2016)",
-    "SA": "HITMAN Sniper Assassin (2018)",
-    "Unknown": "Unknown",
+    "h1": "HITMAN (2016)",
+    "h2": "HITMAN 2 (2018)",
+    "h3": "HITMAN 3 (2021)",
+    "beta": "HITMAN Beta (2016)",
+    "sa": "HITMAN Sniper Assassin (2018)",
+    "unknown": "Unknown",
     "alphaJan2015": "January Alpha (2015)"
 }
 
