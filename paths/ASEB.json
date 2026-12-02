@@ -29496,7 +29496,7 @@
   },
   {
     "hash": "0029AAE5EA81374A",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_board_a.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -29741,7 +29741,7 @@
   },
   {
     "hash": "00F418A2504A95A3",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/levels/bulldog/filur_door_window_a.wl2?/filur_door_window_a.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30016,7 +30016,7 @@
   },
   {
     "hash": "0075477A1A1254E5",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/sw.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30036,7 +30036,7 @@
   },
   {
     "hash": "00854DF22614818F",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/db.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30096,7 +30096,7 @@
   },
   {
     "hash": "000968E20C38DF24",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/architecture/fireplaces/fireplace_rustic_a.wl2?/fireplace_rustic_a.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30111,12 +30111,12 @@
   },
   {
     "hash": "000764307131C759",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/door_l_glass.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
     "hash": "00EB84B40226355F",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/dr_l.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30201,7 +30201,7 @@
   },
   {
     "hash": "007D2F69785E558F",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/car_glass.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30241,7 +30241,7 @@
   },
   {
     "hash": "0060A707B1D534EA",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/door_r_glass.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30261,12 +30261,12 @@
   },
   {
     "hash": "00DCD6AF7858C009",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/shift.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
     "hash": "00A5792D2FBB559A",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/dr_r.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30316,7 +30316,7 @@
   },
   {
     "hash": "00D697F3EA7CF038",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/lamps/ring_light_a.wl2?/ring_light_a.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30371,7 +30371,7 @@
   },
   {
     "hash": "00F47FA5B90A9F8C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/electronics/tablet_nda_a.wl2?/tablet_nda_a.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30656,7 +30656,7 @@
   },
   {
     "hash": "0012FBE8BE0F214C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/decorative/framed_lp_a.wl2?/framed_lp_a.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30771,7 +30771,7 @@
   },
   {
     "hash": "00E1064484C0429A",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/levels/colombia/buildings/grog_voodoo_hut.wl2?/grog_voodoo_hut_exterior_a.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {

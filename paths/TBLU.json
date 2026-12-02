@@ -345931,9 +345931,8 @@
   },
   {
     "hash": "007B37055C7149E0",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_board_a.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -354776,9 +354775,8 @@
   },
   {
     "hash": "0021B50C4242B04E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/bulldog/filur_door_window_a.wl2?/filur_door_window_a.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -357254,9 +357252,8 @@
   },
   {
     "hash": "000251AD6347DF77",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/door_r_glass.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -357498,9 +357495,8 @@
   },
   {
     "hash": "00EC23685D783C9A",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/shift.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -357827,9 +357823,8 @@
   },
   {
     "hash": "00337768695276C1",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/door_l_glass.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -357968,9 +357963,8 @@
   },
   {
     "hash": "00D385EF5084D34A",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/dr_r.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -358362,9 +358356,8 @@
   },
   {
     "hash": "004C145D8EE5B6E6",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/car_glass.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -358528,9 +358521,8 @@
   },
   {
     "hash": "0074B30BF1057F9F",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/sw.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -359298,9 +359290,8 @@
   },
   {
     "hash": "00E9E43C3229B15F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/architecture/fireplaces/fireplace_rustic_a.wl2?/fireplace_rustic_a.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -359988,9 +359979,8 @@
   },
   {
     "hash": "0040CCE95ED42280",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/db.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -361824,9 +361814,8 @@
   },
   {
     "hash": "0007C05A725BC289",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/hitmancar_pro_a/hitmancar_pro_a.wl2?/dr_l.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -362629,9 +362618,8 @@
   },
   {
     "hash": "0055AE9B130F2CC3",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "geomentity01"
+    "path": "[assembly:/_pro/environment/geometry/props/lamps/ring_light_a.wl2?/ring_light_a.prim](materials).pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0084885AE06817EF",
@@ -363778,9 +363766,8 @@
   },
   {
     "hash": "00222778D9C324CA",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "geomentity01"
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/tablet_nda_a.wl2?/tablet_nda_a.prim](materials).pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00B65285F828DE90",
@@ -365083,9 +365070,8 @@
   },
   {
     "hash": "000BE58E92BBBE05",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "geomentity01"
+    "path": "[assembly:/_pro/environment/geometry/levels/colombia/buildings/grog_voodoo_hut.wl2?/grog_voodoo_hut_exterior_a.prim](materials).pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00E043CF70E96E9E",
@@ -365129,9 +365115,8 @@
   },
   {
     "hash": "00966AA24DC3DF80",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "geomentity01"
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/framed_lp_a.wl2?/framed_lp_a.prim](materials).pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "009BCDD74D2DCF2A",
