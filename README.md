@@ -160,7 +160,7 @@
 
 
 <details>
-<summary>h1 (82,436 missing paths)</summary>
+<summary>HITMAN (2016) (82,436 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -227,7 +227,7 @@
 
 
 <details>
-<summary>h2 (2,379 missing paths)</summary>
+<summary>HITMAN 2 (2018) (2,379 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -297,7 +297,7 @@
 
 
 <details>
-<summary>h3 (6,465 missing paths)</summary>
+<summary>HITMAN 3 (2021) (6,465 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -371,7 +371,7 @@
 
 
 <details>
-<summary>beta (50,125 missing paths)</summary>
+<summary>HITMAN Beta (2016) (50,125 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -433,7 +433,7 @@
 
 
 <details>
-<summary>sa (490 missing paths)</summary>
+<summary>HITMAN Sniper Assassin (2018) (490 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -499,7 +499,7 @@
 
 
 <details>
-<summary>unknown (55 missing paths)</summary>
+<summary>Unknown (55 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
