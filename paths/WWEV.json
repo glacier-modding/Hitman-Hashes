@@ -40991,9 +40991,8 @@
   },
   {
     "hash": "001875F32BF0B687",
-    "path": "",
-    "gameFlags": 30,
-    "hint": "play_amb_bg_bathroom_small_stone_04"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_greenland/m002/loc_thefacility_m002/amb_3d_occlusion/roomtones/play_amb_bg_bathroom_small_stone_04.wwiseevent].pc_wwisebank",
+    "gameFlags": 30
   },
   {
     "hash": "00F9EA334FFD66E5",
@@ -44077,9 +44076,8 @@
   },
   {
     "hash": "00F5A48D109BAB3C",
-    "path": "",
-    "gameFlags": 30,
-    "hint": "play_amb_roomtonesmall_6085_50_s_loop_04"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_greenland/m002/loc_thefacility_m002/amb_3d_occlusion/roomtones/play_amb_roomtonesmall_6085_50_s_loop_04.wwiseevent].pc_wwisebank",
+    "gameFlags": 30
   },
   {
     "hash": "00658BE08F97C61B",
@@ -44089,9 +44087,8 @@
   },
   {
     "hash": "00F600E538C37A3E",
-    "path": "",
-    "gameFlags": 30,
-    "hint": "play_amb_roomtonesmall_6085_51_s_loop_04"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_greenland/m002/loc_thefacility_m002/amb_3d_occlusion/roomtones/play_amb_roomtonesmall_6085_51_s_loop_04.wwiseevent].pc_wwisebank",
+    "gameFlags": 30
   },
   {
     "hash": "001CC40045A3D69A",
@@ -44101,9 +44098,8 @@
   },
   {
     "hash": "0053E0752664F6E4",
-    "path": "",
-    "gameFlags": 30,
-    "hint": "play_amb_roomtonesmall_6085_52_s_loop_04"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_greenland/m002/loc_thefacility_m002/amb_3d_occlusion/roomtones/play_amb_roomtonesmall_6085_52_s_loop_04.wwiseevent].pc_wwisebank",
+    "gameFlags": 30
   },
   {
     "hash": "0059F0D6BBFAC01F",
@@ -44113,9 +44109,8 @@
   },
   {
     "hash": "005848B0E518211B",
-    "path": "",
-    "gameFlags": 30,
-    "hint": "play_amb_roomtonesmall_6085_53_s_loop_05"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_greenland/m002/loc_thefacility_m002/amb_3d_occlusion/roomtones/play_amb_roomtonesmall_6085_53_s_loop_05.wwiseevent].pc_wwisebank",
+    "gameFlags": 30
   },
   {
     "hash": "00A27B3C152FF9D6",
@@ -130834,7 +130829,7 @@
   },
   {
     "hash": "00F6065FDCE03075",
-    "path": "",
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/dialogue_events/italy/7000_mamba/7000_story/play_dr7123_bdgrdmumble.wwiseevent].pc_wwisebank",
     "gameFlags": 2
   },
   {

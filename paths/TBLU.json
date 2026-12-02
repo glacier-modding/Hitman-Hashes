@@ -314046,9 +314046,8 @@
   },
   {
     "hash": "0083A5548B941A3F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/hospital/interrogation_drugs_a.template?/interrogation_drugs_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 12,
-    "hint": "interrogation_drugs_a",
     "subType": "template"
   },
   {
@@ -352828,9 +352827,8 @@
   },
   {
     "hash": "00778F97B664C568",
-    "path": "",
+    "path": "[assembly:/_pro/items/templates/accessories/ir_thermometer_a.template?/accessoryitem_ir_thermometer_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "accessoryitem_ir_thermometer_a",
     "subType": "template"
   },
   {
@@ -352949,9 +352947,8 @@
   },
   {
     "hash": "004F1950E18CBDD2",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/kits/castle/filur_mansion_a.template?/a_ext_stairs_2x1_blank_filur_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "a_ext_stairs_2x1_blank_filur_a",
     "subType": "template"
   },
   {
@@ -353236,9 +353233,8 @@
   },
   {
     "hash": "00282D4CD244FADC",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_library_elevator_a.template?/filur_library_elevator_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "filur_library_elevator_a",
     "subType": "template"
   },
   {
@@ -354581,9 +354577,8 @@
   },
   {
     "hash": "003063EC0F8CFBC6",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_elevator_a.template?/filur_basement_elevator_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "filur_basement_elevator_a",
     "subType": "template"
   },
   {
@@ -355973,9 +355968,8 @@
   },
   {
     "hash": "00FCB3C1A2E01D3B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/furniture/studio_desk_a.template?/studio_desk_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "studio_desk_a",
     "subType": "template"
   },
   {
@@ -356661,9 +356655,8 @@
   },
   {
     "hash": "00B6F6ACBF2D676B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/furniture/sports_locker_a.template?/sports_locker_b.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "sports_locker_b",
     "subType": "template"
   },
   {
@@ -356908,9 +356901,8 @@
   },
   {
     "hash": "00DF4CE2B2AE5924",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/actorlogic.template?/actorpickereffect_nearestactorreference.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "actorpickereffect_nearestactorreference",
     "subType": "template"
   },
   {
@@ -357452,9 +357444,8 @@
   },
   {
     "hash": "00162A4654F53E7C",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/templates/hitmancar_pro_a.template?/hitmancar_pro_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "hitmancar_pro_a",
     "subType": "template"
   },
   {
@@ -358353,9 +358344,8 @@
   },
   {
     "hash": "0022FE3BAB13A58D",
-    "path": "",
+    "path": "[assembly:/templates/collections/plants/cannabis_01.template?/template_cannabis_leaves_01.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "template_cannabis_leaves_01",
     "subType": "template"
   },
   {
@@ -358495,9 +358485,8 @@
   },
   {
     "hash": "00127BB3A42DA1AF",
-    "path": "",
+    "path": "[assembly:/templates/collections/plants/cannabis_01.template?/template_cannabis_pot_03.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "template_cannabis_pot_03",
     "subType": "template"
   },
   {
@@ -359481,9 +359470,8 @@
   },
   {
     "hash": "002094B796B1835A",
-    "path": "",
+    "path": "[assembly:/templates/collections/plants/cannabis_01.template?/template_cannabis_pot_01.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "template_cannabis_pot_01",
     "subType": "template"
   },
   {
@@ -360214,9 +360202,8 @@
   },
   {
     "hash": "004DB9F19B9B076E",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/templates/hitmancar_pro_a.template?/hitmancar_pro_a_cutscene_sedan.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "hitmancar_pro_a_cutscene_sedan",
     "subType": "template"
   },
   {
@@ -360753,9 +360740,8 @@
   },
   {
     "hash": "0019250B4F67EB69",
-    "path": "",
+    "path": "[assembly:/templates/collections/props/l02c_greenhouse_props_01.template?/template_l02c_greenhouse_pot_a_01.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "template_l02c_greenhouse_pot_a_01",
     "subType": "template"
   },
   {
@@ -360887,9 +360873,8 @@
   },
   {
     "hash": "008DFCA8BC01072B",
-    "path": "",
+    "path": "[assembly:/_pro/items/templates/accessories/cane_package_greentini_a.template?/cane_package_greentini_open_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "cane_package_greentini_open_a",
     "subType": "template"
   },
   {
@@ -361694,9 +361679,8 @@
   },
   {
     "hash": "006970018D951F85",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/actorlogic.template?/actorpickereffect_extremeactorreference.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "actorpickereffect_extremeactorreference",
     "subType": "template"
   },
   {
@@ -361883,9 +361867,8 @@
   },
   {
     "hash": "00AF7CEDF1720877",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/architecture/fireplaces/fireplace_rustic_a.template?/fireplace_rustic_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "fireplace_rustic_a",
     "subType": "template"
   },
   {
@@ -362173,9 +362156,8 @@
   },
   {
     "hash": "00AC9AE9A2139F1E",
-    "path": "",
+    "path": "[assembly:/templates/collections/props/l02c_greenhouse_props_01.template?/template_l02c_greenhouse_pot_b_01.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "template_l02c_greenhouse_pot_b_01",
     "subType": "template"
   },
   {
@@ -362244,9 +362226,8 @@
   },
   {
     "hash": "009D6540D682B88D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "shamrock_rabbit_prop_c"
+    "path": "[assembly:/_pro/environment/templates/props/decorative/shamrock_rabbit_prop_a.template?/shamrock_rabbit_prop_c.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "005547105BD7AF9E",
@@ -362801,9 +362782,8 @@
   },
   {
     "hash": "0026F9E338F5EE37",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "ring_light_a"
+    "path": "[assembly:/_pro/environment/templates/props/lamps/ring_light_a.template?/ring_light_a.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00C3E7B89FC1F47F",
@@ -363025,9 +363005,8 @@
   },
   {
     "hash": "007A61C78C2E2DA7",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "neon_drink_or_dare_a"
+    "path": "[assembly:/_pro/environment/templates/props/decorative/neon_drink_or_dare_a.template?/neon_drink_or_dare_a.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00B0CAFA8A03C7AD",
@@ -363507,9 +363486,8 @@
   },
   {
     "hash": "00D23A450CD8AA99",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "shamrock_rabbit_a_box_prop"
+    "path": "[assembly:/_pro/environment/templates/props/decorative/shamrock_rabbit_prop_a.template?/shamrock_rabbit_a_box_prop.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00B66FFA6A4F42B8",
@@ -364302,9 +364280,8 @@
   },
   {
     "hash": "00BA39A231C77FAC",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "shamrock_rabbit_prop_d"
+    "path": "[assembly:/_pro/environment/templates/props/decorative/shamrock_rabbit_prop_a.template?/shamrock_rabbit_prop_d.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "005FBD383274C9CB",
@@ -364379,9 +364356,8 @@
   },
   {
     "hash": "00C1849ACCF214FA",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "shamrock_rabbit_prop_a"
+    "path": "[assembly:/_pro/environment/templates/props/decorative/shamrock_rabbit_prop_a.template?/shamrock_rabbit_prop_a.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "006ECDC54BD39954",
