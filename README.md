@@ -6,7 +6,7 @@
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.35%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.64%25-green.svg)
-![H3 Badge](https://img.shields.io/badge/H3%20Completion-99.30%25-green.svg)
+![H3 Badge](https://img.shields.io/badge/H3%20Completion-99.31%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.30%25-red.svg)
 ![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.56%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
@@ -69,9 +69,9 @@
 |RTLV     |154            |150          |97.40%            |2    |1.30%          |
 |SCDA     |956            |918          |96.03%            |0    |0.00%          |
 |SDEF     |518            |516          |99.61%            |0    |0.00%          |
-|TBLU     |61589          |61167        |99.31%            |391  |0.63%          |
+|TBLU     |61589          |61217        |99.40%            |341  |0.55%          |
 |TELI     |65725          |42679        |64.94%            |0    |0.00%          |
-|TEMP     |92714          |91730        |98.94%            |457  |0.49%          |
+|TEMP     |92714          |91732        |98.94%            |455  |0.49%          |
 |TEXD     |51527          |49792        |96.63%            |7    |0.01%          |
 |TEXT     |46904          |45196        |96.36%            |7    |0.01%          |
 |UICB     |486            |485          |99.79%            |0    |0.00%          |
@@ -297,7 +297,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (6,399 missing paths)</summary>
+<summary>HITMAN 3 (2021) (6,347 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -348,8 +348,8 @@
 |RTLV     |143            |143          |0            |100.00%           |0    |0.00%          |
 |SCDA     |797            |797          |0            |100.00%           |0    |0.00%          |
 |SDEF     |513            |513          |0            |100.00%           |0    |0.00%          |
-|TBLU     |57963          |57703        |260          |99.55%            |260  |0.45%          |
-|TEMP     |86788          |86302        |486          |99.44%            |295  |0.34%          |
+|TBLU     |57963          |57753        |210          |99.64%            |210  |0.36%          |
+|TEMP     |86788          |86304        |484          |99.44%            |293  |0.34%          |
 |TEXD     |42103          |41246        |857          |97.96%            |7    |0.02%          |
 |TEXT     |43284          |42408        |876          |97.98%            |7    |0.02%          |
 |UICB     |313            |313          |0            |100.00%           |0    |0.00%          |
