@@ -352133,10 +352133,9 @@
   },
   {
     "hash": "00141C8489770AFE",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiece_hokkaido_unique.template?/setpiece_hokkaido_unique_motorcyclist_suit.entitytemplate](clothedoutfit+[assembly:/_pro/design/setpieces/unique/setpieces_bellini_unique.template?/setpiecehelper_bellini_ninjasmith_static.entitytemplate].entitytype,nudeoutfit+[assembly:/_pro/design/setpieces/unique/setpieces_bellini_unique.template?/setpiecehelper_bellini_nudesmith_static.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "setpiece_hokkaido_unique_motorcyclist_suit"
+    "subType": "template"
   },
   {
     "hash": "00F91C1CA0358E52",
@@ -356794,9 +356793,8 @@
   },
   {
     "hash": "00531C867AF4D176",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_unit.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_500cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_unit",
     "subType": "template"
   },
   {
@@ -356807,9 +356805,8 @@
   },
   {
     "hash": "005395884B748771",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_mobileunit_trinary.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_700cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_mobileunit_trinary",
     "subType": "template"
   },
   {
@@ -357160,9 +357157,8 @@
   },
   {
     "hash": "00FF66800CD5C8BD",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_mobileunit.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_700cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_mobileunit",
     "subType": "template"
   },
   {
@@ -357185,23 +357181,20 @@
   },
   {
     "hash": "006A35EDE1D72B8E",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_700cm.entitytemplate].entitytype,plantproxy1+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_a.entitytemplate].entitytype,plantproxy2+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_a.entitytemplate].entitytype,plantproxy5+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_a.entitytemplate].entitytype,plantproxy3+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_b.entitytemplate].entitytype,plantproxy4+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
     "hash": "009F121FF9584F89",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_500cm.entitytemplate](plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_stack_500cm",
     "subType": "template"
   },
   {
     "hash": "001BA9EF8F76E45D",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/setpieces_containers.template?/setpiece_container_items_woodenbox.entitytemplate](crate+[assembly:/_pro/environment/templates/props/containers/crates_wooden_a.template?/crate_wooden_1x1x1_breakable_fruit_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiece_container_items_woodenbox",
     "subType": "template"
   },
   {
@@ -357393,9 +357386,8 @@
   },
   {
     "hash": "00B7FB84E96EB269",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_mobileunit_trinary.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_600cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_mobileunit_trinary",
     "subType": "template"
   },
   {
@@ -357430,9 +357422,8 @@
   },
   {
     "hash": "0077D5D09C519A87",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_700cm.entitytemplate].entitytype,plantproxy3+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_a.entitytemplate].entitytype,plantproxy4+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_a.entitytemplate].entitytype,plantproxy1+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_b.entitytemplate].entitytype,plantproxy2+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_b.entitytemplate].entitytype,plantproxy5+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
@@ -357696,9 +357687,8 @@
   },
   {
     "hash": "00BBE9FE9FB75FF3",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_productsamples_sample.entitytemplate](accessoryitem+[assembly:/_pro/items/templates/accessories/food_props_a.template?/accessoryitem_cookie_blueberry_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_productsamples_sample",
     "subType": "template"
   },
   {
@@ -357733,9 +357723,8 @@
   },
   {
     "hash": "00AD0F13FDD50C0E",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_mobileunit_trinary.entitytemplate](plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_400cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_mobileunit_trinary",
     "subType": "template"
   },
   {
@@ -357927,9 +357916,8 @@
   },
   {
     "hash": "00E9F67137CEB539",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_mobileunit.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_500cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_mobileunit",
     "subType": "template"
   },
   {
@@ -358012,9 +358000,8 @@
   },
   {
     "hash": "00A21BFFA47EA5CA",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_mobileunit.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_600cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_mobileunit",
     "subType": "template"
   },
   {
@@ -358025,9 +358012,8 @@
   },
   {
     "hash": "008F65C9FC1A6EF4",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_mobileunit.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_600cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_mobileunit",
     "subType": "template"
   },
   {
@@ -358038,9 +358024,8 @@
   },
   {
     "hash": "00319931DD7ACE6C",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_600cm.entitytemplate](plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_stack_600cm",
     "subType": "template"
   },
   {
@@ -358051,9 +358036,8 @@
   },
   {
     "hash": "006CB10F556F620B",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_500cm.entitytemplate].entitytype,plantproxy1+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_a.entitytemplate].entitytype,plantproxy4+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_a.entitytemplate].entitytype,plantproxy5+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_a.entitytemplate].entitytype,plantproxy2+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_b.entitytemplate].entitytype,plantproxy3+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
@@ -358464,9 +358448,8 @@
   },
   {
     "hash": "00438817319BB034",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](plantproxy2+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_400cm_b.entitytemplate].entitytype,plantproxy3+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_400cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
@@ -358501,9 +358484,8 @@
   },
   {
     "hash": "0011790A99186461",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](plantproxy1+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_400cm_b.entitytemplate].entitytype,plantproxy4+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_400cm_b.entitytemplate].entitytype,plantproxy5+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_400cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
@@ -358658,9 +358640,8 @@
   },
   {
     "hash": "0057EDBCFCCBD254",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_productsamples_sample.entitytemplate](accessoryitem+[assembly:/_pro/items/templates/accessories/food_props_a.template?/accessoryitem_cookie_vanilla_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_productsamples_sample",
     "subType": "template"
   },
   {
@@ -358695,9 +358676,8 @@
   },
   {
     "hash": "00C449CF614D3E3C",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_unit.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_700cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_unit",
     "subType": "template"
   },
   {
@@ -358848,9 +358828,8 @@
   },
   {
     "hash": "004D35CDE738AD0C",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_400cm.entitytemplate](plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_400cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_stack_400cm",
     "subType": "template"
   },
   {
@@ -359029,9 +359008,8 @@
   },
   {
     "hash": "00BFDBFFC0F7946E",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_500cm.entitytemplate](plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_stack_500cm",
     "subType": "template"
   },
   {
@@ -359373,9 +359351,8 @@
   },
   {
     "hash": "0091500E625A2266",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_mobileunit_trinary.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_500cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_mobileunit_trinary",
     "subType": "template"
   },
   {
@@ -359428,9 +359405,8 @@
   },
   {
     "hash": "00C54BF17E1ED001",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_600cm.entitytemplate].entitytype,plantproxy1+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_a.entitytemplate].entitytype,plantproxy4+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_a.entitytemplate].entitytype,plantproxy5+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_a.entitytemplate].entitytype,plantproxy2+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_b.entitytemplate].entitytype,plantproxy3+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
@@ -359447,9 +359423,8 @@
   },
   {
     "hash": "00899D485D52BE31",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_600cm.entitytemplate].entitytype,plantproxy3+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_a.entitytemplate].entitytype,plantproxy4+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_a.entitytemplate].entitytype,plantproxy1+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_b.entitytemplate].entitytype,plantproxy2+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_b.entitytemplate].entitytype,plantproxy5+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
@@ -359600,16 +359575,14 @@
   },
   {
     "hash": "004640C5B87EC9DC",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_700cm.entitytemplate].entitytype,plantproxy1+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_a.entitytemplate].entitytype,plantproxy4+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_a.entitytemplate].entitytype,plantproxy5+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_a.entitytemplate].entitytype,plantproxy2+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_b.entitytemplate].entitytype,plantproxy3+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
     "hash": "001DFB485779FA88",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_farmlightcurve_generic.entitytemplate](lerper+[modules:/zmathlerp_scolorrgb.class].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_farmlightcurve_generic",
     "subType": "template"
   },
   {
@@ -359748,9 +359721,8 @@
   },
   {
     "hash": "00BD0B27D992061D",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_500cm.entitytemplate].entitytype,plantproxy3+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_a.entitytemplate].entitytype,plantproxy4+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_a.entitytemplate].entitytype,plantproxy1+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_b.entitytemplate].entitytype,plantproxy2+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_b.entitytemplate].entitytype,plantproxy5+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
@@ -359947,9 +359919,8 @@
   },
   {
     "hash": "00A45D6DB5B5C489",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_unit.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_700cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_unit",
     "subType": "template"
   },
   {
@@ -360022,9 +359993,8 @@
   },
   {
     "hash": "00437A3A61291C7C",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_mobileunit.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_500cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_mobileunit",
     "subType": "template"
   },
   {
@@ -360191,9 +360161,8 @@
   },
   {
     "hash": "00B788953C3F53D7",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_unit.entitytemplate](plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_400cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_unit",
     "subType": "template"
   },
   {
@@ -360398,9 +360367,8 @@
   },
   {
     "hash": "00BF566CF92A8295",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_700cm.entitytemplate](plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_stack_700cm",
     "subType": "template"
   },
   {
@@ -360507,9 +360475,8 @@
   },
   {
     "hash": "00F414127AD529A9",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_unit.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_600cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_unit",
     "subType": "template"
   },
   {
@@ -360592,9 +360559,8 @@
   },
   {
     "hash": "00C07775E3911FFB",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](plantproxy3+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_400cm_b.entitytemplate].entitytype,plantproxy4+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_400cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
@@ -360617,9 +360583,8 @@
   },
   {
     "hash": "00EA7CA169FC888D",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_700cm.entitytemplate](plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_stack_700cm",
     "subType": "template"
   },
   {
@@ -360642,9 +360607,8 @@
   },
   {
     "hash": "00B576E5C4C01D61",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_mobileunit_trinary.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_700cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_mobileunit_trinary",
     "subType": "template"
   },
   {
@@ -360885,9 +360849,8 @@
   },
   {
     "hash": "00785AFC1B525C14",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_700cm.entitytemplate].entitytype,plantproxy2+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_a.entitytemplate].entitytype,plantproxy3+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_a.entitytemplate].entitytype,plantproxy1+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_b.entitytemplate].entitytype,plantproxy4+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_b.entitytemplate].entitytype,plantproxy5+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
@@ -360988,9 +360951,8 @@
   },
   {
     "hash": "001101F1D6FAFD54",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_500cm.entitytemplate].entitytype,plantproxy2+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_a.entitytemplate].entitytype,plantproxy3+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_a.entitytemplate].entitytype,plantproxy1+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_b.entitytemplate].entitytype,plantproxy4+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_b.entitytemplate].entitytype,plantproxy5+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
@@ -361008,9 +360970,8 @@
   },
   {
     "hash": "0062764460696898",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_productsamples_sample.entitytemplate](accessoryitem+[assembly:/_pro/items/templates/accessories/food_props_a.template?/accessoryitem_cookie_chocolate_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_productsamples_sample",
     "subType": "template"
   },
   {
@@ -361069,9 +361030,8 @@
   },
   {
     "hash": "009B3D6F50605D43",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_mobileunit.entitytemplate](plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_400cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_mobileunit",
     "subType": "template"
   },
   {
@@ -361196,16 +361156,14 @@
   },
   {
     "hash": "003AF4E8982D0C44",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_500cm.entitytemplate].entitytype,plantproxy1+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_a.entitytemplate].entitytype,plantproxy2+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_a.entitytemplate].entitytype,plantproxy5+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_a.entitytemplate].entitytype,plantproxy3+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_b.entitytemplate].entitytype,plantproxy4+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
     "hash": "001C4DBA39F4A415",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_600cm.entitytemplate].entitytype,plantproxy2+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_a.entitytemplate].entitytype,plantproxy3+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_a.entitytemplate].entitytype,plantproxy1+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_b.entitytemplate].entitytype,plantproxy4+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_b.entitytemplate].entitytype,plantproxy5+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
@@ -361234,9 +361192,8 @@
   },
   {
     "hash": "003F69BF9F24A737",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_unit.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_600cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_unit",
     "subType": "template"
   },
   {
@@ -361265,9 +361222,8 @@
   },
   {
     "hash": "00FCAA8C4EED0679",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](plantproxy1+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_400cm_b.entitytemplate].entitytype,plantproxy2+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_400cm_b.entitytemplate].entitytype,plantproxy5+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_400cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
@@ -361495,9 +361451,8 @@
   },
   {
     "hash": "009C44A7C117C8E9",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_unit.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_500cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_unit",
     "subType": "template"
   },
   {
@@ -361647,9 +361602,8 @@
   },
   {
     "hash": "007264C5A054976E",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_mobileunit_trinary.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_600cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_mobileunit_trinary",
     "subType": "template"
   },
   {
@@ -361696,9 +361650,8 @@
   },
   {
     "hash": "00032B2776F44480",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_mobileunit_trinary.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_500cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_500cm_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_mobileunit_trinary",
     "subType": "template"
   },
   {
@@ -361896,9 +361849,8 @@
   },
   {
     "hash": "003E57A2973E14C0",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_column.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_600cm.entitytemplate].entitytype,plantproxy1+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_a.entitytemplate].entitytype,plantproxy2+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_a.entitytemplate].entitytype,plantproxy5+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_a.entitytemplate].entitytype,plantproxy3+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_b.entitytemplate].entitytype,plantproxy4+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_column",
     "subType": "template"
   },
   {
@@ -361927,9 +361879,8 @@
   },
   {
     "hash": "001B499A153B99B7",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_600cm.entitytemplate](plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_600cm_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_stack_600cm",
     "subType": "template"
   },
   {
@@ -361970,9 +361921,8 @@
   },
   {
     "hash": "00C53992BD98C565",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_mobileunit.entitytemplate](stack+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_stack_700cm.entitytemplate].entitytype,plantproxy+[assembly:/_pro/design/setpieces/unique/setpiecehelpers_greentini_unique.template?/setpiecehelper_greentini_verticalfarmcluster_plantstack_700cm_a.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "setpiecehelper_greentini_verticalfarmcluster_mobileunit",
     "subType": "template"
   },
   {

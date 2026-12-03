@@ -534303,10 +534303,9 @@
   },
   {
     "hash": "00FA178A42D9AEB6",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiece_hokkaido_unique.template?/setpiece_hokkaido_unique_motorcyclist_suit.entitytemplate](clothedoutfit+[assembly:/_pro/design/setpieces/unique/setpieces_bellini_unique.template?/setpiecehelper_bellini_ninjasmith_static.entitytemplate].entitytype,nudeoutfit+[assembly:/_pro/design/setpieces/unique/setpieces_bellini_unique.template?/setpiecehelper_bellini_nudesmith_static.entitytemplate].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "setpiece_hokkaido_unique_motorcyclist_suit"
+    "subType": "template"
   },
   {
     "hash": "0004818E1B291E3D",
@@ -546636,9 +546635,8 @@
   },
   {
     "hash": "00FF7C0DC540A04F",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/setpieces_containers.template?/setpiece_container_items_woodenbox.entitytemplate](crate+[assembly:/_pro/environment/templates/props/containers/crates_wooden_a.template?/crate_wooden_1x1x1_breakable_fruit_a.entitytemplate].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiece_container_items_woodenbox",
     "subType": "template"
   },
   {
