@@ -93,7 +93,7 @@
 <!-- STATISTICS_TABLE_END -->
 </details>
 
-## Statistics by build
+## Statistics by game
 
 <!-- GAME_STATISTICS_START -->
 
