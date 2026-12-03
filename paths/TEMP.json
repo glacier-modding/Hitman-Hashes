@@ -541444,9 +541444,8 @@
   },
   {
     "hash": "00A01496F48C9304",
-    "path": "",
+    "path": "[assembly:/templates/voxelspaces/voxelspace.template?/entitychannelresponder_variant.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "entitychannelresponder_variant",
     "subType": "template"
   },
   {
@@ -541911,9 +541910,8 @@
   },
   {
     "hash": "0063E8CBBB5768D6",
-    "path": "",
+    "path": "[assembly:/templates/voxelspaces/voxelspace_dramasystem.template?/voxelspace_role.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "voxelspace_role",
     "subType": "template"
   },
   {
@@ -541942,9 +541940,8 @@
   },
   {
     "hash": "0058EE1AF6B562AA",
-    "path": "",
+    "path": "[assembly:/templates/voxelspaces/voxelspace_dramasystem.template?/voxelspace_drama.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "voxelspace_drama",
     "subType": "template"
   },
   {
@@ -542631,9 +542628,8 @@
   },
   {
     "hash": "0070C7F15BC48E74",
-    "path": "",
+    "path": "[assembly:/templates/voxelspaces/voxelspace_dramasystem.template?/voxelspace_movetobehaviour.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "voxelspace_movetobehaviour",
     "subType": "template"
   },
   {
@@ -543047,9 +543043,8 @@
   },
   {
     "hash": "009ACD689334951A",
-    "path": "",
+    "path": "[assembly:/templates/voxelspaces/voxelspace.template?/voxelspace_gizmo.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "voxelspace_gizmo",
     "subType": "template"
   },
   {
@@ -543454,9 +543449,8 @@
   },
   {
     "hash": "0052E5B3D8FA929F",
-    "path": "",
+    "path": "[assembly:/templates/voxelspaces/voxelspace.template?/voxelspace.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "voxelspace",
     "subType": "template"
   },
   {
@@ -543757,9 +543751,8 @@
   },
   {
     "hash": "0058BB2F09AE2A34",
-    "path": "",
+    "path": "[assembly:/templates/voxelspaces/voxelspace.template?/entitychannelrequester_variant.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "entitychannelrequester_variant",
     "subType": "template"
   },
   {
@@ -544086,9 +544079,8 @@
   },
   {
     "hash": "0057764AA22E4872",
-    "path": "",
+    "path": "[assembly:/templates/voxelspaces/voxelspace_dramasystem.template?/voxelspace_dramaproxy.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "voxelspace_dramaproxy",
     "subType": "template"
   },
   {
@@ -546337,9 +546329,8 @@
   },
   {
     "hash": "0005548FFDDC5EE3",
-    "path": "",
+    "path": "[assembly:/templates/voxelspaces/voxelspace_dramasystem.template?/voxelspace_poi_role.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "voxelspace_poi_role",
     "subType": "template"
   },
   {
