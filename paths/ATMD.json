@@ -36251,7 +36251,7 @@
   },
   {
     "hash": "0024B3F5BEA77EC7",
-    "path": "",
+    "path": "[assembly:/animations/npc/004_scared/fr_scared_agitated_act.amd?/fr_scared_agitated_act_03_stop.atmd].pc_atmd",
     "gameFlags": 2
   },
   {
@@ -45686,7 +45686,7 @@
   },
   {
     "hash": "005378B77A47BC3F",
-    "path": "",
+    "path": "[assembly:/animations/npc/004_scared/fr_scared_agitated_act.amd?/fr_scared_agitated_act_02_stop.atmd].pc_atmd",
     "gameFlags": 2
   },
   {
@@ -50756,7 +50756,7 @@
   },
   {
     "hash": "006D586E0D3934EE",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/body_guard/bodyguard_hunt_stand_turn_r135_rifle.amd?/bodyguard_hunt_stand_turn_r135_rifle.atmd].pc_atmd",
     "gameFlags": 54
   },
   {
@@ -55341,7 +55341,7 @@
   },
   {
     "hash": "0082DBCD18011EC9",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/body_guard/bodyguard_hunt_stand_turn_l135_rifle.amd?/bodyguard_hunt_stand_turn_l135_rifle.atmd].pc_atmd",
     "gameFlags": 54
   },
   {
@@ -75856,7 +75856,7 @@
   },
   {
     "hash": "00E7AF7EB67D1633",
-    "path": "",
+    "path": "[assembly:/animations/npc/002_alerted/mr_bodyguard/mr_bodyguard_reaction_ambient_alerted_deadbody_01.amd?/mr_bodyguard_reaction_ambient_alerted_deadbody_01.atmd].pc_atmd",
     "gameFlags": 50
   },
   {
@@ -85481,7 +85481,7 @@
   },
   {
     "hash": "00354713068A1608",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_chair_table_elbowsontable_transition_drinkwine.amd?/pickup.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86081,7 +86081,7 @@
   },
   {
     "hash": "00D9E0FB41461042",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_chair_table_armontable_l_transition_drinkwine.amd?/pickup.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86236,7 +86236,7 @@
   },
   {
     "hash": "00F0A238DAA4E2CF",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_chair_table_armontable_r_transition_drinkwine.amd?/putdown.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86391,7 +86391,7 @@
   },
   {
     "hash": "0099B7503CE4D940",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_chair_table_armontable_r_transition_drinkwine.amd?/pickup.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86426,7 +86426,7 @@
   },
   {
     "hash": "00BE5D293652638F",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_chair_table_drinkwine.amd?/lookatwine.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87071,7 +87071,7 @@
   },
   {
     "hash": "00C2165F4322F51E",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_chair_table_drinkwine.amd?/idle.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87721,7 +87721,7 @@
   },
   {
     "hash": "00F27EA36389EBEA",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_chair_table_elbowsontable_transition_drinkwine.amd?/putdown.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87846,7 +87846,7 @@
   },
   {
     "hash": "00CD1239A32E1268",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_chair_table_armscrossed_transition_drinkwine.amd?/pickup.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88436,7 +88436,7 @@
   },
   {
     "hash": "00740EB2403D4EC8",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_chair_table_armontable_l_transition_drinkwine.amd?/putdown.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88586,7 +88586,7 @@
   },
   {
     "hash": "0016EB1B1FB4DD33",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_chair_table_drinkwine.amd?/drink_01.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88881,7 +88881,7 @@
   },
   {
     "hash": "00827E1B8B90DCBC",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_chair_table_relaxed_transition_drinkwine.amd?/putdown.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88951,7 +88951,7 @@
   },
   {
     "hash": "007A802E1258672C",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_chair_table_armscrossed_transition_drinkwine.amd?/putdown.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89066,7 +89066,7 @@
   },
   {
     "hash": "00CF5ED732E2377D",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_chair_table_drinkwine.amd?/drink_02.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89086,7 +89086,7 @@
   },
   {
     "hash": "0040969D1D423911",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_chair_table_relaxed_transition_drinkwine.amd?/pickup.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89236,7 +89236,7 @@
   },
   {
     "hash": "00B5D96361CB4640",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_table_enterexit_f_r.amd?/exit.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89466,7 +89466,7 @@
   },
   {
     "hash": "0016E0BA59DA9C37",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/sit_chair_table/mr_sit_table_enterexit_f_r.amd?/enter.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -90386,7 +90386,7 @@
   },
   {
     "hash": "00D5DBE55A4CBEEC",
-    "path": "",
+    "path": "[assembly:/animations/world/levels/woa_baiju/baiju_hm_stand_idles.amd?/hm_fightidle_drugged_loop003.atmd].pc_atmd",
     "gameFlags": 8
   },
   {
@@ -91251,7 +91251,7 @@
   },
   {
     "hash": "00EC0DFD345F972B",
-    "path": "",
+    "path": "[assembly:/animations/world/levels/woa_baiju/baiju_hm_stand_idles.amd?/hm_fightidle_drugged_loop004.atmd].pc_atmd",
     "gameFlags": 8
   },
   {
