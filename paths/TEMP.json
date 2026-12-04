@@ -536634,10 +536634,9 @@
   },
   {
     "hash": "003FA81076131346",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/castle/hiddendoor_b_frame.wl2?/a_int_wall_2x7_hiddendoor_b_frame.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "a_int_wall_2x7_hiddendoor_b_frame"
+    "subType": "template"
   },
   {
     "hash": "00266D9013233BAB",
@@ -541098,7 +541097,7 @@
   },
   {
     "hash": "008F447B04CAAD23",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/blender_jug_b.wl2?/blender_jug_b.linkedprim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -543435,7 +543434,7 @@
   },
   {
     "hash": "00FF415D1B415D7F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/plants_cannabis_a.wl2?/cannabis_wire_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -547211,7 +547210,7 @@
   },
   {
     "hash": "007C2D354986EDAE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/weaponry/cannon_grog_a.wl2?/cannon_grog_a_cart.linkedprim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -548340,7 +548339,7 @@
   },
   {
     "hash": "0095E88C0AA39B09",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/weaponry/cannon_grog_a.wl2?/cannon_grog_a_barrel.linkedprim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
