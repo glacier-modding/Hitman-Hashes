@@ -8831,7 +8831,7 @@
   },
   {
     "hash": "00A4601E26AF0E3C",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/specific/death/death_stand_electric.aln].pc_rtn",
     "gameFlags": 34
   },
   {
@@ -10876,7 +10876,7 @@
   },
   {
     "hash": "001BD14D54417D16",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/specific/profession/bartender/mr_bartender_stand_pour_wine_spawn_100cm.aln].pc_rtn",
     "gameFlags": 2
   },
   {
@@ -11341,7 +11341,7 @@
   },
   {
     "hash": "0013B183D59E1C51",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/specific/death/mr_stand_poison_knockdown.aln].pc_rtn",
     "gameFlags": 2
   },
   {
@@ -11541,7 +11541,7 @@
   },
   {
     "hash": "00A8F0BF9A95A871",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_bodyguard_stand_idle.aln].pc_rtn",
     "gameFlags": 128
   },
   {
