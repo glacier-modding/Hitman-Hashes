@@ -10,7 +10,7 @@
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.31%25-red.svg)
 ![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.58%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
-![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-94.33%25-green.svg)
+![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-94.36%25-green.svg)
 <!-- BADGES_END -->
 ## Statistics
 <details>
@@ -51,7 +51,7 @@
 |GIDX     |1              |1            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |100.00%           |0    |0.00%          |
 |JSON     |3355           |3136         |93.47%            |19   |0.57%          |
-|LINE     |34445          |33047        |95.94%            |0    |0.00%          |
+|LINE     |34445          |33065        |95.99%            |0    |0.00%          |
 |LOCM     |18             |16           |88.89%            |0    |0.00%          |
 |LOCR     |10564          |7497         |70.97%            |0    |0.00%          |
 |MATB     |5995           |5941         |99.10%            |8    |0.13%          |
@@ -160,7 +160,7 @@
 
 
 <details>
-<summary>HITMAN (2016) (82,415 missing paths)</summary>
+<summary>HITMAN (2016) (82,413 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -188,7 +188,7 @@
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |JSON     |1387           |1218         |169          |87.82%            |0    |0.00%          |
-|LINE     |3835           |3769         |66           |98.28%            |0    |0.00%          |
+|LINE     |3835           |3771         |64           |98.33%            |0    |0.00%          |
 |LOCM     |1              |1            |0            |100.00%           |0    |0.00%          |
 |LOCR     |3181           |2554         |627          |80.29%            |0    |0.00%          |
 |MATB     |2017           |2017         |0            |100.00%           |0    |0.00%          |
@@ -371,7 +371,7 @@
 
 
 <details>
-<summary>HITMAN Beta (2016) (50,119 missing paths)</summary>
+<summary>HITMAN Beta (2016) (50,118 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -396,7 +396,7 @@
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |JSON     |218            |218          |0            |100.00%           |0    |0.00%          |
-|LINE     |916            |891          |25           |97.27%            |0    |0.00%          |
+|LINE     |916            |892          |24           |97.38%            |0    |0.00%          |
 |LOCM     |4              |4            |0            |100.00%           |0    |0.00%          |
 |LOCR     |3280           |1021         |2259         |31.13%            |0    |0.00%          |
 |MATB     |281            |281          |0            |100.00%           |0    |0.00%          |
@@ -533,7 +533,7 @@
 
 
 <details>
-<summary>January Alpha (2015) (4,003 missing paths)</summary>
+<summary>January Alpha (2015) (3,987 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -557,7 +557,7 @@
 |GFXV     |10             |7            |3            |70.00%            |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
-|LINE     |3460           |2490         |970          |71.97%            |0    |0.00%          |
+|LINE     |3460           |2506         |954          |72.43%            |0    |0.00%          |
 |LOCM     |16             |14           |2            |87.50%            |0    |0.00%          |
 |LOCR     |708            |491          |217          |69.35%            |0    |0.00%          |
 |MATB     |309            |309          |0            |100.00%           |0    |0.00%          |
