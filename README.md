@@ -7,10 +7,10 @@
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.35%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.64%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/H3%20Completion-99.36%25-green.svg)
-![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.30%25-red.svg)
-![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.57%25-green.svg)
+![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.31%25-red.svg)
+![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.58%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
-![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-94.27%25-green.svg)
+![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-94.30%25-green.svg)
 <!-- BADGES_END -->
 ## Statistics
 <details>
@@ -58,7 +58,7 @@
 |MATE     |1152           |1091         |94.70%            |0    |0.00%          |
 |MATI     |19652          |19554        |99.50%            |95   |0.48%          |
 |MATT     |5994           |5940         |99.10%            |8    |0.13%          |
-|MJBA     |21790          |20498        |94.07%            |0    |0.00%          |
+|MJBA     |21790          |20527        |94.20%            |0    |0.00%          |
 |MRTN     |2422           |2371         |97.89%            |0    |0.00%          |
 |MRTR     |874            |845          |96.68%            |0    |0.00%          |
 |NAVP     |90             |90           |100.00%           |0    |0.00%          |
@@ -160,7 +160,7 @@
 
 
 <details>
-<summary>HITMAN (2016) (82,426 missing paths)</summary>
+<summary>HITMAN (2016) (82,421 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -195,7 +195,7 @@
 |MATE     |542            |495          |47           |91.33%            |0    |0.00%          |
 |MATI     |8804           |8801         |3            |99.97%            |1    |0.01%          |
 |MATT     |2016           |2016         |0            |100.00%           |0    |0.00%          |
-|MJBA     |8994           |8891         |103          |98.85%            |0    |0.00%          |
+|MJBA     |8994           |8896         |98           |98.91%            |0    |0.00%          |
 |MRTN     |1009           |999          |10           |99.01%            |0    |0.00%          |
 |MRTR     |239            |239          |0            |100.00%           |0    |0.00%          |
 |NAVP     |20             |20           |0            |100.00%           |0    |0.00%          |
@@ -227,7 +227,7 @@
 
 
 <details>
-<summary>HITMAN 2 (2018) (2,367 missing paths)</summary>
+<summary>HITMAN 2 (2018) (2,365 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -265,7 +265,7 @@
 |MATE     |708            |707          |1            |99.86%            |0    |0.00%          |
 |MATI     |14112          |14112        |0            |100.00%           |0    |0.00%          |
 |MATT     |3969           |3969         |0            |100.00%           |0    |0.00%          |
-|MJBA     |15480          |15404        |76           |99.51%            |0    |0.00%          |
+|MJBA     |15480          |15406        |74           |99.52%            |0    |0.00%          |
 |MRTN     |1788           |1781         |7            |99.61%            |0    |0.00%          |
 |MRTR     |658            |652          |6            |99.09%            |0    |0.00%          |
 |NAVP     |39             |39           |0            |100.00%           |0    |0.00%          |
@@ -297,7 +297,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (5,930 missing paths)</summary>
+<summary>HITMAN 3 (2021) (5,928 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -337,7 +337,7 @@
 |MATE     |865            |864          |1            |99.88%            |0    |0.00%          |
 |MATI     |18515          |18432        |83           |99.55%            |83   |0.45%          |
 |MATT     |5789           |5736         |53           |99.08%            |8    |0.14%          |
-|MJBA     |18860          |18251        |609          |96.77%            |0    |0.00%          |
+|MJBA     |18860          |18253        |607          |96.78%            |0    |0.00%          |
 |MRTN     |2247           |2234         |13           |99.42%            |0    |0.00%          |
 |MRTR     |836            |822          |14           |98.33%            |0    |0.00%          |
 |NAVP     |85             |85           |0            |100.00%           |0    |0.00%          |
@@ -371,7 +371,7 @@
 
 
 <details>
-<summary>HITMAN Beta (2016) (50,122 missing paths)</summary>
+<summary>HITMAN Beta (2016) (50,119 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -403,7 +403,7 @@
 |MATE     |190            |186          |4            |97.89%            |0    |0.00%          |
 |MATI     |1387           |1386         |1            |99.93%            |1    |0.07%          |
 |MATT     |281            |281          |0            |100.00%           |0    |0.00%          |
-|MJBA     |3768           |3701         |67           |98.22%            |0    |0.00%          |
+|MJBA     |3768           |3704         |64           |98.30%            |0    |0.00%          |
 |MRTN     |149            |148          |1            |99.33%            |0    |0.00%          |
 |MRTR     |37             |28           |9            |75.68%            |0    |0.00%          |
 |NAVP     |4              |4            |0            |100.00%           |0    |0.00%          |
@@ -433,7 +433,7 @@
 
 
 <details>
-<summary>HITMAN Sniper Assassin (2018) (480 missing paths)</summary>
+<summary>HITMAN Sniper Assassin (2018) (477 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -468,7 +468,7 @@
 |MATE     |255            |249          |6            |97.65%            |0    |0.00%          |
 |MATI     |1895           |1895         |0            |100.00%           |0    |0.00%          |
 |MATT     |630            |630          |0            |100.00%           |0    |0.00%          |
-|MJBA     |4437           |4389         |48           |98.92%            |0    |0.00%          |
+|MJBA     |4437           |4392         |45           |98.99%            |0    |0.00%          |
 |MRTN     |205            |204          |1            |99.51%            |0    |0.00%          |
 |MRTR     |35             |35           |0            |100.00%           |0    |0.00%          |
 |NAVP     |1              |1            |0            |100.00%           |0    |0.00%          |
@@ -533,7 +533,7 @@
 
 
 <details>
-<summary>January Alpha (2015) (4,046 missing paths)</summary>
+<summary>January Alpha (2015) (4,024 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -564,7 +564,7 @@
 |MATE     |244            |237          |7            |97.13%            |0    |0.00%          |
 |MATI     |2167           |2157         |10           |99.54%            |10   |0.46%          |
 |MATT     |309            |309          |0            |100.00%           |0    |0.00%          |
-|MJBA     |4388           |3893         |495          |88.72%            |0    |0.00%          |
+|MJBA     |4388           |3915         |473          |89.22%            |0    |0.00%          |
 |MRTN     |308            |285          |23           |92.53%            |0    |0.00%          |
 |MRTR     |39             |38           |1            |97.44%            |0    |0.00%          |
 |NAVP     |7              |7            |0            |100.00%           |0    |0.00%          |
