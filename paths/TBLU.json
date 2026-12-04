@@ -352368,9 +352368,8 @@
   },
   {
     "hash": "00ED4C3C2515492B",
-    "path": "",
+    "path": "[assembly:/_pro/design/handlerdramasystem.template?/handlerdramaproxy.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "handlerdramaproxy",
     "subType": "template"
   },
   {
@@ -352528,9 +352527,8 @@
   },
   {
     "hash": "004CA5B6044942EA",
-    "path": "",
+    "path": "[assembly:/_pro/design/handlerdramasystem.template?/handleroneliner.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "handleroneliner",
     "subType": "template"
   },
   {
@@ -353610,9 +353608,8 @@
   },
   {
     "hash": "00A7DD2D5B0A88E2",
-    "path": "",
+    "path": "[assembly:/_pro/design/handlerdramasystem.template?/handlerdrama_base.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "handlerdrama_base",
     "subType": "template"
   },
   {
@@ -354073,9 +354070,8 @@
   },
   {
     "hash": "00260926E5139D45",
-    "path": "",
+    "path": "[assembly:/_pro/design/handlerdramasystem.template?/handlerdrama.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "handlerdrama",
     "subType": "template"
   },
   {
@@ -354822,9 +354818,8 @@
   },
   {
     "hash": "00A39F61FA71423A",
-    "path": "",
+    "path": "[assembly:/_pro/design/handlerdramasystem.template?/handlerdrama_oneliner.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "handlerdrama_oneliner",
     "subType": "template"
   },
   {
@@ -362523,9 +362518,8 @@
   },
   {
     "hash": "0083DC43E13EEDD7",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "handlerdrama_diana"
+    "path": "[assembly:/_pro/design/handlerdramasystem.template?/handlerdrama_diana.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0038E2A1B4365351",
@@ -364497,9 +364491,8 @@
   },
   {
     "hash": "0043F4AE8D8AB380",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "handlerdrama_dianainterrupt"
+    "path": "[assembly:/_pro/design/handlerdramasystem.template?/handlerdrama_dianainterrupt.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0095721CF7856A87",
