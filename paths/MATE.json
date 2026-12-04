@@ -5666,7 +5666,7 @@
   },
   {
     "hash": "00B18378AC3A5DDA",
-    "path": "",
+    "path": "[[assembly:/_pro/effects/materialclasses/custom/bellini/bellini_screens_pc.materialclass].fx](dx11).pc_mate",
     "gameFlags": 8
   },
   {
@@ -5706,17 +5706,17 @@
   },
   {
     "hash": "00FC714D911F6845",
-    "path": "",
+    "path": "[[assembly:/_pro/effects/materialclasses/custom/fx_blender_liquid.materialclass].fx](dx11).pc_mate",
     "gameFlags": 8
   },
   {
     "hash": "0099297289E31E9D",
-    "path": "",
+    "path": "[[assembly:/_pro/effects/materialclasses/custom/greentini/basicmaterial_drone_emissive.materialclass].fx](dx11).pc_mate",
     "gameFlags": 8
   },
   {
     "hash": "0087AA939E632D68",
-    "path": "",
+    "path": "[[assembly:/materials/basicmaterials/cutscene/foliage_diffusespecular.materialclass].fx](dx11).pc_mate",
     "gameFlags": 8
   },
   {
@@ -5736,7 +5736,7 @@
   },
   {
     "hash": "00E1E0279EC13F98",
-    "path": "",
+    "path": "[[assembly:/_pro/environment/materialclasses/backdrop/sky/sky_scrolling_clouds.materialclass].fx](dx11).pc_mate",
     "gameFlags": 8
   },
   {
