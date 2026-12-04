@@ -59,7 +59,7 @@
 |MATI     |19652          |19554        |99.50%            |95   |0.48%          |
 |MATT     |5994           |5940         |99.10%            |8    |0.13%          |
 |MJBA     |21790          |20498        |94.07%            |0    |0.00%          |
-|MRTN     |2422           |2367         |97.73%            |0    |0.00%          |
+|MRTN     |2422           |2371         |97.89%            |0    |0.00%          |
 |MRTR     |874            |845          |96.68%            |0    |0.00%          |
 |NAVP     |90             |90           |100.00%           |0    |0.00%          |
 |ORES     |9              |9            |100.00%           |0    |0.00%          |
@@ -160,7 +160,7 @@
 
 
 <details>
-<summary>HITMAN (2016) (82,434 missing paths)</summary>
+<summary>HITMAN (2016) (82,431 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -196,7 +196,7 @@
 |MATI     |8804           |8801         |3            |99.97%            |1    |0.01%          |
 |MATT     |2016           |2016         |0            |100.00%           |0    |0.00%          |
 |MJBA     |8994           |8891         |103          |98.85%            |0    |0.00%          |
-|MRTN     |1009           |996          |13           |98.71%            |0    |0.00%          |
+|MRTN     |1009           |999          |10           |99.01%            |0    |0.00%          |
 |MRTR     |239            |239          |0            |100.00%           |0    |0.00%          |
 |NAVP     |20             |20           |0            |100.00%           |0    |0.00%          |
 |ORES     |4              |4            |0            |100.00%           |0    |0.00%          |
@@ -433,7 +433,7 @@
 
 
 <details>
-<summary>HITMAN Sniper Assassin (2018) (484 missing paths)</summary>
+<summary>HITMAN Sniper Assassin (2018) (483 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -469,7 +469,7 @@
 |MATI     |1895           |1895         |0            |100.00%           |0    |0.00%          |
 |MATT     |630            |630          |0            |100.00%           |0    |0.00%          |
 |MJBA     |4437           |4389         |48           |98.92%            |0    |0.00%          |
-|MRTN     |205            |203          |2            |99.02%            |0    |0.00%          |
+|MRTN     |205            |204          |1            |99.51%            |0    |0.00%          |
 |MRTR     |35             |35           |0            |100.00%           |0    |0.00%          |
 |NAVP     |1              |1            |0            |100.00%           |0    |0.00%          |
 |ORES     |5              |5            |0            |100.00%           |0    |0.00%          |
@@ -533,7 +533,7 @@
 
 
 <details>
-<summary>January Alpha (2015) (4,063 missing paths)</summary>
+<summary>January Alpha (2015) (4,062 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -565,7 +565,7 @@
 |MATI     |2167           |2157         |10           |99.54%            |10   |0.46%          |
 |MATT     |309            |309          |0            |100.00%           |0    |0.00%          |
 |MJBA     |4388           |3893         |495          |88.72%            |0    |0.00%          |
-|MRTN     |308            |284          |24           |92.21%            |0    |0.00%          |
+|MRTN     |308            |285          |23           |92.53%            |0    |0.00%          |
 |MRTR     |39             |38           |1            |97.44%            |0    |0.00%          |
 |NAVP     |7              |7            |0            |100.00%           |0    |0.00%          |
 |PRIM     |4290           |3998         |292          |93.19%            |0    |0.00%          |
