@@ -737,7 +737,8 @@
   {
     "hash": "00569B17797E7E7A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "elusivetarget_state"
   },
   {
     "hash": "00EBE8276CEF0B5E",
@@ -747,7 +748,8 @@
   {
     "hash": "00F18B03867E7E20",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "filur_infection_level"
   },
   {
     "hash": "0005D715C79ADF51",
@@ -757,6 +759,7 @@
   {
     "hash": "00BFF782AB461E8A",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "shamrock_fusebox"
   }
 ]
