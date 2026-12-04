@@ -549527,9 +549527,8 @@
   },
   {
     "hash": "00959CDA8EB49E76",
-    "path": "",
+    "path": "[assembly:/geometry/collections/furniture/l05b_furniture_01.wl2?/l05b_confrence_room_table_00.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -552911,7 +552910,7 @@
   },
   {
     "hash": "003E55785465B5E1",
-    "path": "",
+    "path": "[assembly:/geometry/items/props/item_spoon.wl2?/hippie_spoon_00.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
