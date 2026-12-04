@@ -10,7 +10,7 @@
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.31%25-red.svg)
 ![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.58%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
-![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-94.30%25-green.svg)
+![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-94.33%25-green.svg)
 <!-- BADGES_END -->
 ## Statistics
 <details>
@@ -27,7 +27,7 @@
 |ASEB     |6194           |6170         |99.61%            |0    |0.00%          |
 |ASET     |14228          |14069        |98.88%            |0    |0.00%          |
 |ASVA     |290            |288          |99.31%            |0    |0.00%          |
-|ATMD     |18923          |17796        |94.04%            |0    |0.00%          |
+|ATMD     |18923          |17812        |94.13%            |0    |0.00%          |
 |BLOB     |1              |1            |100.00%           |0    |0.00%          |
 |BMSK     |61             |61           |100.00%           |0    |0.00%          |
 |BORG     |7814           |7235         |92.59%            |0    |0.00%          |
@@ -58,7 +58,7 @@
 |MATE     |1152           |1091         |94.70%            |0    |0.00%          |
 |MATI     |19652          |19554        |99.50%            |95   |0.48%          |
 |MATT     |5994           |5940         |99.10%            |8    |0.13%          |
-|MJBA     |21790          |20527        |94.20%            |0    |0.00%          |
+|MJBA     |21790          |20537        |94.25%            |0    |0.00%          |
 |MRTN     |2422           |2372         |97.94%            |0    |0.00%          |
 |MRTR     |874            |845          |96.68%            |0    |0.00%          |
 |NAVP     |90             |90           |100.00%           |0    |0.00%          |
@@ -297,7 +297,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (5,928 missing paths)</summary>
+<summary>HITMAN 3 (2021) (5,922 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -309,7 +309,7 @@
 |ASEB     |5852           |5830         |22           |99.62%            |0    |0.00%          |
 |ASET     |12972          |12864        |108          |99.17%            |0    |0.00%          |
 |ASVA     |264            |262          |2            |99.24%            |0    |0.00%          |
-|ATMD     |16490          |15932        |558          |96.62%            |0    |0.00%          |
+|ATMD     |16490          |15938        |552          |96.65%            |0    |0.00%          |
 |BMSK     |57             |57           |0            |100.00%           |0    |0.00%          |
 |BORG     |7214           |6742         |472          |93.46%            |0    |0.00%          |
 |BOXC     |58             |58           |0            |100.00%           |0    |0.00%          |
@@ -533,7 +533,7 @@
 
 
 <details>
-<summary>January Alpha (2015) (4,023 missing paths)</summary>
+<summary>January Alpha (2015) (4,003 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -543,7 +543,7 @@
 |ASEB     |105            |104          |1            |99.05%            |0    |0.00%          |
 |ASET     |478            |442          |36           |92.47%            |0    |0.00%          |
 |ASVA     |59             |59           |0            |100.00%           |0    |0.00%          |
-|ATMD     |3746           |3314         |432          |88.47%            |0    |0.00%          |
+|ATMD     |3746           |3324         |422          |88.73%            |0    |0.00%          |
 |BLOB     |1              |1            |0            |100.00%           |0    |0.00%          |
 |BORG     |294            |264          |30           |89.80%            |0    |0.00%          |
 |CBLU     |776            |776          |0            |100.00%           |0    |0.00%          |
@@ -564,7 +564,7 @@
 |MATE     |244            |237          |7            |97.13%            |0    |0.00%          |
 |MATI     |2167           |2157         |10           |99.54%            |10   |0.46%          |
 |MATT     |309            |309          |0            |100.00%           |0    |0.00%          |
-|MJBA     |4388           |3915         |473          |89.22%            |0    |0.00%          |
+|MJBA     |4388           |3925         |463          |89.45%            |0    |0.00%          |
 |MRTN     |308            |285          |23           |92.53%            |0    |0.00%          |
 |MRTR     |39             |38           |1            |97.44%            |0    |0.00%          |
 |NAVP     |7              |7            |0            |100.00%           |0    |0.00%          |
