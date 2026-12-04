@@ -10,7 +10,7 @@
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.30%25-red.svg)
 ![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.57%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
-![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-94.25%25-green.svg)
+![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-94.27%25-green.svg)
 <!-- BADGES_END -->
 ## Statistics
 <details>
@@ -27,7 +27,7 @@
 |ASEB     |6194           |6170         |99.61%            |0    |0.00%          |
 |ASET     |14228          |14069        |98.88%            |0    |0.00%          |
 |ASVA     |290            |288          |99.31%            |0    |0.00%          |
-|ATMD     |18923          |17767        |93.89%            |0    |0.00%          |
+|ATMD     |18923          |17790        |94.01%            |0    |0.00%          |
 |BLOB     |1              |1            |100.00%           |0    |0.00%          |
 |BMSK     |61             |61           |100.00%           |0    |0.00%          |
 |BORG     |7814           |7235         |92.59%            |0    |0.00%          |
@@ -160,7 +160,7 @@
 
 
 <details>
-<summary>HITMAN (2016) (82,431 missing paths)</summary>
+<summary>HITMAN (2016) (82,426 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -170,7 +170,7 @@
 |ASEB     |371            |371          |0            |100.00%           |0    |0.00%          |
 |ASET     |3258           |3247         |11           |99.66%            |0    |0.00%          |
 |ASVA     |167            |167          |0            |100.00%           |0    |0.00%          |
-|ATMD     |7786           |7686         |100          |98.72%            |0    |0.00%          |
+|ATMD     |7786           |7691         |95           |98.78%            |0    |0.00%          |
 |BMSK     |30             |30           |0            |100.00%           |0    |0.00%          |
 |BORG     |3365           |3306         |59           |98.25%            |0    |0.00%          |
 |CBLU     |1097           |1097         |0            |100.00%           |0    |0.00%          |
@@ -227,7 +227,7 @@
 
 
 <details>
-<summary>HITMAN 2 (2018) (2,369 missing paths)</summary>
+<summary>HITMAN 2 (2018) (2,367 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -239,7 +239,7 @@
 |ASEB     |2661           |2661         |0            |100.00%           |0    |0.00%          |
 |ASET     |8231           |8227         |4            |99.95%            |0    |0.00%          |
 |ASVA     |237            |237          |0            |100.00%           |0    |0.00%          |
-|ATMD     |13601          |13541        |60           |99.56%            |0    |0.00%          |
+|ATMD     |13601          |13543        |58           |99.57%            |0    |0.00%          |
 |BMSK     |48             |48           |0            |100.00%           |0    |0.00%          |
 |BORG     |5172           |5150         |22           |99.57%            |0    |0.00%          |
 |CBLU     |1376           |1376         |0            |100.00%           |0    |0.00%          |
@@ -297,7 +297,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (5,932 missing paths)</summary>
+<summary>HITMAN 3 (2021) (5,930 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -309,7 +309,7 @@
 |ASEB     |5852           |5830         |22           |99.62%            |0    |0.00%          |
 |ASET     |12972          |12864        |108          |99.17%            |0    |0.00%          |
 |ASVA     |264            |262          |2            |99.24%            |0    |0.00%          |
-|ATMD     |16490          |15930        |560          |96.60%            |0    |0.00%          |
+|ATMD     |16490          |15932        |558          |96.62%            |0    |0.00%          |
 |BMSK     |57             |57           |0            |100.00%           |0    |0.00%          |
 |BORG     |7214           |6742         |472          |93.46%            |0    |0.00%          |
 |BOXC     |58             |58           |0            |100.00%           |0    |0.00%          |
@@ -371,7 +371,7 @@
 
 
 <details>
-<summary>HITMAN Beta (2016) (50,125 missing paths)</summary>
+<summary>HITMAN Beta (2016) (50,122 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -381,7 +381,7 @@
 |ASEB     |121            |121          |0            |100.00%           |0    |0.00%          |
 |ASET     |158            |158          |0            |100.00%           |0    |0.00%          |
 |ASVA     |95             |95           |0            |100.00%           |0    |0.00%          |
-|ATMD     |3132           |3090         |42           |98.66%            |0    |0.00%          |
+|ATMD     |3132           |3093         |39           |98.75%            |0    |0.00%          |
 |BMSK     |26             |26           |0            |100.00%           |0    |0.00%          |
 |BORG     |461            |454          |7            |98.48%            |0    |0.00%          |
 |CBLU     |842            |842          |0            |100.00%           |0    |0.00%          |
@@ -433,7 +433,7 @@
 
 
 <details>
-<summary>HITMAN Sniper Assassin (2018) (483 missing paths)</summary>
+<summary>HITMAN Sniper Assassin (2018) (480 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -443,7 +443,7 @@
 |ASEB     |192            |192          |0            |100.00%           |0    |0.00%          |
 |ASET     |382            |381          |1            |99.74%            |0    |0.00%          |
 |ASVA     |135            |135          |0            |100.00%           |0    |0.00%          |
-|ATMD     |3795           |3749         |46           |98.79%            |0    |0.00%          |
+|ATMD     |3795           |3752         |43           |98.87%            |0    |0.00%          |
 |BMSK     |38             |38           |0            |100.00%           |0    |0.00%          |
 |BORG     |934            |931          |3            |99.68%            |0    |0.00%          |
 |CBLU     |952            |952          |0            |100.00%           |0    |0.00%          |
@@ -533,7 +533,7 @@
 
 
 <details>
-<summary>January Alpha (2015) (4,062 missing paths)</summary>
+<summary>January Alpha (2015) (4,046 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -543,7 +543,7 @@
 |ASEB     |105            |104          |1            |99.05%            |0    |0.00%          |
 |ASET     |478            |442          |36           |92.47%            |0    |0.00%          |
 |ASVA     |59             |59           |0            |100.00%           |0    |0.00%          |
-|ATMD     |3746           |3297         |449          |88.01%            |0    |0.00%          |
+|ATMD     |3746           |3313         |433          |88.44%            |0    |0.00%          |
 |BLOB     |1              |1            |0            |100.00%           |0    |0.00%          |
 |BORG     |294            |264          |30           |89.80%            |0    |0.00%          |
 |CBLU     |776            |776          |0            |100.00%           |0    |0.00%          |
