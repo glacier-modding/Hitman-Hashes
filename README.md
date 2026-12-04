@@ -2,7 +2,7 @@
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
 ![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.31%25-green.svg)
-![Formats Badge](https://img.shields.io/badge/Formats%20completed-28/71-blue.svg)
+![Formats Badge](https://img.shields.io/badge/Formats%20completed-29/71-blue.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.35%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.64%25-green.svg)
@@ -26,7 +26,7 @@
 |ALOC     |27529          |27032        |98.19%            |0    |0.00%          |
 |ASEB     |6194           |6171         |99.63%            |0    |0.00%          |
 |ASET     |14228          |14070        |98.89%            |0    |0.00%          |
-|ASVA     |290            |288          |99.31%            |0    |0.00%          |
+|ASVA     |290            |290          |100.00%           |0    |0.00%          |
 |ATMD     |18923          |17812        |94.13%            |0    |0.00%          |
 |BLOB     |1              |1            |100.00%           |0    |0.00%          |
 |BMSK     |61             |61           |100.00%           |0    |0.00%          |
@@ -297,7 +297,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (5,911 missing paths)</summary>
+<summary>HITMAN 3 (2021) (5,909 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -308,7 +308,7 @@
 |ALOC     |25775          |25540        |235          |99.09%            |0    |0.00%          |
 |ASEB     |5852           |5831         |21           |99.64%            |0    |0.00%          |
 |ASET     |12972          |12865        |107          |99.18%            |0    |0.00%          |
-|ASVA     |264            |262          |2            |99.24%            |0    |0.00%          |
+|ASVA     |264            |264          |0            |100.00%           |0    |0.00%          |
 |ATMD     |16490          |15938        |552          |96.65%            |0    |0.00%          |
 |BMSK     |57             |57           |0            |100.00%           |0    |0.00%          |
 |BORG     |7214           |6742         |472          |93.46%            |0    |0.00%          |
