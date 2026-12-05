@@ -30106,7 +30106,7 @@
   },
   {
     "hash": "0086E0757605249A",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/design/spatial.template?/spatialreference.entitytemplate].entitytype,[modules:/zextendedspatialsaveaspect.class].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30736,7 +30736,7 @@
   },
   {
     "hash": "00F8E20ECB8C1C6E",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/templates/levels/grog/grog_voodoo_hut_a.template?/grog_voodoo_throne.entitytemplate].entitytype,[modules:/zphysicssaveaspect.class].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {

@@ -352213,9 +352213,8 @@
   },
   {
     "hash": "001D46CFDF42CF7B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_walls_a.template?/basement_chamber_wall_section_e.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_chamber_wall_section_e",
     "subType": "template"
   },
   {
@@ -352400,9 +352399,8 @@
   },
   {
     "hash": "003359D925B3BBDD",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_rooms_a.template?/basement_tube_int_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_tube_int_a",
     "subType": "template"
   },
   {
@@ -352559,9 +352557,8 @@
   },
   {
     "hash": "000EA56CA3AB5101",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_rooms_a.template?/basement_chamber_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_chamber_a",
     "subType": "template"
   },
   {
@@ -352590,9 +352587,8 @@
   },
   {
     "hash": "00D231F5421D0522",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_rooms_a.template?/basement_chamber_b.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_chamber_b",
     "subType": "template"
   },
   {
@@ -353012,9 +353008,8 @@
   },
   {
     "hash": "008BE0700EF1334D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_walls_a.template?/basement_chamber_wall_section_h.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_chamber_wall_section_h",
     "subType": "template"
   },
   {
@@ -353067,9 +353062,8 @@
   },
   {
     "hash": "009905E27A5B9BDB",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_rooms_a.template?/basement_laboratory_int_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_laboratory_int_a",
     "subType": "template"
   },
   {
@@ -353489,9 +353483,8 @@
   },
   {
     "hash": "00A9A42DCAA2D98A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_walls_a.template?/basement_chamber_wall_section_f.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_chamber_wall_section_f",
     "subType": "template"
   },
   {
@@ -353635,9 +353628,8 @@
   },
   {
     "hash": "00F3D2E414DE2B55",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_rooms_a.template?/basement_laboratory_int_b.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_laboratory_int_b",
     "subType": "template"
   },
   {
@@ -353810,9 +353802,8 @@
   },
   {
     "hash": "009FA653C8454D53",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_walls_a.template?/basement_chamber_wall_section_g.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_chamber_wall_section_g",
     "subType": "template"
   },
   {
@@ -353835,9 +353826,8 @@
   },
   {
     "hash": "001A0094FC192C35",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_walls_a.template?/basement_chamber_wall_section_b.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_chamber_wall_section_b",
     "subType": "template"
   },
   {
@@ -354041,9 +354031,8 @@
   },
   {
     "hash": "00C494B0576BD807",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_rooms_a.template?/basement_laboratory_int_b_b.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_laboratory_int_b_b",
     "subType": "template"
   },
   {
@@ -354120,9 +354109,8 @@
   },
   {
     "hash": "0001CD0DF44497B2",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_rooms_a.template?/basement_laser_corridor.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_laser_corridor",
     "subType": "template"
   },
   {
@@ -354675,9 +354663,8 @@
   },
   {
     "hash": "00156A0A0923A99C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_rooms_a.template?/basement_laboratory_int_a_b.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_laboratory_int_a_b",
     "subType": "template"
   },
   {
@@ -354934,9 +354921,8 @@
   },
   {
     "hash": "00C7000A81BEED3F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_rooms_a.template?/basement_entrance_elevator.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_entrance_elevator",
     "subType": "template"
   },
   {
@@ -355085,9 +355071,8 @@
   },
   {
     "hash": "0065688A2D054177",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_walls_a.template?/basement_chamber_wall_section_d.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_chamber_wall_section_d",
     "subType": "template"
   },
   {
@@ -355176,9 +355161,8 @@
   },
   {
     "hash": "00A51F8ADDBA2C07",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_walls_a.template?/basement_chamber_wall_section_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_chamber_wall_section_a",
     "subType": "template"
   },
   {
@@ -355239,9 +355223,8 @@
   },
   {
     "hash": "00E07C23A250DE4F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/bulldog/filur_basement_rooms_a.template?/basement_corridor.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "basement_corridor",
     "subType": "template"
   },
   {
@@ -356685,9 +356668,8 @@
   },
   {
     "hash": "009507AADA23C73C",
-    "path": "",
+    "path": "[assembly:/_pro/design/spatial.template?/spatialcontainerentity.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "spatialcontainerentity",
     "subType": "template"
   },
   {
@@ -357296,9 +357278,8 @@
   },
   {
     "hash": "00C3366B33AEF9EE",
-    "path": "",
+    "path": "[assembly:/_pro/items/templates/accessories/cookies_greentini_a.template?/cookie_greentini_b_s.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "cookie_greentini_b_s",
     "subType": "template"
   },
   {
@@ -357501,9 +357482,8 @@
   },
   {
     "hash": "00272A2B70DF7C86",
-    "path": "",
+    "path": "[assembly:/_pro/items/templates/accessories/cookies_greentini_a.template?/cookie_greentini_v.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "cookie_greentini_v",
     "subType": "template"
   },
   {
@@ -358091,9 +358071,8 @@
   },
   {
     "hash": "0083D0A49914F381",
-    "path": "",
+    "path": "[assembly:/_pro/items/templates/accessories/cookies_greentini_a.template?/cookie_greentini_c.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "cookie_greentini_c",
     "subType": "template"
   },
   {
@@ -358364,9 +358343,8 @@
   },
   {
     "hash": "00A53B0E0C0B4F89",
-    "path": "",
+    "path": "[assembly:/_pro/items/templates/accessories/cookies_greentini_a.template?/cookie_greentini_c_s.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "cookie_greentini_c_s",
     "subType": "template"
   },
   {
@@ -358695,9 +358673,8 @@
   },
   {
     "hash": "00AD0C99A653DC41",
-    "path": "",
+    "path": "[assembly:/_pro/items/templates/accessories/cookies_greentini_a.template?/cookie_greentini_b.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "cookie_greentini_b",
     "subType": "template"
   },
   {
@@ -360589,9 +360566,8 @@
   },
   {
     "hash": "00E4E86287C06913",
-    "path": "",
+    "path": "[assembly:/_pro/items/templates/accessories/cookies_greentini_a.template?/cookie_greentini_v_s.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "cookie_greentini_v_s",
     "subType": "template"
   },
   {
@@ -361535,9 +361511,8 @@
   },
   {
     "hash": "0088AC4D231A7618",
-    "path": "",
+    "path": "[assembly:/_pro/items/templates/accessories/cookies_greentini_a.template?/cookie_bag_greentini_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "cookie_bag_greentini_a",
     "subType": "template"
   },
   {
@@ -361818,9 +361793,8 @@
   },
   {
     "hash": "00E2D1CFEA459096",
-    "path": "",
+    "path": "[assembly:/_pro/items/templates/accessories/cookies_greentini_a.template?/cookie_bag_greentini_open_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "cookie_bag_greentini_open_a",
     "subType": "template"
   },
   {
@@ -361957,9 +361931,8 @@
   },
   {
     "hash": "00CDCD79733DB95E",
-    "path": "",
+    "path": "[assembly:/_pro/design/spatial.template?/spatialreference.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "spatialreference",
     "subType": "template"
   },
   {
@@ -362006,9 +361979,8 @@
   },
   {
     "hash": "003EBA3053C45226",
-    "path": "",
+    "path": "[assembly:/_pro/design/spatial.template?/spatialcontainerproxy.entitytemplate].pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "spatialcontainerproxy",
     "subType": "template"
   },
   {
@@ -365593,9 +365565,8 @@
   },
   {
     "hash": "00EDE37BEBECC532",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_skull_torch_wall"
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_voodoo_hut_a.template?/grog_skull_torch_wall.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00D616F917029E37",
@@ -366082,9 +366053,8 @@
   },
   {
     "hash": "007B742BF263147E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_voodoo_gate"
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_voodoo_hut_a.template?/grog_voodoo_gate.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00E166AB6A6A7363",
@@ -366103,9 +366073,8 @@
   },
   {
     "hash": "003E73A8B769158E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_skull_torch"
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_voodoo_hut_a.template?/grog_skull_torch.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00710512C982E3FF",
@@ -366364,9 +366333,8 @@
   },
   {
     "hash": "00E54CDF5239C400",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_voodoo_hut_a_interior"
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_voodoo_hut_a.template?/grog_voodoo_hut_a_interior.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00ED5A0265B77AD0",
@@ -366644,9 +366612,8 @@
   },
   {
     "hash": "006B70A0A54F0CF6",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_voodoo_throne"
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_voodoo_hut_a.template?/grog_voodoo_throne.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "004E060ADE40A0CF",
@@ -366670,9 +366637,8 @@
   },
   {
     "hash": "0030A6CFA3FC6789",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_voodoo_hut_a_exterior"
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_voodoo_hut_a.template?/grog_voodoo_hut_a_exterior.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00FFA581121C7DF6",
@@ -366819,9 +366785,8 @@
   },
   {
     "hash": "000040017972DD75",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_voodoo_hut_a_patio_exterior"
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_voodoo_hut_a.template?/grog_voodoo_hut_a_patio_exterior.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0000EEC7384531FD",
@@ -366901,9 +366866,8 @@
   },
   {
     "hash": "0006923A9CFCF0EB",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_voodoo_hut_a_patio_interior"
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_voodoo_hut_a.template?/grog_voodoo_hut_a_patio_interior.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0082DDDD652923E6",
@@ -367291,9 +367255,8 @@
   },
   {
     "hash": "00FD9D6AA6568289",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_pirate_bar_a"
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_pirate_bar.template?/grog_pirate_bar_a.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00BCCBB44A4ED92C",
