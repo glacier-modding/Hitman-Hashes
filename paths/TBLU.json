@@ -355791,9 +355791,8 @@
   },
   {
     "hash": "007238CC58D099DF",
-    "path": "",
+    "path": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interpolationindicator.entitytemplate](indicator+[assembly:/_pro/items/geometry/keys/circuit_board_b.wl2?/circuit_board_b.prim].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "vrhelper_interpolationindicator",
     "subType": "template"
   },
   {
@@ -355913,9 +355912,8 @@
   },
   {
     "hash": "000749AE6794613C",
-    "path": "",
+    "path": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interpolationindicator.entitytemplate](indicator+[assembly:/_pro/items/geometry/quest/usbdongle_a.wl2?/usbdongle_a.prim].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "vrhelper_interpolationindicator",
     "subType": "template"
   },
   {
@@ -359934,9 +359932,8 @@
   },
   {
     "hash": "00D71A32667ACE09",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/kits/apartment/beachhouse_a.template?/beachhouse_interior_a_door_single.entitytemplate](door_type+[assembly:/_pro/environment/templates/kits/apartment/beachhouse_a.template?/beachhouse_interior_a_door_single_b.entitytemplate].entitytype).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "beachhouse_interior_a_door_single",
     "subType": "template"
   },
   {
@@ -364774,9 +364771,8 @@
   },
   {
     "hash": "00EC3543523B0E5B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "vrhelper_interpolationindicator"
+    "path": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interpolationindicator.entitytemplate](indicator+[assembly:/_pro/items/templates/melee/melee.template?/itemart_sabre_a.entitytemplate].entitytype).pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0007104DFB155DF7",
@@ -365567,9 +365563,8 @@
   },
   {
     "hash": "00A75E103860358B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "vrhelper_interpolationindicator"
+    "path": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interpolationindicator.entitytemplate](indicator+[assembly:/_pro/items/templates/quest/grog_et.template?/itemart_canvas dead_parrot.entitytemplate].entitytype).pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00114C459B0071A2",
@@ -365831,9 +365826,8 @@
   },
   {
     "hash": "003B298732D31078",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "vrhelper_interpolationindicator"
+    "path": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interpolationindicator.entitytemplate](indicator+[assembly:/_pro/items/templates/melee/melee.template?/itemart_rumbottle_b.entitytemplate].entitytype).pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00A389ED9AE05354",
