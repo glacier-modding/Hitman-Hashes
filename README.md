@@ -6,7 +6,7 @@
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.35%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.64%25-green.svg)
-![H3 Badge](https://img.shields.io/badge/H3%20Completion-99.45%25-green.svg)
+![H3 Badge](https://img.shields.io/badge/H3%20Completion-99.46%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.31%25-red.svg)
 ![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.58%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
@@ -51,7 +51,7 @@
 |GIDX     |1              |1            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |100.00%           |0    |0.00%          |
 |JSON     |3355           |3136         |93.47%            |19   |0.57%          |
-|LINE     |34445          |33286        |96.64%            |0    |0.00%          |
+|LINE     |34445          |33318        |96.73%            |0    |0.00%          |
 |LOCM     |18             |16           |88.89%            |0    |0.00%          |
 |LOCR     |10564          |7497         |70.97%            |0    |0.00%          |
 |MATB     |5995           |5941         |99.10%            |8    |0.13%          |
@@ -297,7 +297,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (5,017 missing paths)</summary>
+<summary>HITMAN 3 (2021) (4,985 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -331,7 +331,7 @@
 |GFXV     |270            |270          |0            |100.00%           |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |JSON     |1619           |1619         |0            |100.00%           |0    |0.00%          |
-|LINE     |12775          |12665        |110          |99.14%            |0    |0.00%          |
+|LINE     |12775          |12697        |78           |99.39%            |0    |0.00%          |
 |LOCR     |849            |849          |0            |100.00%           |0    |0.00%          |
 |MATB     |5789           |5736         |53           |99.08%            |8    |0.14%          |
 |MATE     |865            |864          |1            |99.88%            |0    |0.00%          |
