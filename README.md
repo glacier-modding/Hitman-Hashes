@@ -1,12 +1,12 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.35%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.36%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-29/71-blue.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
 ![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.35%25-yellow.svg)
 ![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.64%25-green.svg)
-![H3 Badge](https://img.shields.io/badge/H3%20Completion-99.43%25-green.svg)
+![H3 Badge](https://img.shields.io/badge/H3%20Completion-99.45%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.31%25-red.svg)
 ![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.58%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
@@ -51,7 +51,7 @@
 |GIDX     |1              |1            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |100.00%           |0    |0.00%          |
 |JSON     |3355           |3136         |93.47%            |19   |0.57%          |
-|LINE     |34445          |33065        |95.99%            |0    |0.00%          |
+|LINE     |34445          |33286        |96.64%            |0    |0.00%          |
 |LOCM     |18             |16           |88.89%            |0    |0.00%          |
 |LOCR     |10564          |7497         |70.97%            |0    |0.00%          |
 |MATB     |5995           |5941         |99.10%            |8    |0.13%          |
@@ -69,9 +69,9 @@
 |RTLV     |154            |150          |97.40%            |2    |1.30%          |
 |SCDA     |956            |918          |96.03%            |0    |0.00%          |
 |SDEF     |518            |516          |99.61%            |0    |0.00%          |
-|TBLU     |61589          |61284        |99.50%            |274  |0.44%          |
+|TBLU     |61589          |61285        |99.51%            |273  |0.44%          |
 |TELI     |65725          |42679        |64.94%            |0    |0.00%          |
-|TEMP     |92714          |91900        |99.12%            |362  |0.39%          |
+|TEMP     |92714          |91901        |99.12%            |361  |0.39%          |
 |TEXD     |51527          |49938        |96.92%            |7    |0.01%          |
 |TEXT     |46904          |45339        |96.66%            |7    |0.01%          |
 |UICB     |486            |485          |99.79%            |0    |0.00%          |
@@ -297,7 +297,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (5,240 missing paths)</summary>
+<summary>HITMAN 3 (2021) (5,017 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -331,7 +331,7 @@
 |GFXV     |270            |270          |0            |100.00%           |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |JSON     |1619           |1619         |0            |100.00%           |0    |0.00%          |
-|LINE     |12775          |12444        |331          |97.41%            |0    |0.00%          |
+|LINE     |12775          |12665        |110          |99.14%            |0    |0.00%          |
 |LOCR     |849            |849          |0            |100.00%           |0    |0.00%          |
 |MATB     |5789           |5736         |53           |99.08%            |8    |0.14%          |
 |MATE     |865            |864          |1            |99.88%            |0    |0.00%          |
@@ -348,8 +348,8 @@
 |RTLV     |143            |143          |0            |100.00%           |0    |0.00%          |
 |SCDA     |797            |797          |0            |100.00%           |0    |0.00%          |
 |SDEF     |513            |513          |0            |100.00%           |0    |0.00%          |
-|TBLU     |57963          |57820        |143          |99.75%            |143  |0.25%          |
-|TEMP     |86788          |86472        |316          |99.64%            |200  |0.23%          |
+|TBLU     |57963          |57821        |142          |99.76%            |142  |0.24%          |
+|TEMP     |86788          |86473        |315          |99.64%            |199  |0.23%          |
 |TEXD     |42103          |41385        |718          |98.29%            |7    |0.02%          |
 |TEXT     |43284          |42547        |737          |98.30%            |7    |0.02%          |
 |UICB     |313            |313          |0            |100.00%           |0    |0.00%          |
