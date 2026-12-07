@@ -39776,7 +39776,7 @@
   },
   {
     "hash": "00536CE223EBD1E1",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/decorative/party_balloons_a.wl2?/party_balloon_d.prim].entitytype,[modules:/zclothcustommeshentity.class].entitytype).pc_entitytype",
     "gameFlags": 12
   },
   {
@@ -70701,7 +70701,7 @@
   },
   {
     "hash": "001E78448EE76536",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[assembly:/_pro/environment/geometry/props/paintings/motivational_posters_a.wl2?/motivational_poster_a_frameless.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {

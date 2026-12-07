@@ -410521,9 +410521,8 @@
   },
   {
     "hash": "00BB286AFF27CD68",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/party_balloons_a.wl2?/party_balloon_d.prim].pc_entitytype",
     "gameFlags": 12,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -525732,10 +525731,9 @@
   },
   {
     "hash": "00221819717FA110",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_11_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "00E698950229E464",
@@ -525752,10 +525750,9 @@
   },
   {
     "hash": "003394386E0A2551",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_1_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "0081B6CBE1877ACE",
@@ -525801,9 +525798,8 @@
   },
   {
     "hash": "00BC04EF2EB26032",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_10_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -525826,10 +525822,9 @@
   },
   {
     "hash": "00467F7CAA14877A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_5_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "007FEBF31EC8F75B",
@@ -526049,9 +526044,8 @@
   },
   {
     "hash": "008565D031E9DF2B",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_14_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -526170,10 +526164,9 @@
   },
   {
     "hash": "00F939CEDBB4120E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_9_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "008F5E1FBB888277",
@@ -526305,9 +526298,8 @@
   },
   {
     "hash": "00C6027C24D6C36D",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_8_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -526912,9 +526904,8 @@
   },
   {
     "hash": "003B98DFF3502687",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_2_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -526931,10 +526922,9 @@
   },
   {
     "hash": "00AC17F1A6720CB7",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_7_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "007673B3C17F8314",
@@ -526968,10 +526958,9 @@
   },
   {
     "hash": "00F86B5E7DCA4B41",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_4_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "009B1635CE753439",
@@ -527307,10 +527296,9 @@
   },
   {
     "hash": "001E68D4F0487B2F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/shopping_bags_a_destructible.wl2?/shoppingbag_d_00_rigidbody.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "shoppingbag_d_00_rigidbody"
+    "subType": "template"
   },
   {
     "hash": "001D3F6A5413BFD5",
@@ -527320,10 +527308,9 @@
   },
   {
     "hash": "00BC41787C7FBE1E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_2_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "006E904C06618D61",
@@ -527815,9 +527802,8 @@
   },
   {
     "hash": "007CBB2C398DA07B",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_4_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -527948,10 +527934,9 @@
   },
   {
     "hash": "004E443F125D3C32",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_16_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "00B1AB64EA6A31DF",
@@ -528015,9 +528000,8 @@
   },
   {
     "hash": "00CD4FAC73EC17B1",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_9_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -528605,9 +528589,8 @@
   },
   {
     "hash": "0000044B9653DAE3",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_12_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -529033,10 +529016,9 @@
   },
   {
     "hash": "006BADDB4B07893C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/shopping_bags_a_destructible.wl2?/shoppingbag_b_00_rigidbody.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "shoppingbag_b_00_rigidbody"
+    "subType": "template"
   },
   {
     "hash": "00491CB69EEE470C",
@@ -529202,17 +529184,15 @@
   },
   {
     "hash": "007933C600429560",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_12_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "00DB0D83D4826A6B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_13_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "0063F1C17B9D5475",
@@ -529294,9 +529274,8 @@
   },
   {
     "hash": "00EE7F8952FF13FA",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_1_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -529403,9 +529382,8 @@
   },
   {
     "hash": "00B6A153BB9DAEBE",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_15_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -529596,10 +529574,9 @@
   },
   {
     "hash": "00D72BD4B3D7EC6B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_14_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "00E222E4E97DA4EC",
@@ -529693,10 +529670,9 @@
   },
   {
     "hash": "00C424389BEF5FBD",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_15_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "0006ADCBD0BFBF79",
@@ -529712,9 +529688,8 @@
   },
   {
     "hash": "005F370BC94BED42",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_5_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -529996,9 +529971,8 @@
   },
   {
     "hash": "00072DBF184FEDF2",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_3_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -530298,10 +530272,9 @@
   },
   {
     "hash": "00C857633734DE81",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_3_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "00DB2E2A841D525D",
@@ -530575,10 +530548,9 @@
   },
   {
     "hash": "00869A4AD8590EB4",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_8_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "009B7F1E6B108FC9",
@@ -530768,9 +530740,8 @@
   },
   {
     "hash": "00496E1671BD51E5",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_16_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -530805,9 +530776,8 @@
   },
   {
     "hash": "00FDC08B88A91953",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_6_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -530849,9 +530819,8 @@
   },
   {
     "hash": "00E126CC1A2CA01F",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_7_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -531108,10 +531077,9 @@
   },
   {
     "hash": "003E32655CA74605",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_6_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "009C7FABAF48D68B",
@@ -531223,9 +531191,8 @@
   },
   {
     "hash": "0038CAAE35BA702C",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_13_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -531278,9 +531245,8 @@
   },
   {
     "hash": "002ABEF745A36B2C",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_baiju_unique.template?/setpiecehelper_baiju_fightschedule_nametag.entitytemplate](geometry+[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_11_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "setpiecehelper_baiju_fightschedule_nametag",
     "subType": "template"
   },
   {
@@ -531400,10 +531366,9 @@
   },
   {
     "hash": "0053FC5FA8EB485C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/tournament_bracket_board_a.wl2?/tournament_bracket_10_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "geometry"
+    "subType": "template"
   },
   {
     "hash": "002457E9970E7903",
@@ -541540,7 +541505,7 @@
   },
   {
     "hash": "008326D38FD1F4EA",
-    "path": "",
+    "path": "[assembly:/_pro/vehicles/geometry/drone_industrial_a/drone_industrial_a.wl2?/drone_industrial_a_body.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -552011,9 +551976,8 @@
   },
   {
     "hash": "00B4CBE08BF7B6EC",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_pathblocker_slum_workshop.template?/grog_pathblocker_slum_workshop.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "grog_pathblocker_slum_workshop",
     "subType": "template"
   },
   {

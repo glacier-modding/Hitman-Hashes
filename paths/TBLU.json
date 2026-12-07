@@ -364655,9 +364655,8 @@
   },
   {
     "hash": "002FF1F983599A18",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_pathblocker_slum_workshop"
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_pathblocker_slum_workshop.template?/grog_pathblocker_slum_workshop.entitytemplate].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "002EC7C84DAC92D5",
@@ -367424,8 +367423,7 @@
   },
   {
     "hash": "00E9D585024B86D0",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "geomentity01"
+    "path": "[assembly:/_pro/environment/geometry/props/paintings/motivational_posters_a.wl2?/motivational_poster_a_frameless.prim](materials).pc_entityblueprint",
+    "gameFlags": 8
   }
 ]
