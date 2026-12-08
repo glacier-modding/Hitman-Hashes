@@ -2,7 +2,7 @@
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
 ![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.39%25-green.svg)
-![Formats Badge](https://img.shields.io/badge/Formats%20completed-29/71-blue.svg)
+![Formats Badge](https://img.shields.io/badge/Formats%20completed-30/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-94.36%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-60.31%25-red.svg)
@@ -37,7 +37,7 @@
 |CPPT     |2888           |2887         |1            |99.97%            |1    |0.03%          |
 |CRMD     |62             |62           |0            |100.00%           |0    |0.00%          |
 |DITL     |4              |4            |0            |100.00%           |0    |0.00%          |
-|DLGE     |56169          |56168        |1            |100.00%           |0    |0.00%          |
+|DLGE     |56169          |56169        |0            |100.00%           |0    |0.00%          |
 |DSWB     |5              |5            |0            |100.00%           |0    |0.00%          |
 |ECPB     |3028           |3013         |15           |99.50%            |0    |0.00%          |
 |ECPT     |3028           |3013         |15           |99.50%            |0    |0.00%          |
@@ -484,7 +484,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (4,615 missing paths)</summary>
+<summary>HITMAN 3 (2021) (4,614 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -505,7 +505,7 @@
 |CPPT     |1840           |1839         |1            |99.95%            |1    |0.05%          |
 |CRMD     |49             |49           |0            |100.00%           |0    |0.00%          |
 |DITL     |4              |4            |0            |100.00%           |0    |0.00%          |
-|DLGE     |55597          |55596        |1            |100.00%           |0    |0.00%          |
+|DLGE     |55597          |55597        |0            |100.00%           |0    |0.00%          |
 |DSWB     |5              |5            |0            |100.00%           |0    |0.00%          |
 |ECPB     |3026           |3011         |15           |99.50%            |0    |0.00%          |
 |ECPT     |3026           |3011         |15           |99.50%            |0    |0.00%          |
