@@ -1849121,9 +1849121,8 @@
   },
   {
     "hash": "004C1CC533271CEE",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/basementtone_loop.wav](default,964626362).pc_wem",
     "gameFlags": 8,
-    "hint": "sound/wwise/originals/voices/unknown/play_basementtone_3d.wav",
     "wemId": "964626362"
   },
   {
@@ -2146043,7 +2146042,7 @@
   },
   {
     "hash": "00213F0A9698F2C3",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/et_pomada/et_pomada_target_walkout_music.wav](default,554949840).pc_wem",
     "gameFlags": 8,
     "wemId": "554949840"
   },
@@ -2146091,7 +2146090,7 @@
   },
   {
     "hash": "00647F9FD3A4E3A6",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/et_pomada/pomada_exit_ring.wav](default,987367669).pc_wem",
     "gameFlags": 8,
     "wemId": "987367669"
   },
