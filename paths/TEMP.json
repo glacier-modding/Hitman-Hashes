@@ -525743,10 +525743,9 @@
   },
   {
     "hash": "00839229E0A9DFDA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/shopping_bags_a_destructible.wl2?/gift_box_e_00_rigidbody.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "gift_box_e_00_rigidbody"
+    "subType": "template"
   },
   {
     "hash": "003394386E0A2551",
@@ -526188,10 +526187,9 @@
   },
   {
     "hash": "00BB95136F0F6D67",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/shopping_bags_a_destructible.wl2?/shoppingbag_a_00_rigidbody.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "shoppingbag_a_00_rigidbody"
+    "subType": "template"
   },
   {
     "hash": "004E92D9E2ED36C4",
@@ -526291,10 +526289,9 @@
   },
   {
     "hash": "001C7E960A722AEF",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/shopping_bags_a_destructible.wl2?/gift_box_a_00_rigidbody.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "gift_box_a_00_rigidbody"
+    "subType": "template"
   },
   {
     "hash": "00C6027C24D6C36D",
@@ -527169,10 +527166,9 @@
   },
   {
     "hash": "00B95AF0089212F8",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/shopping_bags_a_destructible.wl2?/gift_box_h_00_rigidbody.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "gift_box_h_00_rigidbody"
+    "subType": "template"
   },
   {
     "hash": "0039FDDB473042B0",
@@ -527440,10 +527436,9 @@
   },
   {
     "hash": "0024F2ED87B02356",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/shopping_bags_a_destructible.wl2?/gift_box_i_00_rigidbody.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "gift_box_i_00_rigidbody"
+    "subType": "template"
   },
   {
     "hash": "0053A37BE3182D7A",
@@ -528540,10 +528535,9 @@
   },
   {
     "hash": "00E50B7ADCA21537",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/shopping_bags_a_destructible.wl2?/gift_box_d_00_rigidbody.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "gift_box_d_00_rigidbody"
+    "subType": "template"
   },
   {
     "hash": "00A9668C4C01B2F1",
@@ -530085,10 +530079,9 @@
   },
   {
     "hash": "00B54D86ECFC83A5",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/shopping_bags_a_destructible.wl2?/gift_box_c_00_rigidbody.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "gift_box_c_00_rigidbody"
+    "subType": "template"
   },
   {
     "hash": "00060C46AF892B63",
@@ -531468,10 +531461,9 @@
   },
   {
     "hash": "00232B6759305573",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/decorative/shopping_bags_a_destructible.wl2?/gift_box_g_00_rigidbody.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "gift_box_g_00_rigidbody"
+    "subType": "template"
   },
   {
     "hash": "00AB0DAB06AD7C66",
@@ -553030,9 +553022,8 @@
   },
   {
     "hash": "009B42DDF4C09E0F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/paintings/motivational_posters_a.wl2?/motivational_poster_a_frameless.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -553073,9 +553064,8 @@
   },
   {
     "hash": "0068877F1B97F381",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_skull_cave_exterior.template?/grog_skull_cave_exterior.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "grog_skull_cave_exterior",
     "subType": "template"
   },
   {
@@ -553472,9 +553462,8 @@
   },
   {
     "hash": "00D8387662C3491F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_skull_cave_interior.template?/grog_skull_cave_interior.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "grog_skull_cave_interior",
     "subType": "template"
   },
   {
