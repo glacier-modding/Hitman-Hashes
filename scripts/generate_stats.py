@@ -138,6 +138,7 @@ def generate_statistics_table():
             file_type,
             stats['total_resources'],
             stats['correct_paths'],
+            stats['total_resources'] - stats['correct_paths'],
             f"{stats['correct_percentage']:.2f}%",
             stats['hints'],
             f"{stats['hint_percentage']:.2f}%"
@@ -145,7 +146,7 @@ def generate_statistics_table():
         value_matrix.append(row)
 
     writer = MarkdownTableWriter(
-        headers = ["File Type", "Total Resources", "Correct Paths", "Correct Percentage", "Hints", "Hint Percentage"],
+        headers = ["File Type", "Total Resources", "Correct Paths", "Missing Paths", "Correct Percentage", "Hints", "Hint Percentage"],
         value_matrix=value_matrix,
         column_styles = [
             Style(align="left"),
