@@ -48601,15 +48601,13 @@
   },
   {
     "hash": "0061370103B118E2",
-    "path": "",
-    "gameFlags": 10,
-    "hint": "play_door_wooden_old_close"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_wooden_old/play_door_wooden_old_close.wwiseevent].pc_wwisebank",
+    "gameFlags": 10
   },
   {
     "hash": "00273E38A5FD0CEA",
-    "path": "",
-    "gameFlags": 10,
-    "hint": "play_door_wooden_old_open"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_wooden_old/play_door_wooden_old_open.wwiseevent].pc_wwisebank",
+    "gameFlags": 10
   },
   {
     "hash": "00280817A932B611",
@@ -137426,9 +137424,8 @@
   },
   {
     "hash": "000DA752915DAD1E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_act_gasping_mr"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_clapping/play_act_gasping_mr.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "007CBA596CB85A78",
@@ -137673,9 +137670,8 @@
   },
   {
     "hash": "0013060C8E2C4346",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_act_clapping_fr_02"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_clapping/play_act_clapping_fr_02.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "006F11B6E78ACC14",
@@ -137731,9 +137727,8 @@
   },
   {
     "hash": "009725E647C14265",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_act_clapping_mr_02"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_clapping/play_act_clapping_mr_02.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00D2B0E2A4F9A730",
@@ -137946,9 +137941,8 @@
   },
   {
     "hash": "00091496AD955918",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_act_clapping_mr_01"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_clapping/play_act_clapping_mr_01.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "002CCC3AE951029D",
@@ -138037,9 +138031,8 @@
   },
   {
     "hash": "00C8142E1A34DB1A",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "stop_act_clapping_mr_01"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_clapping/stop_act_clapping_mr_01.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "001193B58D594AFE",
@@ -138258,9 +138251,8 @@
   },
   {
     "hash": "00D813D252B44843",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_act_gasping_fr"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_clapping/play_act_gasping_fr.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00E575129DBF808C",
@@ -138399,15 +138391,13 @@
   },
   {
     "hash": "00B25D7C9AB5DF86",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "stop_act_clapping_fr_01"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_clapping/stop_act_clapping_fr_01.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0098E27158C11C71",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_act_clapping_fr_01"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_clapping/play_act_clapping_fr_01.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00EFADC4E7E32D10",
@@ -138461,9 +138451,8 @@
   },
   {
     "hash": "00E9E95833635974",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_amb_bg_bellini_mirrorhouse_empty_lp"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/mirrorhouse/play_amb_bg_bellini_mirrorhouse_empty_lp.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00F4370EED6FD73B",
@@ -138545,9 +138534,8 @@
   },
   {
     "hash": "00F1E438FF96EE27",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_amb_bg_bellini_mirrorhouse_outside_lp"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/mirrorhouse/play_amb_bg_bellini_mirrorhouse_outside_lp.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00D2AC891AB80C5C",
@@ -138562,9 +138550,8 @@
   },
   {
     "hash": "0078287530898875",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "fol_bellini_mirrorkill"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_mirrorkill/fol_bellini_mirrorkill.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00C890517EE68029",
@@ -138594,9 +138581,8 @@
   },
   {
     "hash": "008D699CE8C15121",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_et_bellini_assistant_teleport"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/belliniassistant/play_et_bellini_assistant_teleport.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "009AFF0946CAA5DE",
@@ -138625,9 +138611,8 @@
   },
   {
     "hash": "00BA7E8BC2DD4E18",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_amb_bg_bellini_mirrormaze_baseloop"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/mirrormaze/play_amb_bg_bellini_mirrormaze_baseloop.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "006488EE68655FB0",
@@ -138642,15 +138627,13 @@
   },
   {
     "hash": "007F33F89FC57BD4",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_amb_moms_restaurant_music_lp"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/momsrestaurant/play_amb_moms_restaurant_music_lp.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0079E0F521E34A9D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_amb_ha_bellini_mirrorhouse_empty_lp"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/mirrorhouse/play_amb_ha_bellini_mirrorhouse_empty_lp.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0036D09D75EFB90C",
@@ -138829,9 +138812,8 @@
   },
   {
     "hash": "00A21C659BB6C377",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_et_filur_dictaphone_beep_start"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_dictaphone/play_et_filur_dictaphone_beep_start.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00BA2C5C41DA1980",
@@ -138894,9 +138876,8 @@
   },
   {
     "hash": "00F5F9DD0376083E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_et_filur_dictaphone_beep_stop"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/animation/acts/fol_dictaphone/play_et_filur_dictaphone_beep_stop.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00C4D57686DDCCDE",
@@ -139020,9 +139001,8 @@
   },
   {
     "hash": "008BEF3954DD1099",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_hut_classical_hiphop"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_environmentmusic/sfx_environmentmusic_props/greentini/play_hut_classical_hiphop.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "004D79C0B59514A9",
@@ -139351,9 +139331,8 @@
   },
   {
     "hash": "003D29B3495A067E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_spyglass_enable"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_rockydugong/et_grog/gameplay/play_spyglass_enable.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00B481377C02D05B",
@@ -139406,9 +139385,8 @@
   },
   {
     "hash": "00E4986E883C3FFA",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_amb_pos_grog_graveyard_oneshots"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_rockydugong/et_grog/amb/pos/play_amb_pos_grog_graveyard_oneshots.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00B3830132EBBD19",
@@ -139445,9 +139423,8 @@
   },
   {
     "hash": "0067BE62B611E537",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_spyglass_disable"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_rockydugong/et_grog/gameplay/play_spyglass_disable.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00CE0571F38F77B1",
@@ -139480,9 +139457,8 @@
   },
   {
     "hash": "0097D4D6A6BC3E25",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_gramophone_content_music_grog"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_environmentmusic/sfx_environmentmusic_props/grog/play_gramophone_content_music_grog.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00D7C054DC9ED714",
