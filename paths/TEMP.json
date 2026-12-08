@@ -539159,9 +539159,8 @@
   },
   {
     "hash": "006E681C32B58D4F",
-    "path": "",
+    "path": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interactionpackage_usbport.entitytemplate](itemmesh+[assembly:/_pro/items/geometry/quest/usbdongle_a.wl2?/usbdongle_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "vrhelper_interactionpackage_usbport",
     "subType": "template"
   },
   {
@@ -539800,9 +539799,8 @@
   },
   {
     "hash": "0054D4B9FC4344B3",
-    "path": "",
+    "path": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interaction_insertiteminto.entitytemplate](itemmesh+[assembly:/_pro/items/geometry/quest/usbdongle_a.wl2?/usbdongle_a.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "vrhelper_interaction_insertiteminto",
     "subType": "template"
   },
   {
@@ -539879,9 +539877,8 @@
   },
   {
     "hash": "00E05B47C77BF8DB",
-    "path": "",
+    "path": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interaction_insertiteminto.entitytemplate](itemmesh+[assembly:/_pro/items/geometry/keys/circuit_board_b.wl2?/circuit_board_b.prim].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "vrhelper_interaction_insertiteminto",
     "subType": "template"
   },
   {
@@ -550552,9 +550549,8 @@
   },
   {
     "hash": "00173FE8EB76B326",
-    "path": "",
+    "path": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interaction_insertiteminto.entitytemplate](itemmesh+[assembly:/_pro/items/templates/melee/melee.template?/itemart_rumbottle_b.entitytemplate].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "vrhelper_interaction_insertiteminto",
     "subType": "template"
   },
   {
@@ -550656,9 +550652,8 @@
   },
   {
     "hash": "007D421DD984C35B",
-    "path": "",
+    "path": "[assembly:/_pro/design/gamecore/vrhelpers.template?/vrhelper_interaction_manipulatewithitem.entitytemplate](indicator+[assembly:/_pro/items/templates/quest/grog_et.template?/itemart_canvas dead_parrot.entitytemplate].entitytype).pc_entitytype",
     "gameFlags": 8,
-    "hint": "vrhelper_interaction_manipulatewithitem",
     "subType": "template"
   },
   {
