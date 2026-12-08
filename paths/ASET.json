@@ -69611,7 +69611,7 @@
   },
   {
     "hash": "00214AF7824A1207",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/studio_desk_a.wl2?/studio_desk_a.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69656,7 +69656,7 @@
   },
   {
     "hash": "0079EDE28335ACB3",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/studio_desk_a.wl2?/studio_desk_a.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69711,7 +69711,7 @@
   },
   {
     "hash": "006DBE51F5D9D63D",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/furniture/sports_locker_a.wl2?/sports_locker_b.mat].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {
@@ -69801,7 +69801,7 @@
   },
   {
     "hash": "0044B45DAF6A9508",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/furniture/sports_locker_a.wl2?/sports_locker_b.prim](materials).entitytype,[modules:/zexplosionblockeraspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
   },
   {

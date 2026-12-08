@@ -485319,10 +485319,9 @@
   },
   {
     "hash": "00B96D90F7957ECB",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/sculptures/colombia_delgado_statue_a.wl2?/delgado_statue_a.prim].pc_entitytype",
     "gameFlags": 12,
-    "subType": "template",
-    "hint": "colombia_delgado_statue_a"
+    "subType": "template"
   },
   {
     "hash": "00B9C3861A36E60C",
@@ -537263,10 +537262,9 @@
   },
   {
     "hash": "003FB96BECE5F308",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/kits/bulldog/filur_mansion_ext_kit_midwalls_and_ledges_a.wl2?/a_ext_stairs_2x1_blank_filur_a.prim].pc_entitytype",
     "gameFlags": 8,
-    "subType": "template",
-    "hint": "a_ext_stairs_2x1_blank_filur_a"
+    "subType": "template"
   },
   {
     "hash": "006DD3D602471A30",
@@ -539338,9 +539336,8 @@
   },
   {
     "hash": "008A3DC271F98CB9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/studio_desk_a.wl2?/studio_desk_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -539436,9 +539433,8 @@
   },
   {
     "hash": "00388AF6BBAAC5B9",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/sports_locker_a.wl2?/sports_locker_b.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -542672,7 +542668,7 @@
   },
   {
     "hash": "00EDB56A34619773",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/ventilation_unit_atrium_a_greentini.wl2?/ventilation_unit_atrium_greentini_a_keyboard_shelf.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -543035,7 +543031,7 @@
   },
   {
     "hash": "00336D0C2EF0625F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/ventilation_unit_atrium_a_greentini.wl2?/ventilation_unit_atrium_greentini_a.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -545678,7 +545674,7 @@
   },
   {
     "hash": "00BB185A70242D51",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/ventilation_unit_atrium_a_greentini.wl2?/ventilation_unit_atrium_greentini_b.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -546225,7 +546221,7 @@
   },
   {
     "hash": "00E2182977E7EEA0",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/ventilation_unit_atrium_a_greentini.wl2?/ventilation_unit_atrium_greentini_a_fan.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },

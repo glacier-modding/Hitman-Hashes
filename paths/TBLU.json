@@ -355639,9 +355639,8 @@
   },
   {
     "hash": "005CCC66DF3F1F5D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/sports_locker_a.wl2?/sports_locker_b.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -356088,9 +356087,8 @@
   },
   {
     "hash": "0071A735344FF276",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/furniture/studio_desk_a.wl2?/studio_desk_a.prim](materials).pc_entityblueprint",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {

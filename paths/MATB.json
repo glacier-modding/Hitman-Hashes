@@ -27978,9 +27978,8 @@
   },
   {
     "hash": "0090FA3DA6163D66",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "balls"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/baiju/competitorc/materials/balls.mi].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00227EE3CB2EF7FE",
@@ -27989,9 +27988,8 @@
   },
   {
     "hash": "00ECDD5DB8407D6B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "fem_reg_head_competitor_c"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/baiju/competitorc/materials/fem_reg_head_competitor_c.mi].pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "0005C34794DA972E",
@@ -28694,7 +28692,7 @@
   },
   {
     "hash": "00A3A3175244A263",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/greentini/elliot_gunk/male_reg_head_elliot_gunk.mi].pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -28754,7 +28752,7 @@
   },
   {
     "hash": "006E5B8A0A530743",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/greentini/cordell/male_reg_head_cordell_cameo.mi].pc_entityblueprint",
     "gameFlags": 8
   },
   {

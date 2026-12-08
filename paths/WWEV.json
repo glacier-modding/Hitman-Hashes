@@ -57791,9 +57791,8 @@
   },
   {
     "hash": "00B6128541F8CCAC",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_sfx_amb_ha_rat_walkway_walla_02_lp"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_rat/mission_rat/rat_walkways/rat_walkways_ha/play_sfx_amb_ha_rat_walkway_walla_02_lp.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00F1AEE06B067A70",
@@ -138423,9 +138422,8 @@
   },
   {
     "hash": "00D693D32BE1F5DB",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_cc_dream_world"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/ingame_music_event/musiccore_bellini/play_cc_dream_world.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0059CFD6FCDDA4F7",
@@ -138456,9 +138454,8 @@
   },
   {
     "hash": "00F4370EED6FD73B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_composition_bellini"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/ingame_music_event/musiccore_bellini/play_composition_bellini.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "008E4227D27314F3",
@@ -138508,9 +138505,8 @@
   },
   {
     "hash": "0044FA84EB168B69",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "mtl_c04_stop_moment_bellini"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/ingame_music_event/musiccore_bellini/mtl_c04_stop_moment_bellini.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00B7DEE306D85313",
@@ -138539,9 +138535,8 @@
   },
   {
     "hash": "00D2AC891AB80C5C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_c04_moment_bellini"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/ingame_music_event/musiccore_bellini/play_c04_moment_bellini.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00CB4E4D5A58E85A",
@@ -139006,9 +139001,8 @@
   },
   {
     "hash": "004D79C0B59514A9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_cigarette_stuboutfoot_01"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/_test/_test_henriette/acts/play_cigarette_stuboutfoot_01.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00C5D75FE4ABC77F",
@@ -139098,9 +139092,8 @@
   },
   {
     "hash": "00CD5C15D4F2079D",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_sfx_ginandjuice_blender"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/stingray/et_greentini/ginandjuice/play_sfx_ginandjuice_blender.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "009C9C42EE9524B1",
@@ -139307,9 +139300,8 @@
   },
   {
     "hash": "0085252525C0D500",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_grog_cc_intro"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/ingame_music_event/musiccore_s3_live/cc/et_grog/play_grog_cc_intro.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00246D4593FDF19C",
@@ -139451,9 +139443,8 @@
   },
   {
     "hash": "00EE2AD2B5DB8FBA",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_grog_thicketburn_lp"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_3d_loop/sfx_unique_3d_loop/et_grog/play_grog_thicketburn_lp.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0097D4D6A6BC3E25",
