@@ -95313,9 +95313,8 @@
   },
   {
     "hash": "00713425790B5EFA",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "fem_reg_head_competitor_c"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/baiju/competitorc/materials/fem_reg_head_competitor_c.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00D9F0DF7744921B",
@@ -95339,9 +95338,8 @@
   },
   {
     "hash": "003DA222382BB4DB",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "balls"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/baiju/competitorc/materials/balls.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "002951FF0C708C70",
@@ -95463,9 +95461,8 @@
   },
   {
     "hash": "007A918B57CF5097",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "hairstrap"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/baiju/competitorc/materials/hairstrap.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00CC4C644CCDC926",
@@ -96830,9 +96827,8 @@
   },
   {
     "hash": "00FD9E6BC9BEB21B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_greentini_cordell_colar"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/greentini/cordell/male_reg_greentini_cordell_colar.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00D4F9EF39EF273C",
@@ -96884,9 +96880,8 @@
   },
   {
     "hash": "0045E848ECF8C808",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_greentini_cordell_pants_dcl"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/greentini/cordell/male_reg_greentini_cordell_pants_dcl.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0039D110AC6AA4AF",
@@ -96931,9 +96926,8 @@
   },
   {
     "hash": "0046C76E883BD5C9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_head_elliot_gunk"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/greentini/elliot_gunk/male_reg_head_elliot_gunk.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00AF376F07D8C7BD",
@@ -96943,15 +96937,13 @@
   },
   {
     "hash": "00FDED10976CA2C9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_head_cordell_cameo"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/greentini/cordell/male_reg_head_cordell_cameo.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0031853DF9EC8FEF",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_greentini_cordell_shirt"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/greentini/cordell/male_reg_greentini_cordell_shirt.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00AC8CB04FA54A7F",
@@ -97076,9 +97068,8 @@
   },
   {
     "hash": "00C3E2129E76EB55",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_greentini_cordell_necklace"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/greentini/cordell/male_reg_greentini_cordell_necklace.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00ADF60219795F5B",
@@ -97242,9 +97233,8 @@
   },
   {
     "hash": "00658651DB208FB0",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_greentini_cordell_pants"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/greentini/cordell/male_reg_greentini_cordell_pants.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00CC20F206D9E837",
@@ -97519,9 +97509,8 @@
   },
   {
     "hash": "001DFF6F88097EA4",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "male_reg_head_jacksepticeye"
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/shamrock/jacksepticeye/male_reg_head_jacksepticeye.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "003BD4473DD8D33A",
