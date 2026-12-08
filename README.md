@@ -1,7 +1,7 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.39%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.40%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-30/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-94.36%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
@@ -69,9 +69,9 @@
 |RTLV     |154            |150          |4            |97.40%            |2    |1.30%          |
 |SCDA     |956            |918          |38           |96.03%            |0    |0.00%          |
 |SDEF     |518            |516          |2            |99.61%            |0    |0.00%          |
-|TBLU     |61589          |61292        |297          |99.52%            |266  |0.43%          |
+|TBLU     |61589          |61313        |276          |99.55%            |245  |0.40%          |
 |TELI     |65725          |42679        |23046        |64.94%            |0    |0.00%          |
-|TEMP     |92714          |91958        |756          |99.18%            |309  |0.33%          |
+|TEMP     |92714          |91963        |751          |99.19%            |304  |0.33%          |
 |TEXD     |51527          |49981        |1546         |97.00%            |7    |0.01%          |
 |TEXT     |46904          |45384        |1520         |96.76%            |7    |0.01%          |
 |UICB     |486            |485          |1            |99.79%            |0    |0.00%          |
@@ -484,7 +484,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (4,456 missing paths)</summary>
+<summary>HITMAN 3 (2021) (4,430 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -535,8 +535,8 @@
 |RTLV     |143            |143          |0            |100.00%           |0    |0.00%          |
 |SCDA     |797            |797          |0            |100.00%           |0    |0.00%          |
 |SDEF     |513            |513          |0            |100.00%           |0    |0.00%          |
-|TBLU     |57963          |57828        |135          |99.77%            |135  |0.23%          |
-|TEMP     |86788          |86530        |258          |99.70%            |147  |0.17%          |
+|TBLU     |57963          |57849        |114          |99.80%            |114  |0.20%          |
+|TEMP     |86788          |86535        |253          |99.71%            |142  |0.16%          |
 |TEXD     |42103          |41428        |675          |98.40%            |7    |0.02%          |
 |TEXT     |43284          |42592        |692          |98.40%            |7    |0.02%          |
 |UICB     |313            |313          |0            |100.00%           |0    |0.00%          |
