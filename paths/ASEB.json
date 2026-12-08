@@ -29551,7 +29551,7 @@
   },
   {
     "hash": "00F9B265A4D78545",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/foliage/bonsai_big_baiju_a.wl2?/bonsai_spring_baiju.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
@@ -30271,7 +30271,7 @@
   },
   {
     "hash": "00ABC24CC63BAC59",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zdynamicphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/props/food/cookies_greentini_a.wl2?/cookie_greentini_a.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
   },
   {
