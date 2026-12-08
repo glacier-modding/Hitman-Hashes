@@ -47683,9 +47683,8 @@
   },
   {
     "hash": "00EBEA49E86C836E",
-    "path": "",
-    "gameFlags": 30,
-    "hint": "play_crowd_prologue_dynamic_arc_pan_01"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_crowd/crowd_prologue/play_crowd_prologue_dynamic_arc_pan_01.wwiseevent].pc_wwisebank",
+    "gameFlags": 30
   },
   {
     "hash": "007C4B42034C7D61",
@@ -138443,9 +138442,8 @@
   },
   {
     "hash": "00EF035C230DA11B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_envmusic_italy_carusoprojector_bellini"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_hokkaido/et_bellini/env_music/play_envmusic_italy_carusoprojector_bellini.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00E9E95833635974",
