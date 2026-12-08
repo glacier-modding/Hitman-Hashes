@@ -171,7 +171,7 @@ def generate_statistics_table():
         total_game_correct = stats['correct_paths']
         game_completion_percentage = (total_game_correct / total_game_resources) * 100 if total_game_resources else 0
         colour = total_completion_colour(game_completion_percentage)
-        game_badge_url = generate_badge_url(f"{game.capitalize()} Completion", f"{game_completion_percentage:.2f}%25", colour)
+        game_badge_url = generate_badge_url(f"{GAME_DISPLAY_NAMES.get(game, game)} Completion", f"{game_completion_percentage:.2f}%25", colour)
         game_badge_urls[game] = game_badge_url
 
     game_statistics_tables = generate_game_statistics_tables(
