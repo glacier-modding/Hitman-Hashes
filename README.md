@@ -1,7 +1,7 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.38%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.39%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-29/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-94.36%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
@@ -9,7 +9,7 @@
 ![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-88.35%25-yellow.svg)
 ![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.59%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.64%25-green.svg)
-![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.49%25-green.svg)
+![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.50%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
 <!-- BADGES_END -->
 ## Statistics
@@ -23,7 +23,7 @@
 |AIBX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |AIBZ     |5              |5            |0            |100.00%           |0    |0.00%          |
 |AIRG     |63             |63           |0            |100.00%           |0    |0.00%          |
-|ALOC     |27529          |27139        |390          |98.58%            |0    |0.00%          |
+|ALOC     |27529          |27147        |382          |98.61%            |0    |0.00%          |
 |ASEB     |6194           |6174         |20           |99.68%            |0    |0.00%          |
 |ASET     |14228          |14135        |93           |99.35%            |0    |0.00%          |
 |ASVA     |290            |290          |0            |100.00%           |0    |0.00%          |
@@ -64,7 +64,7 @@
 |NAVP     |90             |90           |0            |100.00%           |0    |0.00%          |
 |ORES     |9              |9            |0            |100.00%           |0    |0.00%          |
 |PREL     |155            |155          |0            |100.00%           |0    |0.00%          |
-|PRIM     |45746          |43987        |1759         |96.15%            |1    |0.00%          |
+|PRIM     |45746          |43995        |1751         |96.17%            |1    |0.00%          |
 |REPO     |3              |3            |0            |100.00%           |0    |0.00%          |
 |RTLV     |154            |150          |4            |97.40%            |2    |1.30%          |
 |SCDA     |956            |918          |38           |96.03%            |0    |0.00%          |
@@ -72,8 +72,8 @@
 |TBLU     |61589          |61289        |300          |99.51%            |269  |0.44%          |
 |TELI     |65725          |42679        |23046        |64.94%            |0    |0.00%          |
 |TEMP     |92714          |91949        |765          |99.17%            |314  |0.34%          |
-|TEXD     |51527          |49955        |1572         |96.95%            |7    |0.01%          |
-|TEXT     |46904          |45357        |1547         |96.70%            |7    |0.01%          |
+|TEXD     |51527          |49969        |1558         |96.98%            |7    |0.01%          |
+|TEXT     |46904          |45371        |1533         |96.73%            |7    |0.01%          |
 |UICB     |486            |485          |1            |99.79%            |0    |0.00%          |
 |UICT     |486            |485          |1            |99.79%            |0    |0.00%          |
 |VIDB     |107            |107          |0            |100.00%           |0    |0.00%          |
@@ -484,7 +484,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (4,659 missing paths)</summary>
+<summary>HITMAN 3 (2021) (4,615 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -492,7 +492,7 @@
 |AIBX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |AIBZ     |4              |4            |0            |100.00%           |0    |0.00%          |
 |AIRG     |57             |57           |0            |100.00%           |0    |0.00%          |
-|ALOC     |25775          |25647        |128          |99.50%            |0    |0.00%          |
+|ALOC     |25775          |25655        |120          |99.53%            |0    |0.00%          |
 |ASEB     |5852           |5834         |18           |99.69%            |0    |0.00%          |
 |ASET     |12972          |12930        |42           |99.68%            |0    |0.00%          |
 |ASVA     |264            |264          |0            |100.00%           |0    |0.00%          |
@@ -530,15 +530,15 @@
 |NAVP     |85             |85           |0            |100.00%           |0    |0.00%          |
 |ORES     |6              |6            |0            |100.00%           |0    |0.00%          |
 |PREL     |153            |153          |0            |100.00%           |0    |0.00%          |
-|PRIM     |41947          |41250        |697          |98.34%            |0    |0.00%          |
+|PRIM     |41947          |41258        |689          |98.36%            |0    |0.00%          |
 |REPO     |1              |1            |0            |100.00%           |0    |0.00%          |
 |RTLV     |143            |143          |0            |100.00%           |0    |0.00%          |
 |SCDA     |797            |797          |0            |100.00%           |0    |0.00%          |
 |SDEF     |513            |513          |0            |100.00%           |0    |0.00%          |
 |TBLU     |57963          |57825        |138          |99.76%            |138  |0.24%          |
 |TEMP     |86788          |86521        |267          |99.69%            |152  |0.18%          |
-|TEXD     |42103          |41402        |701          |98.34%            |7    |0.02%          |
-|TEXT     |43284          |42565        |719          |98.34%            |7    |0.02%          |
+|TEXD     |42103          |41416        |687          |98.37%            |7    |0.02%          |
+|TEXT     |43284          |42579        |705          |98.37%            |7    |0.02%          |
 |UICB     |313            |313          |0            |100.00%           |0    |0.00%          |
 |UICT     |313            |313          |0            |100.00%           |0    |0.00%          |
 |VIDB     |106            |106          |0            |100.00%           |0    |0.00%          |
