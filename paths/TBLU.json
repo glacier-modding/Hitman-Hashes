@@ -366505,9 +366505,8 @@
   },
   {
     "hash": "0017EA8CEC61E0FB",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "geomentity01"
+    "path": "[assembly:/_pro/environment/geometry/props/street_props/marrakesh_food_stall_a_grog.wl2?/food_stall_a_grog.prim](materials).pc_entityblueprint",
+    "gameFlags": 8
   },
   {
     "hash": "00D23C34AC58AF09",
