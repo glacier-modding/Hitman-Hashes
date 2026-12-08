@@ -9,7 +9,7 @@
 ![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-88.35%25-yellow.svg)
 ![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.59%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.64%25-green.svg)
-![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.48%25-green.svg)
+![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.49%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
 <!-- BADGES_END -->
 ## Statistics
@@ -27,7 +27,7 @@
 |ASEB     |6194           |6174         |20           |99.68%            |0    |0.00%          |
 |ASET     |14228          |14135        |93           |99.35%            |0    |0.00%          |
 |ASVA     |290            |290          |0            |100.00%           |0    |0.00%          |
-|ATMD     |18923          |17911        |1012         |94.65%            |0    |0.00%          |
+|ATMD     |18923          |17951        |972          |94.86%            |0    |0.00%          |
 |BLOB     |1              |1            |0            |100.00%           |0    |0.00%          |
 |BMSK     |61             |61           |0            |100.00%           |0    |0.00%          |
 |BORG     |7814           |7277         |537          |93.13%            |0    |0.00%          |
@@ -58,7 +58,7 @@
 |MATE     |1152           |1091         |61           |94.70%            |0    |0.00%          |
 |MATI     |19652          |19554        |98           |99.50%            |95   |0.48%          |
 |MATT     |5994           |5940         |54           |99.10%            |8    |0.13%          |
-|MJBA     |21790          |20643        |1147         |94.74%            |0    |0.00%          |
+|MJBA     |21790          |20691        |1099         |94.96%            |0    |0.00%          |
 |MRTN     |2422           |2380         |42           |98.27%            |0    |0.00%          |
 |MRTR     |874            |846          |28           |96.80%            |0    |0.00%          |
 |NAVP     |90             |90           |0            |100.00%           |0    |0.00%          |
@@ -484,7 +484,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (4,775 missing paths)</summary>
+<summary>HITMAN 3 (2021) (4,687 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -496,7 +496,7 @@
 |ASEB     |5852           |5834         |18           |99.69%            |0    |0.00%          |
 |ASET     |12972          |12930        |42           |99.68%            |0    |0.00%          |
 |ASVA     |264            |264          |0            |100.00%           |0    |0.00%          |
-|ATMD     |16490          |16037        |453          |97.25%            |0    |0.00%          |
+|ATMD     |16490          |16077        |413          |97.50%            |0    |0.00%          |
 |BMSK     |57             |57           |0            |100.00%           |0    |0.00%          |
 |BORG     |7214           |6784         |430          |94.04%            |0    |0.00%          |
 |BOXC     |58             |58           |0            |100.00%           |0    |0.00%          |
@@ -524,7 +524,7 @@
 |MATE     |865            |864          |1            |99.88%            |0    |0.00%          |
 |MATI     |18515          |18432        |83           |99.55%            |83   |0.45%          |
 |MATT     |5789           |5736         |53           |99.08%            |8    |0.14%          |
-|MJBA     |18860          |18358        |502          |97.34%            |0    |0.00%          |
+|MJBA     |18860          |18406        |454          |97.59%            |0    |0.00%          |
 |MRTN     |2247           |2241         |6            |99.73%            |0    |0.00%          |
 |MRTR     |836            |823          |13           |98.44%            |0    |0.00%          |
 |NAVP     |85             |85           |0            |100.00%           |0    |0.00%          |
