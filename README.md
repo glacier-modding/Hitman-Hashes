@@ -5,8 +5,8 @@
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-30/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-94.36%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
-![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-60.31%25-red.svg)
-![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-88.35%25-yellow.svg)
+![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-60.32%25-red.svg)
+![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-88.36%25-yellow.svg)
 ![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.59%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.64%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.51%25-green.svg)
@@ -87,7 +87,7 @@
 |WSWT     |70             |70           |0            |100.00%           |0    |0.00%          |
 |WWEM     |385750         |281442       |104308       |72.96%            |75275|19.51%         |
 |WWES     |201673         |201673       |0            |100.00%           |0    |0.00%          |
-|WWEV     |27843          |27397        |446          |98.40%            |254  |0.91%          |
+|WWEV     |27843          |27399        |444          |98.41%            |252  |0.91%          |
 |WWFX     |18803          |18571        |232          |98.77%            |0    |0.00%          |
 |YSHP     |4              |4            |0            |100.00%           |0    |0.00%          |
 <!-- STATISTICS_TABLE_END -->
@@ -219,7 +219,7 @@
 
 
 <details>
-<summary>HITMAN Beta (2016) (50,109 missing paths)</summary>
+<summary>HITMAN Beta (2016) (50,108 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -273,7 +273,7 @@
 |WSWB     |15             |15           |0            |100.00%           |0    |0.00%          |
 |WSWT     |15             |15           |0            |100.00%           |0    |0.00%          |
 |WWEM     |24897          |0            |24897        |0.00%             |0    |0.00%          |
-|WWEV     |4425           |4404         |21           |99.53%            |21   |0.47%          |
+|WWEV     |4425           |4405         |20           |99.55%            |20   |0.45%          |
 |WWFX     |3587           |3587         |0            |100.00%           |0    |0.00%          |
 |YSHP     |2              |2            |0            |100.00%           |0    |0.00%          |
 
@@ -281,7 +281,7 @@
 
 
 <details>
-<summary>HITMAN (2016) (82,408 missing paths)</summary>
+<summary>HITMAN (2016) (82,407 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -340,7 +340,7 @@
 |WSWB     |26             |26           |0            |100.00%           |0    |0.00%          |
 |WSWT     |26             |26           |0            |100.00%           |0    |0.00%          |
 |WWEM     |239144         |160523       |78621        |67.12%            |74548|31.17%         |
-|WWEV     |21123          |20851        |272          |98.71%            |80   |0.38%          |
+|WWEV     |21123          |20852        |271          |98.72%            |79   |0.37%          |
 |WWFX     |16742          |16637        |105          |99.37%            |0    |0.00%          |
 |YSHP     |3              |3            |0            |100.00%           |0    |0.00%          |
 
@@ -414,7 +414,7 @@
 
 
 <details>
-<summary>HITMAN 2 (2018) (2,344 missing paths)</summary>
+<summary>HITMAN 2 (2018) (2,343 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -477,14 +477,14 @@
 |WSWB     |36             |36           |0            |100.00%           |0    |0.00%          |
 |WSWT     |36             |36           |0            |100.00%           |0    |0.00%          |
 |WWEM     |148576         |147909       |667          |99.55%            |667  |0.45%          |
-|WWEV     |5668           |5615         |53           |99.06%            |53   |0.94%          |
+|WWEV     |5668           |5616         |52           |99.08%            |52   |0.92%          |
 |YSHP     |3              |3            |0            |100.00%           |0    |0.00%          |
 
 </details>
 
 
 <details>
-<summary>HITMAN 3 (2021) (4,497 missing paths)</summary>
+<summary>HITMAN 3 (2021) (4,495 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -551,7 +551,7 @@
 |WSWT     |57             |57           |0            |100.00%           |0    |0.00%          |
 |WWEM     |7389           |7273         |116          |98.43%            |54   |0.73%          |
 |WWES     |201673         |201673       |0            |100.00%           |0    |0.00%          |
-|WWEV     |8938           |8751         |187          |97.91%            |187  |2.09%          |
+|WWEV     |8938           |8753         |185          |97.93%            |185  |2.07%          |
 |YSHP     |3              |3            |0            |100.00%           |0    |0.00%          |
 
 </details>
