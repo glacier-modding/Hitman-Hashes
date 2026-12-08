@@ -19,7 +19,9 @@ def total_completion_colour(percentage):
 def generate_game_statistics_tables(game_type_statistics):
     sections = []
 
-    for game, type_statistics in game_type_statistics.items():
+    for game in GAME_DISPLAY_NAMES:
+        type_statistics = game_type_statistics.get(game, {})
+        
         value_matrix = []
 
         sorted_statistics = sorted(type_statistics.items())
@@ -166,7 +168,9 @@ def generate_statistics_table():
     formats_badge_url = generate_badge_url("Formats completed", f"{total_format_completion_amount}/{len(statistics)}", "blue")
 
     game_badge_urls = {}
-    for game, stats in game_statistics.items():
+    for game in GAME_DISPLAY_NAMES:
+        stats = game_statistics[game]
+        
         total_game_resources = stats['total_resources']
         total_game_correct = stats['correct_paths']
         game_completion_percentage = (total_game_correct / total_game_resources) * 100 if total_game_resources else 0
