@@ -3,14 +3,14 @@
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
 ![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.38%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-29/71-blue.svg)
-![Alphajuly2015 Badge](https://img.shields.io/badge/Alphajuly2015%20Completion-100.00%25-green.svg)
-![H1 Badge](https://img.shields.io/badge/H1%20Completion-88.35%25-yellow.svg)
-![H2 Badge](https://img.shields.io/badge/H2%20Completion-99.64%25-green.svg)
-![H3 Badge](https://img.shields.io/badge/H3%20Completion-99.48%25-green.svg)
-![Beta Badge](https://img.shields.io/badge/Beta%20Completion-60.31%25-red.svg)
-![Sa Badge](https://img.shields.io/badge/Sa%20Completion-99.59%25-green.svg)
+![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
+![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-88.35%25-yellow.svg)
+![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.64%25-green.svg)
+![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.48%25-green.svg)
+![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-60.31%25-red.svg)
+![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.59%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
-![Alphajan2015 Badge](https://img.shields.io/badge/Alphajan2015%20Completion-94.36%25-green.svg)
+![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-94.36%25-green.svg)
 <!-- BADGES_END -->
 ## Statistics
 <details>
