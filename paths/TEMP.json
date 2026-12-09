@@ -441129,9 +441129,8 @@
   },
   {
     "hash": "006678BFA8701731",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/italianstonepine_a.template?/italianstonepine_b.entitytemplate].pc_entitytype",
     "gameFlags": 38,
-    "hint": "italianstonepine_b",
     "subType": "template"
   },
   {
@@ -487138,7 +487137,7 @@
   },
   {
     "hash": "00A3D9EE328EA4EE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/socket_switch_a.wl2?/socket_switch_a_off_00.prim].pc_entitytype",
     "gameFlags": 2,
     "subType": "template"
   },
@@ -487486,7 +487485,7 @@
   },
   {
     "hash": "00CAD34025652840",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/socket_switch_a.wl2?/socket_switch_a_on_00.prim].pc_entitytype",
     "gameFlags": 2,
     "subType": "template"
   },
