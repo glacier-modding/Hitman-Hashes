@@ -1,13 +1,13 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-91.40%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-92.92%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-30/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-94.36%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
-![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-60.32%25-red.svg)
-![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-88.36%25-yellow.svg)
-![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.59%25-green.svg)
+![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.68%25-yellow.svg)
+![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-88.45%25-yellow.svg)
+![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.60%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.64%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.53%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
@@ -53,7 +53,7 @@
 |JSON     |3355           |3136         |219          |93.47%            |19   |0.57%          |
 |LINE     |34445          |33342        |1103         |96.80%            |0    |0.00%          |
 |LOCM     |18             |16           |2            |88.89%            |0    |0.00%          |
-|LOCR     |10564          |7497         |3067         |70.97%            |0    |0.00%          |
+|LOCR     |10564          |9720         |844          |92.01%            |0    |0.00%          |
 |MATB     |5995           |5952         |43           |99.28%            |6    |0.10%          |
 |MATE     |1152           |1091         |61           |94.70%            |0    |0.00%          |
 |MATI     |19652          |19575        |77           |99.61%            |74   |0.38%          |
@@ -70,7 +70,7 @@
 |SCDA     |956            |918          |38           |96.03%            |0    |0.00%          |
 |SDEF     |518            |516          |2            |99.61%            |0    |0.00%          |
 |TBLU     |61589          |61313        |276          |99.55%            |245  |0.40%          |
-|TELI     |65725          |42679        |23046        |64.94%            |0    |0.00%          |
+|TELI     |65725          |64909        |816          |98.76%            |0    |0.00%          |
 |TEMP     |92714          |91963        |751          |99.19%            |304  |0.33%          |
 |TEXD     |51527          |49994        |1533         |97.02%            |7    |0.01%          |
 |TEXT     |46904          |45397        |1507         |96.79%            |7    |0.01%          |
@@ -79,15 +79,15 @@
 |VIDB     |107            |107          |0            |100.00%           |0    |0.00%          |
 |VOXL     |1              |1            |0            |100.00%           |0    |0.00%          |
 |VTXD     |11310          |11295        |15           |99.87%            |0    |0.00%          |
-|WBNK     |1550           |1318         |232          |85.03%            |1    |0.06%          |
+|WBNK     |1550           |1320         |230          |85.16%            |1    |0.06%          |
 |WMDA     |9              |9            |0            |100.00%           |0    |0.00%          |
 |WSGB     |152            |149          |3            |98.03%            |3    |1.97%          |
 |WSGT     |152            |149          |3            |98.03%            |3    |1.97%          |
 |WSWB     |65             |65           |0            |100.00%           |0    |0.00%          |
 |WSWT     |70             |70           |0            |100.00%           |0    |0.00%          |
-|WWEM     |385750         |281449       |104301       |72.96%            |75270|19.51%         |
+|WWEM     |385750         |282067       |103683       |73.12%            |74653|19.35%         |
 |WWES     |201673         |201673       |0            |100.00%           |0    |0.00%          |
-|WWEV     |27843          |27399        |444          |98.41%            |252  |0.91%          |
+|WWEV     |27843          |27404        |439          |98.42%            |247  |0.89%          |
 |WWFX     |18803          |18571        |232          |98.77%            |0    |0.00%          |
 |YSHP     |4              |4            |0            |100.00%           |0    |0.00%          |
 <!-- STATISTICS_TABLE_END -->
@@ -219,7 +219,7 @@
 
 
 <details>
-<summary>HITMAN Beta (2016) (50,108 missing paths)</summary>
+<summary>HITMAN Beta (2016) (25,653 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -246,7 +246,7 @@
 |JSON     |218            |218          |0            |100.00%           |0    |0.00%          |
 |LINE     |916            |892          |24           |97.38%            |0    |0.00%          |
 |LOCM     |4              |4            |0            |100.00%           |0    |0.00%          |
-|LOCR     |3280           |1021         |2259         |31.13%            |0    |0.00%          |
+|LOCR     |3280           |3244         |36           |98.90%            |0    |0.00%          |
 |MATB     |281            |281          |0            |100.00%           |0    |0.00%          |
 |MATE     |190            |186          |4            |97.89%            |0    |0.00%          |
 |MATI     |1387           |1386         |1            |99.93%            |1    |0.07%          |
@@ -260,14 +260,14 @@
 |REPO     |1              |1            |0            |100.00%           |0    |0.00%          |
 |SDEF     |16             |16           |0            |100.00%           |0    |0.00%          |
 |TBLU     |2766           |2766         |0            |100.00%           |0    |0.00%          |
-|TELI     |32814          |10204        |22610        |31.10%            |0    |0.00%          |
+|TELI     |32814          |32434        |380          |98.84%            |0    |0.00%          |
 |TEMP     |3872           |3866         |6            |99.85%            |2    |0.05%          |
 |TEXD     |3543           |3495         |48           |98.65%            |0    |0.00%          |
 |TEXT     |3661           |3613         |48           |98.69%            |0    |0.00%          |
 |UICB     |91             |91           |0            |100.00%           |0    |0.00%          |
 |UICT     |91             |91           |0            |100.00%           |0    |0.00%          |
 |VIDB     |2              |2            |0            |100.00%           |0    |0.00%          |
-|WBNK     |32             |25           |7            |78.12%            |0    |0.00%          |
+|WBNK     |32             |27           |5            |84.38%            |0    |0.00%          |
 |WSGB     |3              |3            |0            |100.00%           |0    |0.00%          |
 |WSGT     |3              |3            |0            |100.00%           |0    |0.00%          |
 |WSWB     |15             |15           |0            |100.00%           |0    |0.00%          |
@@ -281,7 +281,7 @@
 
 
 <details>
-<summary>HITMAN (2016) (82,407 missing paths)</summary>
+<summary>HITMAN (2016) (81,769 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -311,7 +311,7 @@
 |JSON     |1387           |1218         |169          |87.82%            |0    |0.00%          |
 |LINE     |3835           |3772         |63           |98.36%            |0    |0.00%          |
 |LOCM     |1              |1            |0            |100.00%           |0    |0.00%          |
-|LOCR     |3181           |2554         |627          |80.29%            |0    |0.00%          |
+|LOCR     |3181           |2578         |603          |81.04%            |0    |0.00%          |
 |MATB     |2017           |2017         |0            |100.00%           |0    |0.00%          |
 |MATE     |542            |495          |47           |91.33%            |0    |0.00%          |
 |MATI     |8804           |8801         |3            |99.97%            |1    |0.01%          |
@@ -339,8 +339,8 @@
 |WSGT     |22             |22           |0            |100.00%           |0    |0.00%          |
 |WSWB     |26             |26           |0            |100.00%           |0    |0.00%          |
 |WSWT     |26             |26           |0            |100.00%           |0    |0.00%          |
-|WWEM     |239144         |160523       |78621        |67.12%            |74548|31.17%         |
-|WWEV     |21123          |20852        |271          |98.72%            |79   |0.37%          |
+|WWEM     |239144         |161132       |78012        |67.38%            |73940|30.92%         |
+|WWEV     |21123          |20857        |266          |98.74%            |74   |0.35%          |
 |WWFX     |16742          |16637        |105          |99.37%            |0    |0.00%          |
 |YSHP     |3              |3            |0            |100.00%           |0    |0.00%          |
 
@@ -348,7 +348,7 @@
 
 
 <details>
-<summary>HITMAN Sniper Assassin (2018) (464 missing paths)</summary>
+<summary>HITMAN Sniper Assassin (2018) (454 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -406,15 +406,15 @@
 |WSGT     |6              |6            |0            |100.00%           |0    |0.00%          |
 |WSWB     |16             |16           |0            |100.00%           |0    |0.00%          |
 |WSWT     |16             |16           |0            |100.00%           |0    |0.00%          |
-|WWEM     |32996          |32882        |114          |99.65%            |114  |0.35%          |
-|WWEV     |854            |844          |10           |98.83%            |10   |1.17%          |
+|WWEM     |32996          |32891        |105          |99.68%            |105  |0.32%          |
+|WWEV     |854            |845          |9            |98.95%            |9    |1.05%          |
 |YSHP     |3              |3            |0            |100.00%           |0    |0.00%          |
 
 </details>
 
 
 <details>
-<summary>HITMAN 2 (2018) (2,343 missing paths)</summary>
+<summary>HITMAN 2 (2018) (2,339 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -476,8 +476,8 @@
 |WSGT     |53             |53           |0            |100.00%           |0    |0.00%          |
 |WSWB     |36             |36           |0            |100.00%           |0    |0.00%          |
 |WSWT     |36             |36           |0            |100.00%           |0    |0.00%          |
-|WWEM     |148576         |147909       |667          |99.55%            |667  |0.45%          |
-|WWEV     |5668           |5616         |52           |99.08%            |52   |0.92%          |
+|WWEM     |148576         |147912       |664          |99.55%            |664  |0.45%          |
+|WWEV     |5668           |5617         |51           |99.10%            |51   |0.90%          |
 |YSHP     |3              |3            |0            |100.00%           |0    |0.00%          |
 
 </details>
