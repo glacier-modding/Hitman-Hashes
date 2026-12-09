@@ -48610,9 +48610,8 @@
   },
   {
     "hash": "00280817A932B611",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_door_wooden_old_slam"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_wooden_old/play_door_wooden_old_slam.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "00EEA11D8A9EBF78",
@@ -52978,15 +52977,13 @@
   },
   {
     "hash": "006F47285AD0276C",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_ica_case_close"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/containers/ica_case/play_ica_case_close.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "00F98DA2BEFCC970",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_ica_case_open"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/containers/ica_case/play_ica_case_open.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "007D2045C4559230",
@@ -61629,9 +61626,8 @@
   },
   {
     "hash": "001E285329B7635A",
-    "path": "",
-    "gameFlags": 34,
-    "hint": "play_sfx_eliminate_shotsweetener"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/specialfx/sfx_specialkills/sfx_eliminate/play_sfx_eliminate_shotsweetener.wwiseevent].pc_wwisebank",
+    "gameFlags": 34
   },
   {
     "hash": "0090C440769860F7",
@@ -62725,9 +62721,8 @@
   },
   {
     "hash": "003A4B77A8267C46",
-    "path": "",
-    "gameFlags": 6,
-    "hint": "play_sfx_harbour_fishing_pole"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/props_serpienza/harbour_props/sfx_harbour_fishing_pole/play_sfx_harbour_fishing_pole.wwiseevent].pc_wwisebank",
+    "gameFlags": 6
   },
   {
     "hash": "00137734F42F57CF",
