@@ -441123,9 +441123,8 @@
   },
   {
     "hash": "0004875C0DEE6C16",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/italianstonepine_a.template?/italianstonepine_a.entitytemplate].pc_entitytype",
     "gameFlags": 38,
-    "hint": "italianstonepine_a",
     "subType": "template"
   },
   {
@@ -486797,9 +486796,8 @@
   },
   {
     "hash": "00AC35CE9DBF7EDB",
-    "path": "",
+    "path": "[assembly:/_pro/_test/tokek/templates/setpiece_oillamp.template?/setpiece_oillamp.entitytemplate].pc_entitytype",
     "gameFlags": 2,
-    "hint": "setpiece_oillamp",
     "subType": "template"
   },
   {
@@ -488784,7 +488782,7 @@
   },
   {
     "hash": "000038BB5A5EC3F8",
-    "path": "",
+    "path": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_dust.template?/fx_pr_dust_smoke_2t_8x4.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -514962,12 +514960,12 @@
   },
   {
     "hash": "00ED2EA4A6725ACA",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiece_qloc_unique.template?/setpiece_qloc_unique_copperhead_cameracrane_controlpanel.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
     "hash": "0013628EC3A1022E",
-    "path": "",
+    "path": "[assembly:/templates/sound/characters/sound_nocrowdsystemcrowd.template?/3daudiofakecrowdclapping_connectvolumebox.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -514977,17 +514975,17 @@
   },
   {
     "hash": "00D21CFE111EA3AF",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/setpieces_hideinplainsight.template?/setpiece_hips_stand_chop_vegetables_100cm.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
     "hash": "008BE2F056791296",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/acts/levels/italy.template?/act_mr_abiatti_stand_into_vri_civ_abiatti_crowd.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
     "hash": "0084EB7128FF679B",
-    "path": "",
+    "path": "[assembly:/_pro/design/gamecore/actorlogic.template?/actorbeliefcondition.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -515007,22 +515005,22 @@
   },
   {
     "hash": "00133A0915184637",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpiece_qloc_unique.template?/setpiece_qloc_unique_moviescenemodel_itemplace.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
     "hash": "00163E5975B7BCBB",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/equipment/movieset_cranes_a.template?/movieset_cameracrane_controlpanel_a.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
     "hash": "00FC39745AEE3656",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_protester_leader_idle_megaphone.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
     "hash": "00B32BC00B95F5AA",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/acts/levels/italy.template?/act_mr_abiatti_into_vri_civ_base.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -515042,7 +515040,7 @@
   },
   {
     "hash": "00C445B769E226CC",
-    "path": "",
+    "path": "[assembly:/_pro/design/gamecore/actorlogic.template?/actoranticipationcondition.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -515067,7 +515065,7 @@
   },
   {
     "hash": "00F597E7C9EC8850",
-    "path": "",
+    "path": "[assembly:/_pro/design/actor/animvariation.template?/vri_civ_abiatti_crowd.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {

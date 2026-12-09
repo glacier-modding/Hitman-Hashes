@@ -48023,27 +48023,23 @@
   },
   {
     "hash": "006263F339463984",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_door_fencedoubleclose"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_fence_double/play_door_fencedoubleclose.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "00E7B5BB926D0434",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_door_fencedoubleopen"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_fence_double/play_door_fencedoubleopen.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "00E9BA320ADA48E8",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_door_fencedoubleslam1"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_fence_double/play_door_fencedoubleslam1.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "000DCA530D775EAD",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_door_fencedoubleslam2"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_fence_double/play_door_fencedoubleslam2.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "006654BFC5CE0857",
@@ -48300,21 +48296,18 @@
   },
   {
     "hash": "00B8D131C1F82F40",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_door_metal_trailer_sliding_close"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_metal_trailer_sliding/play_door_metal_trailer_sliding_close.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "0067C7884F2903E2",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_door_metal_trailer_sliding_open"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_metal_trailer_sliding/play_door_metal_trailer_sliding_open.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "0005EA32F0DE3EDA",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_door_metal_trailer_sliding_slam"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_metal_trailer_sliding/play_door_metal_trailer_sliding_slam.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "00781AFF3BE18BAB",
@@ -48518,15 +48511,13 @@
   },
   {
     "hash": "00738D75EC95F025",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_door_wood_heavy_close"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_wood_heavy/play_door_wood_heavy_close.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "002D805D48036C96",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_door_wood_heavy_open"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_wood_heavy/play_door_wood_heavy_open.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "00D1A5E5E0BF306E",
@@ -61313,21 +61304,18 @@
   },
   {
     "hash": "0030AAEB93729DE9",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_sfx_door_double_wooden_glass_close"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_double_wooden_glass/play_sfx_door_double_wooden_glass_close.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "00B91AF6D5822273",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_sfx_door_double_wooden_glass_open"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_double_wooden_glass/play_sfx_door_double_wooden_glass_open.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "0016E3A13497A85C",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_sfx_door_double_wooden_glass_slam"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_double_wooden_glass/play_sfx_door_double_wooden_glass_slam.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "00F541ED91302726",
@@ -61442,21 +61430,18 @@
   },
   {
     "hash": "008E2F8AC07A757D",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_sfx_door_townhouse_c_normal_close"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_townhouse_c_normal/play_sfx_door_townhouse_c_normal_close.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "005A42C49D37D57E",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_sfx_door_townhouse_c_normal_open"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_townhouse_c_normal/play_sfx_door_townhouse_c_normal_open.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "00CCF3F95CC02755",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_sfx_door_townhouse_c_normal_slam"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_townhouse_c_normal/play_sfx_door_townhouse_c_normal_slam.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "000564F59D69E134",
@@ -61472,21 +61457,18 @@
   },
   {
     "hash": "003F0E01B406FD92",
-    "path": "",
-    "gameFlags": 6,
-    "hint": "play_sfx_door_wooden_single_big_close"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_wooden_single_big/play_sfx_door_wooden_single_big_close.wwiseevent].pc_wwisebank",
+    "gameFlags": 6
   },
   {
     "hash": "00A09329BF713C90",
-    "path": "",
-    "gameFlags": 6,
-    "hint": "play_sfx_door_wooden_single_big_open"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_wooden_single_big/play_sfx_door_wooden_single_big_open.wwiseevent].pc_wwisebank",
+    "gameFlags": 6
   },
   {
     "hash": "001E4767D1624D3F",
-    "path": "",
-    "gameFlags": 6,
-    "hint": "play_sfx_door_wooden_single_big_slam"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/access/door_wooden_single_big/play_sfx_door_wooden_single_big_slam.wwiseevent].pc_wwisebank",
+    "gameFlags": 6
   },
   {
     "hash": "008A63A9567518F4",
