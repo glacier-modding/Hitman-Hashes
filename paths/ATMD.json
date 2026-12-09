@@ -43036,7 +43036,7 @@
   },
   {
     "hash": "0046C4F2B502C66A",
-    "path": "",
+    "path": "[assembly:/animations/hitman01/movement/025_environment_interactions/hm_interact_vent_low_screwdriver.amd?/hm_interact_vent_low_screwdriver.atmd].pc_atmd",
     "gameFlags": 2
   },
   {
@@ -65571,7 +65571,7 @@
   },
   {
     "hash": "00B5A6D6E97261C0",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/specific/setpieces/mr/mr_turnoff__power_hobbytraintrack_100cm.amd?/mr_turnoff__power_hobbytraintrack_100cm.atmd].pc_atmd",
     "gameFlags": 2
   },
   {
@@ -82811,7 +82811,7 @@
   },
   {
     "hash": "00492D48E6956896",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/specific/profession/bartender/mr_bartender_stand_pour_wine_spawn_100cm.amd?/mr_bartender_stand_pour_wine_spawn_100cm.atmd].pc_atmd",
     "gameFlags": 2
   },
   {
@@ -85351,7 +85351,7 @@
   },
   {
     "hash": "00B89B5922F9D6A9",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_step_aim_140_f_b.amd?/guard01_pistol_combat_step_aim_140_b.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -85426,7 +85426,7 @@
   },
   {
     "hash": "00218D6164EBB8C5",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_combataim_stagger_r_4.amd?/guard01_pistol_impact_combataim_stagger_r_4.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -85471,7 +85471,7 @@
   },
   {
     "hash": "003D3CDE7F4A8D18",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_r_r180.amd?/guard01_pistol_combat_walktostand_r_r180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -85531,7 +85531,7 @@
   },
   {
     "hash": "0080E5532379774D",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_step_20_f.amd?/guard01_pistol_hunt_step_20_f.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -85546,7 +85546,7 @@
   },
   {
     "hash": "009E09FC80247BE9",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_death_head_1.amd?/guard01_pistol_death_head_1.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -85586,7 +85586,7 @@
   },
   {
     "hash": "003D6BDCE64F97CC",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_f_combataim_shoulder_l_1.amd?/guard01_pistol_impact_f_combataim_shoulder_l_1.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -85606,12 +85606,12 @@
   },
   {
     "hash": "00D17D0B0947B93E",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_jogtocrouch_l_r90.amd?/guard01_pistol_combat_jogtocrouch_l_r90.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "005E4CB8D234D521",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_step_70_l_r.amd?/guard01_pistol_hunt_step_70_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -85681,7 +85681,7 @@
   },
   {
     "hash": "0033BF520F856FD9",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_standtojog_aim_r180.amd?/guard01_pistol_combat_standtojog_aim_r180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -85716,7 +85716,7 @@
   },
   {
     "hash": "0097DD7DE1C61691",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_walktostand_f_r.amd?/guard01_pistol_hunt_walktostand_f_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -85736,7 +85736,7 @@
   },
   {
     "hash": "0038C29D07D574B9",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_f_combataim_body_4.amd?/guard01_pistol_impact_f_combataim_body_4.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -85806,7 +85806,7 @@
   },
   {
     "hash": "00E4C09E77EDC07E",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_f_combataim_leg_l_2.amd?/guard01_pistol_impact_f_combataim_leg_l_2.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -85886,17 +85886,17 @@
   },
   {
     "hash": "0019E8F031F8D41E",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_jogtocrouch_r_l90.amd?/guard01_pistol_combat_jogtocrouch_r_l90.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "00306106B3E34261",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_crouch_step_50_l_r.amd?/guard01_pistol_combat_crouch_step_50_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "0055EDACC3AC0446",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_r_l90.amd?/guard01_pistol_combat_walktostand_r_l90.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86121,7 +86121,7 @@
   },
   {
     "hash": "008A50A114F04449",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_step_70_f_b.amd?/guard01_pistol_hunt_step_70_f.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86141,7 +86141,7 @@
   },
   {
     "hash": "000BFD84BB400F22",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_f_combataim_shoulder_r_1.amd?/guard01_pistol_impact_f_combataim_shoulder_r_1.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86231,7 +86231,7 @@
   },
   {
     "hash": "00E190C2C28EBCE0",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_standtojog_0.amd?/guard01_pistol_hunt_standtojog_0.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86291,7 +86291,7 @@
   },
   {
     "hash": "00468035BD2377A1",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_jogtostand_aim_r_0.amd?/guard01_pistol_combat_jogtostand_aim_r_0.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86321,7 +86321,7 @@
   },
   {
     "hash": "00B916884860A947",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_combataim_stagger_l_3.amd?/guard01_pistol_impact_combataim_stagger_l_3.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86351,7 +86351,7 @@
   },
   {
     "hash": "00A2522CAFF90B4E",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_step_140_r.amd?/guard01_pistol_hunt_step_140_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86416,7 +86416,7 @@
   },
   {
     "hash": "009B5A5A2D1E9B08",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_step_aim_140_l_r.amd?/guard01_pistol_combat_step_aim_140_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86441,7 +86441,7 @@
   },
   {
     "hash": "009693073CAAEC74",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_jogtocrouch_r_r90.amd?/guard01_pistol_combat_jogtocrouch_r_r90.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86461,12 +86461,12 @@
   },
   {
     "hash": "00CF4832A872A672",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_f_combataim_body_2.amd?/guard01_pistol_impact_f_combataim_body_2.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "00F5BA23A3D0A8F7",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walk_aim_l.amd?/guard01_pistol_combat_walk_aim_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86511,7 +86511,7 @@
   },
   {
     "hash": "00E26220475D6259",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_walktostand_r_r.amd?/guard01_pistol_hunt_walktostand_r_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86521,7 +86521,7 @@
   },
   {
     "hash": "00609E572EFA92EA",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_crouch_step_50_f_b.amd?/guard01_pistol_combat_crouch_step_50_f.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86531,7 +86531,7 @@
   },
   {
     "hash": "00699A70F65A84D4",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_r_r90.amd?/guard01_pistol_combat_walktostand_r_r90.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86576,7 +86576,7 @@
   },
   {
     "hash": "00E1A0AF7D2AA126",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_standtojog_aim_0.amd?/guard01_pistol_combat_standtojog_aim_0.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86641,7 +86641,7 @@
   },
   {
     "hash": "0013AD7A957B43BE",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_standtowalk_r.amd?/guard01_pistol_combat_standtowalk_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86661,7 +86661,7 @@
   },
   {
     "hash": "0060DE2862C705CA",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_standtojog_r180.amd?/guard01_pistol_hunt_standtojog_r180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86671,7 +86671,7 @@
   },
   {
     "hash": "001E56B8A4DF84B8",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_crouch_step_50_f_b.amd?/guard01_pistol_combat_crouch_step_50_b.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86686,7 +86686,7 @@
   },
   {
     "hash": "00A8AAEF6490DBA8",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walk_aim_b.amd?/guard01_pistol_combat_walk_aim_b.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86706,7 +86706,7 @@
   },
   {
     "hash": "00E8CD44DD57B3ED",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_f_combataim_shoulder_r_2.amd?/guard01_pistol_impact_f_combataim_shoulder_r_2.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86721,7 +86721,7 @@
   },
   {
     "hash": "0076B4E14436CFDF",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_l_l180.amd?/guard01_pistol_combat_walktostand_l_l180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86761,7 +86761,7 @@
   },
   {
     "hash": "00E16D5801014D84",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_crouchtojog_r90.amd?/guard01_pistol_combat_crouchtojog_r90.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86821,7 +86821,7 @@
   },
   {
     "hash": "00C61D39F4E7FD0B",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_jogtocrouch_l_l90.amd?/guard01_pistol_combat_jogtocrouch_l_l90.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86836,7 +86836,7 @@
   },
   {
     "hash": "009B38CF8D36C0FD",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_crouchtojog_l90.amd?/guard01_pistol_combat_crouchtojog_l90.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86846,7 +86846,7 @@
   },
   {
     "hash": "0017435302C1F4B1",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_walk_b.amd?/guard01_pistol_hunt_walk_b.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86926,12 +86926,12 @@
   },
   {
     "hash": "00919CF0B1058CAC",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_aim_b_l.amd?/guard01_pistol_combat_walktostand_aim_b_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "0032B615CB483467",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_jogtocrouch_l_r180.amd?/guard01_pistol_combat_jogtocrouch_l_r180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -86991,7 +86991,7 @@
   },
   {
     "hash": "0042C557ADB092C8",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_standtojog_l180.amd?/guard01_pistol_hunt_standtojog_l180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87076,7 +87076,7 @@
   },
   {
     "hash": "00399232A58BD922",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_jogtocrouch_r_r0.amd?/guard01_pistol_combat_jogtocrouch_r_r0.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87121,7 +87121,7 @@
   },
   {
     "hash": "00B76C4ACF02D851",
-    "path": "",
+    "path": "[assembly:/animations/npc/001_ambient/bodyguard/mr_bodyguard_stand_idle_start.amd?/mr_bodyguard_stand_idle_start.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87186,7 +87186,7 @@
   },
   {
     "hash": "0069E395AE91CEF3",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/cop_pistol/cop_pistol_combat_reload.amd?/cop_pistol_combat_reload.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87216,7 +87216,7 @@
   },
   {
     "hash": "00EBA3E8AC756D36",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_standtowalk_r90.amd?/guard01_pistol_hunt_standtowalk_r90.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87251,7 +87251,7 @@
   },
   {
     "hash": "008DC5F211C9013E",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_crouchtojog_l180.amd?/guard01_pistol_combat_crouchtojog_l180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87296,7 +87296,7 @@
   },
   {
     "hash": "00E7E8A91B7F9D98",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_walktostand_r_l.amd?/guard01_pistol_hunt_walktostand_r_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87351,7 +87351,7 @@
   },
   {
     "hash": "00E5A8332211F0C4",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_f_combataim_body_5.amd?/guard01_pistol_impact_f_combataim_body_5.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87441,12 +87441,12 @@
   },
   {
     "hash": "00F91DD04D5D3ED4",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_step_aim_140_f_b.amd?/guard01_pistol_combat_step_aim_140_f.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "00F534340C2CA6E8",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_combataim_stagger_f_1.amd?/guard01_pistol_impact_combataim_stagger_f_1.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87521,7 +87521,7 @@
   },
   {
     "hash": "00EFF7BABA93D475",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_step_140_b.amd?/guard01_pistol_hunt_step_140_b.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87541,7 +87541,7 @@
   },
   {
     "hash": "002D923162FCB2C5",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_crouchtojog_r180.amd?/guard01_pistol_combat_crouchtojog_r180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87571,12 +87571,12 @@
   },
   {
     "hash": "00847229CA1D9C29",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_l_r180.amd?/guard01_pistol_combat_walktostand_l_r180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "00D9AB23422A2C04",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_walktostand_l_l.amd?/guard01_pistol_hunt_walktostand_l_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87611,7 +87611,7 @@
   },
   {
     "hash": "006ED8228FEB17D7",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_aim_r_l.amd?/guard01_pistol_combat_walktostand_aim_r_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87671,7 +87671,7 @@
   },
   {
     "hash": "000E5E679447D975",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_combataim_stagger_r_3.amd?/guard01_pistol_impact_combataim_stagger_r_3.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87681,7 +87681,7 @@
   },
   {
     "hash": "000282121BCC1580",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_standtowalk_aim_b.amd?/guard01_pistol_combat_standtowalk_aim_b.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87726,7 +87726,7 @@
   },
   {
     "hash": "0005AD69B5ACAC9F",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_l_l90.amd?/guard01_pistol_combat_walktostand_l_l90.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87776,7 +87776,7 @@
   },
   {
     "hash": "001C5CE72AEE0DF7",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_standtowalk_r180.amd?/guard01_pistol_hunt_standtowalk_r180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87816,7 +87816,7 @@
   },
   {
     "hash": "00CDA6E6C19D0834",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_crouch_step_50_l_r.amd?/guard01_pistol_combat_crouch_step_50_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87836,12 +87836,12 @@
   },
   {
     "hash": "00906854124A4CE7",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_walktostand_b_l.amd?/guard01_pistol_hunt_walktostand_b_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "002A8FFB269FE1C2",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_standtowalk_l180.amd?/guard01_pistol_hunt_standtowalk_l180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87856,12 +87856,12 @@
   },
   {
     "hash": "006CD0470677D00F",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_walktostand_f_l.amd?/guard01_pistol_hunt_walktostand_f_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "002EF7AB2424B02F",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_jog_aim.amd?/guard01_pistol_combat_jog_aim.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87871,7 +87871,7 @@
   },
   {
     "hash": "001BF3E737AE917D",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_step_aim_140_l_r.amd?/guard01_pistol_combat_step_aim_140_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87951,7 +87951,7 @@
   },
   {
     "hash": "002AED02FF6063E7",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_walk_f.amd?/guard01_pistol_hunt_walk_f.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87981,7 +87981,7 @@
   },
   {
     "hash": "00AB0B6ADF506B1A",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_aim_l_r.amd?/guard01_pistol_combat_walktostand_aim_l_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -87991,7 +87991,7 @@
   },
   {
     "hash": "00265E6B0321EC24",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_r_l180.amd?/guard01_pistol_combat_walktostand_r_l180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88036,7 +88036,7 @@
   },
   {
     "hash": "0037F9D7C425A58B",
-    "path": "",
+    "path": "[assembly:/animations/npc/009_acts/generic/waiter/mr_delivery_man_put_down_boxes.amd?/mr_delivery_man_put_down_boxes.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88071,7 +88071,7 @@
   },
   {
     "hash": "008D33E8749FDCED",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_walk_stairs_u.amd?/guard01_pistol_hunt_walk_stairs_u.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88211,7 +88211,7 @@
   },
   {
     "hash": "00125D4FCDEC8F7B",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_l_r90.amd?/guard01_pistol_combat_walktostand_l_r90.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88286,12 +88286,12 @@
   },
   {
     "hash": "0000785CBB869A57",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_standtowalk_aim_f.amd?/guard01_pistol_combat_standtowalk_aim_f.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "0049D91C31E651A1",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_standtowalk_aim_l.amd?/guard01_pistol_combat_standtowalk_aim_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88371,7 +88371,7 @@
   },
   {
     "hash": "003B59C2F356DAC4",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walk_aim_r.amd?/guard01_pistol_combat_walk_aim_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88416,7 +88416,7 @@
   },
   {
     "hash": "007CA4B9B152EB19",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_standtowalk_aim_r.amd?/guard01_pistol_combat_standtowalk_aim_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88431,7 +88431,7 @@
   },
   {
     "hash": "00E96BA428989BAF",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_jogtostand_l_0.amd?/guard01_pistol_hunt_jogtostand_l_0.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88516,7 +88516,7 @@
   },
   {
     "hash": "0083A814A31C2061",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_jogtocrouch_r_l180.amd?/guard01_pistol_combat_jogtocrouch_r_l180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88566,7 +88566,7 @@
   },
   {
     "hash": "00439BCD45DF8134",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_jogtocrouch_r_r180.amd?/guard01_pistol_combat_jogtocrouch_r_r180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88576,7 +88576,7 @@
   },
   {
     "hash": "0069C197BFCFC6F7",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_step_70_f_b.amd?/guard01_pistol_hunt_step_70_b.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88656,7 +88656,7 @@
   },
   {
     "hash": "00C4D4CFFDC74064",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_aim_l_l.amd?/guard01_pistol_combat_walktostand_aim_l_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88676,7 +88676,7 @@
   },
   {
     "hash": "00DF99658C83CFCC",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_walktostand_l_r.amd?/guard01_pistol_hunt_walktostand_l_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88711,7 +88711,7 @@
   },
   {
     "hash": "003B02CB3431CF7B",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_combataim_stagger_b_2.amd?/guard01_pistol_impact_combataim_stagger_b_2.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88731,7 +88731,7 @@
   },
   {
     "hash": "00FDE3DF6A7830A1",
-    "path": "",
+    "path": "[assembly:/animations/npc/001_ambient/bodyguard/mr_bodyguard_stand_idle_stop.amd?/mr_bodyguard_stand_idle_stop.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88746,7 +88746,7 @@
   },
   {
     "hash": "002F6B871B97C2A2",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_standtowalk_l90.amd?/guard01_pistol_hunt_standtowalk_l90.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88816,12 +88816,12 @@
   },
   {
     "hash": "00E12B6355D2AC4D",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walk_aim_stairs_u.amd?/guard01_pistol_combat_walk_aim_stairs_u.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "00E54BB173BEB469",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walk_aim_f.amd?/guard01_pistol_combat_walk_aim_f.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88846,7 +88846,7 @@
   },
   {
     "hash": "00DB0E903DF33378",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_aim_b_r.amd?/guard01_pistol_combat_walktostand_aim_b_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88876,7 +88876,7 @@
   },
   {
     "hash": "00226B956C29B36B",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_step_140_l.amd?/guard01_pistol_hunt_step_140_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88931,7 +88931,7 @@
   },
   {
     "hash": "009F0F7066561852",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_aim_r_r.amd?/guard01_pistol_combat_walktostand_aim_r_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88966,12 +88966,12 @@
   },
   {
     "hash": "0008DE9A5D771AB3",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_walktostand_b_r.amd?/guard01_pistol_hunt_walktostand_b_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "00214565B20488B0",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_f_combataim_shoulder_l_2.amd?/guard01_pistol_impact_f_combataim_shoulder_l_2.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -88981,12 +88981,12 @@
   },
   {
     "hash": "0059964018BB7690",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_aim_f_l.amd?/guard01_pistol_combat_walktostand_aim_f_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "00AC9D8CADDA96DA",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_jogtostand_r_0.amd?/guard01_pistol_hunt_jogtostand_r_0.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89111,12 +89111,12 @@
   },
   {
     "hash": "009516900EFE9EEC",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_death_head_2.amd?/guard01_pistol_death_head_2.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "00E35A971C08F42F",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_jogtocrouch_l_l0.amd?/guard01_pistol_combat_jogtocrouch_l_l0.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89156,7 +89156,7 @@
   },
   {
     "hash": "00D1123A52346A71",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_combataim_stagger_b_1.amd?/guard01_pistol_impact_combataim_stagger_b_1.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89191,7 +89191,7 @@
   },
   {
     "hash": "00DA735DD9DA0C20",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_combataim_stagger_l_4.amd?/guard01_pistol_impact_combataim_stagger_l_4.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89216,7 +89216,7 @@
   },
   {
     "hash": "00ACAFB8BAA52B10",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walk_aim_stairs_d.amd?/guard01_pistol_combat_walk_aim_stairs_d.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89246,7 +89246,7 @@
   },
   {
     "hash": "003D43EB18424820",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_f_combataim_leg_r_1.amd?/guard01_pistol_impact_f_combataim_leg_r_1.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89271,7 +89271,7 @@
   },
   {
     "hash": "0067C48693272C09",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_run.amd?/guard01_pistol_combat_run.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89291,7 +89291,7 @@
   },
   {
     "hash": "001C294CB3A60A5B",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_walktostand_aim_f_r.amd?/guard01_pistol_combat_walktostand_aim_f_r.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89331,7 +89331,7 @@
   },
   {
     "hash": "0053B19F8A6DE52A",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_jogtocrouch_l_l180.amd?/guard01_pistol_combat_jogtocrouch_l_l180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89381,17 +89381,17 @@
   },
   {
     "hash": "00C7969568F9773A",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_step_70_l_r.amd?/guard01_pistol_hunt_step_70_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "004C79F5AAD46389",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_f_combataim_leg_l_1.amd?/guard01_pistol_impact_f_combataim_leg_l_1.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
     "hash": "001DBB1CAAEF5F52",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_hunt_step_140_f.amd?/guard01_pistol_hunt_step_140_f.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89446,7 +89446,7 @@
   },
   {
     "hash": "00FE935C67E375AF",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_standtowalk_l.amd?/guard01_pistol_combat_standtowalk_l.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89501,7 +89501,7 @@
   },
   {
     "hash": "00DE58128CAAF27C",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_standtojog_aim_l180.amd?/guard01_pistol_combat_standtojog_aim_l180.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89541,7 +89541,7 @@
   },
   {
     "hash": "00C973CAA21C528B",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_impact_f_combataim_leg_r_2.amd?/guard01_pistol_impact_f_combataim_leg_r_2.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89561,7 +89561,7 @@
   },
   {
     "hash": "001317156D98496A",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_jogtostand_aim_l_0.amd?/guard01_pistol_combat_jogtostand_aim_l_0.atmd].pc_atmd",
     "gameFlags": 128
   },
   {
@@ -89581,7 +89581,7 @@
   },
   {
     "hash": "00C1F189045740F0",
-    "path": "",
+    "path": "[assembly:/animations/npc/006_combat/guard_pistol/guard01_pistol_combat_standtowalk_b.amd?/guard01_pistol_combat_standtowalk_b.atmd].pc_atmd",
     "gameFlags": 128
   },
   {

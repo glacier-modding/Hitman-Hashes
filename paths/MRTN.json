@@ -8031,7 +8031,7 @@
   },
   {
     "hash": "00819FE957A762D0",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/specific/setpieces/mr/mr_turnoff__power_hobbytraintrack_100cm.aln].pc_rtn",
     "gameFlags": 2
   },
   {
@@ -11371,7 +11371,7 @@
   },
   {
     "hash": "007352D80F0F0192",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_waiter_assistant_putdown_right_low.aln].pc_rtn",
     "gameFlags": 128
   },
   {
@@ -11381,7 +11381,7 @@
   },
   {
     "hash": "004551360917B6F8",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/talkact/talkact_mr_stand_smoke.aln].pc_rtn",
     "gameFlags": 128
   },
   {
@@ -11391,12 +11391,12 @@
   },
   {
     "hash": "005B7F0B283B2FCB",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/talkact/talkact_mr_leanrail_left.aln].pc_rtn",
     "gameFlags": 128
   },
   {
     "hash": "002610EA8487F114",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_delivery_man_pick_up_box_100cm.aln].pc_rtn",
     "gameFlags": 128
   },
   {
@@ -11411,7 +11411,7 @@
   },
   {
     "hash": "0077C3DAA2B8EDD4",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_waiter_assistant_pickup_right_mid.aln].pc_rtn",
     "gameFlags": 128
   },
   {
@@ -11421,7 +11421,7 @@
   },
   {
     "hash": "008BCF792EDB5F48",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/specific/misc/flashlight/mr_stand_flashlight_search_over.aln].pc_rtn",
     "gameFlags": 128
   },
   {
@@ -11436,27 +11436,27 @@
   },
   {
     "hash": "00A6376B12A8FFF1",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/talkact/talkact_mr_leanrail_right.aln].pc_rtn",
     "gameFlags": 128
   },
   {
     "hash": "009BC96AC825B93C",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/specific/profession/jogger/mr_jogger_to_jogger_vri.aln].pc_rtn",
     "gameFlags": 128
   },
   {
     "hash": "0099DA015F9C04C4",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_delivery_man_pick_up_box_75cm.aln].pc_rtn",
     "gameFlags": 128
   },
   {
     "hash": "00298852035A10A4",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_delivery_man_put_down_boxes.aln].pc_rtn",
     "gameFlags": 128
   },
   {
     "hash": "005E6FBEE5280E96",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_stand_all_phone.aln].pc_rtn",
     "gameFlags": 128
   },
   {
@@ -11466,7 +11466,7 @@
   },
   {
     "hash": "00CBFB8B7B4E40F0",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_waiter_assistant_pickup_mid.aln].pc_rtn",
     "gameFlags": 128
   },
   {
@@ -11481,7 +11481,7 @@
   },
   {
     "hash": "00D48C406F48AB91",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_waiter_assistant_pour_wine_mid.aln].pc_rtn",
     "gameFlags": 128
   },
   {
@@ -11491,17 +11491,17 @@
   },
   {
     "hash": "001257F0F19FBD9D",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_delivery_man_put_down_box_100cm.aln].pc_rtn",
     "gameFlags": 128
   },
   {
     "hash": "0075F1F0E77E123D",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_waiter_assistant_putdown_low.aln].pc_rtn",
     "gameFlags": 128
   },
   {
     "hash": "00D61CF53CBF4F9B",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_waiter_assistant_putdown_mid.aln].pc_rtn",
     "gameFlags": 128
   },
   {
@@ -11516,7 +11516,7 @@
   },
   {
     "hash": "0007FD23ACB1DE55",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_stand_all_phone_texting.aln].pc_rtn",
     "gameFlags": 128
   },
   {
@@ -11551,17 +11551,17 @@
   },
   {
     "hash": "00700771B215FB09",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/levels/paris/mr_rhodes_bar_fakegun.aln].pc_rtn",
     "gameFlags": 128
   },
   {
     "hash": "002B25CCF8156E89",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_stand_cook_sauce.aln].pc_rtn",
     "gameFlags": 128
   },
   {
     "hash": "00314670B8895CD8",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_waiter_assistant_brew_coffe.aln].pc_rtn",
     "gameFlags": 128
   },
   {
@@ -11611,7 +11611,7 @@
   },
   {
     "hash": "00ED483D550EEB87",
-    "path": "",
+    "path": "[assembly:/animationnetworks/actors/acts/fullbody/maleregular/mr_waiter_assistant_pickup_low.aln].pc_rtn",
     "gameFlags": 128
   },
   {
