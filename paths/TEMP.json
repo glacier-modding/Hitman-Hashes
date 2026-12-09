@@ -428657,9 +428657,8 @@
   },
   {
     "hash": "00F01D1C248F0BDD",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/electronics/kitchen_dishwasher_a.wl2?/kitchen_dishwasher_faucet_a.prim].pc_entitytype",
     "gameFlags": 38,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -469105,9 +469104,8 @@
   },
   {
     "hash": "00015C4FC8E7543A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/rocks/stalactites_big_a.wl2?/stalactites_viruskill_remains_a.linkedprim].pc_entitytype",
     "gameFlags": 2,
-    "hint": "shattersystem01",
     "subType": "template"
   },
   {
@@ -486838,7 +486836,7 @@
   },
   {
     "hash": "004EF03BA2F7F7B3",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/gameplay/traps/stage_waterfeature_a.wl2?/water_wall_glass.prim].pc_entitytype",
     "gameFlags": 2,
     "subType": "template"
   },
@@ -486940,7 +486938,7 @@
   },
   {
     "hash": "002FCE1A5BA1F9CB",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/movieset/copperhead_minion_monster_rig.wl2?/fakecoli_minion_foot_left.prim].pc_entitytype",
     "gameFlags": 2,
     "subType": "template"
   },
@@ -486988,7 +486986,7 @@
   },
   {
     "hash": "0074905E3975E4AE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/movieset/copperhead_minion_monster_rig.wl2?/fakecoli_minion_foot_right.prim].pc_entitytype",
     "gameFlags": 2,
     "subType": "template"
   },
@@ -487090,7 +487088,7 @@
   },
   {
     "hash": "0012C56995DBE442",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/movieset/copperhead_minion_monster_rig.wl2?/fakecoli_minion_leg_left.prim].pc_entitytype",
     "gameFlags": 2,
     "subType": "template"
   },
@@ -487168,7 +487166,7 @@
   },
   {
     "hash": "00C9FC7556570EDD",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/movieset/copperhead_minion_monster_rig.wl2?/fakecoli_minion_hitman.prim].pc_entitytype",
     "gameFlags": 2,
     "subType": "template"
   },
@@ -487324,7 +487322,7 @@
   },
   {
     "hash": "00F59DF6A4043573",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/movieset/copperhead_minion_monster_rig.wl2?/fakecoli_minion_body.prim].pc_entitytype",
     "gameFlags": 2,
     "subType": "template"
   },
@@ -487348,7 +487346,7 @@
   },
   {
     "hash": "00E3AEA63E5FCF19",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/movieset/copperhead_minion_monster_rig.wl2?/fakecoli_minion_leg_right.prim].pc_entitytype",
     "gameFlags": 2,
     "subType": "template"
   },

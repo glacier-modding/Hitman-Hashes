@@ -38651,7 +38651,7 @@
   },
   {
     "hash": "004BC076BC87720C",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/rocks/stalactites_big_a.wl2?/stalactites_viruskill_remains_a.linkedprim].entitytype,[modules:/zvisibilitysaveaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -64741,7 +64741,7 @@
   },
   {
     "hash": "003904C6A02BB703",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/movieset/copperhead_minion_monster_rig.wl2?/fakecoli_minion_leg_right.prim].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -64751,12 +64751,12 @@
   },
   {
     "hash": "00FA37628AF7835B",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/movieset/copperhead_minion_monster_rig.wl2?/fakecoli_minion_leg_left.prim].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
     "hash": "0019641CBC7259D4",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/movieset/copperhead_minion_monster_rig.wl2?/fakecoli_minion_foot_left.prim].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -64781,12 +64781,12 @@
   },
   {
     "hash": "0044A200AFC60E7D",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/movieset/copperhead_minion_monster_rig.wl2?/fakecoli_minion_hitman.prim].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
     "hash": "004C427C614758C5",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/movieset/copperhead_minion_monster_rig.wl2?/fakecoli_minion_foot_right.prim].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -64806,7 +64806,7 @@
   },
   {
     "hash": "0042F79A4FDA4508",
-    "path": "",
+    "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/environment/geometry/props/movieset/copperhead_minion_monster_rig.wl2?/fakecoli_minion_body.prim].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
     "gameFlags": 2
   },
   {
