@@ -385644,9 +385644,8 @@
   },
   {
     "hash": "006E8322C07C1A0F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/levels/the facility/module_dockside_buildings_a.wl2?/facility_dockside_hut_door.prim].pc_entitytype",
     "gameFlags": 18,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -417836,9 +417835,8 @@
   },
   {
     "hash": "00D04AA75AAD68BD",
-    "path": "",
+    "path": "[assembly:/_pro/items/geometry/archmeshes/vial_archmesh/vial_archmesh.wl2?/vial_archmesh_cap.prim].pc_entitytype",
     "gameFlags": 2,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -420123,9 +420121,8 @@
   },
   {
     "hash": "00D7829C9E11BDFF",
-    "path": "",
+    "path": "[assembly:/_pro/items/geometry/quest/stem_cell_capsule_a.wl2?/stem_cell_capsule_a_liquid.linkedprim].pc_entitytype",
     "gameFlags": 34,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -467626,9 +467623,8 @@
   },
   {
     "hash": "005B61ED864A2DCE",
-    "path": "",
+    "path": "[assembly:/_pro/items/templates/firearms/sniper_stealth_a.template?/sniper_scope_a.entitytemplate].pc_entitytype",
     "gameFlags": 2,
-    "hint": "scope_sniper_stealth_a_pristine",
     "subType": "template"
   },
   {
@@ -468203,9 +468199,8 @@
   },
   {
     "hash": "009FB7D1E305C91D",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/setpieces_elusivetargets.template?/setpiece_distraction_shandylaptop.entitytemplate].pc_entitytype",
     "gameFlags": 2,
-    "hint": "setpiece_distraction_shandylaptop",
     "subType": "template"
   },
   {
@@ -487179,7 +487174,7 @@
   },
   {
     "hash": "0018FB6AAE792537",
-    "path": "",
+    "path": "[assembly:/_pro/items/geometry/archmeshes/bottle_archmesh/bottle_archmesh.wl2?/bottle_archmesh.prim].pc_entitytype",
     "gameFlags": 2,
     "subType": "template"
   },

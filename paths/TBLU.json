@@ -296946,9 +296946,8 @@
   },
   {
     "hash": "0033DDC0707215DB",
-    "path": "",
+    "path": "[assembly:/_pro/items/templates/firearms/sniper_stealth_a.template?/sniper_scope_a.entitytemplate].pc_entityblueprint",
     "gameFlags": 2,
-    "hint": "scope_sniper_stealth_a_pristine",
     "subType": "template"
   },
   {
@@ -297523,9 +297522,8 @@
   },
   {
     "hash": "005669466685BA9C",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/setpieces_elusivetargets.template?/setpiece_distraction_shandylaptop.entitytemplate].pc_entityblueprint",
     "gameFlags": 2,
-    "hint": "setpiece_distraction_shandylaptop",
     "subType": "template"
   },
   {
