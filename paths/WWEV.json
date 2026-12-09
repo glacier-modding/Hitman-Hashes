@@ -52971,9 +52971,8 @@
   },
   {
     "hash": "003264CEA3BBD341",
-    "path": "",
-    "gameFlags": 2,
-    "hint": "play_ica_case_beep_open"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/setpieces/containers/ica_case/play_ica_case_beep_open.wwiseevent].pc_wwisebank",
+    "gameFlags": 2
   },
   {
     "hash": "006F47285AD0276C",
