@@ -1830051,16 +1830051,14 @@
   },
   {
     "hash": "00393B7D5910AFDF",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/voices/english(us)/ai/specops02/inca_idle_specops02/inca_idlestaffroom_specops02_specops02_001.wav](dialogue_conversion_settings,202177612).pc_wem",
     "gameFlags": 6,
-    "hint": "sound/wwise/originals/voices/unknown/eod.wav",
     "wemId": "202177612"
   },
   {
     "hash": "003B150CBEEEDCFC",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/voices/english(us)/ai/specops02/inca_idle_specops02/inca_idlestaffroom_specops02_specops02_002.wav](dialogue_conversion_settings,935519016).pc_wem",
     "gameFlags": 6,
-    "hint": "sound/wwise/originals/voices/unknown/eod.wav",
     "wemId": "935519016"
   },
   {
@@ -1851747,9 +1851745,8 @@
   },
   {
     "hash": "0034A507FDB6AF45",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/soundlib_alarms/car_alarm_01.wav](default conversion settings,22013661).pc_wem",
     "gameFlags": 38,
-    "hint": "sound/wwise/originals/voices/unknown/play_caralarm_01a_start_01.wav",
     "wemId": "22013661"
   },
   {
@@ -1883734,9 +1883731,8 @@
   },
   {
     "hash": "007402EA8F9AA3B3",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/burglaralarm_01.wav](default conversion settings,64692361).pc_wem",
     "gameFlags": 6,
-    "hint": "sound/wwise/originals/voices/unknown/play_sfx_burglaralarm_01.wav",
     "wemId": "64692361"
   },
   {
@@ -1959916,7 +1959912,7 @@
   },
   {
     "hash": "00E6700DB0FC9570",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/voices/placeholder/hokkaido/2000_snowcrane/2000_story/dr2191_laurantoperationkaigreeting_kai_001.wav](default conversion settings,256487446).pc_wem",
     "gameFlags": 2,
     "wemId": "256487446"
   },
@@ -1963126,7 +1963122,7 @@
   },
   {
     "hash": "0023EFF1F75456F2",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/8.550495-1-9 ave verum corpus in d major k.wav](default conversion settings,164682095).pc_wem",
     "gameFlags": 2,
     "wemId": "164682095"
   },
