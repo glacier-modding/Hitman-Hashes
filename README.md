@@ -9,7 +9,7 @@
 ![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-88.36%25-yellow.svg)
 ![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.59%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.64%25-green.svg)
-![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.52%25-green.svg)
+![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.53%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
 <!-- BADGES_END -->
 ## Statistics
@@ -72,8 +72,8 @@
 |TBLU     |61589          |61313        |276          |99.55%            |245  |0.40%          |
 |TELI     |65725          |42679        |23046        |64.94%            |0    |0.00%          |
 |TEMP     |92714          |91963        |751          |99.19%            |304  |0.33%          |
-|TEXD     |51527          |49981        |1546         |97.00%            |7    |0.01%          |
-|TEXT     |46904          |45384        |1520         |96.76%            |7    |0.01%          |
+|TEXD     |51527          |49994        |1533         |97.02%            |7    |0.01%          |
+|TEXT     |46904          |45397        |1507         |96.79%            |7    |0.01%          |
 |UICB     |486            |485          |1            |99.79%            |0    |0.00%          |
 |UICT     |486            |485          |1            |99.79%            |0    |0.00%          |
 |VIDB     |107            |107          |0            |100.00%           |0    |0.00%          |
@@ -484,7 +484,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (4,384 missing paths)</summary>
+<summary>HITMAN 3 (2021) (4,358 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -537,8 +537,8 @@
 |SDEF     |513            |513          |0            |100.00%           |0    |0.00%          |
 |TBLU     |57963          |57849        |114          |99.80%            |114  |0.20%          |
 |TEMP     |86788          |86535        |253          |99.71%            |142  |0.16%          |
-|TEXD     |42103          |41428        |675          |98.40%            |7    |0.02%          |
-|TEXT     |43284          |42592        |692          |98.40%            |7    |0.02%          |
+|TEXD     |42103          |41441        |662          |98.43%            |7    |0.02%          |
+|TEXT     |43284          |42605        |679          |98.43%            |7    |0.02%          |
 |UICB     |313            |313          |0            |100.00%           |0    |0.00%          |
 |UICT     |313            |313          |0            |100.00%           |0    |0.00%          |
 |VIDB     |106            |106          |0            |100.00%           |0    |0.00%          |
