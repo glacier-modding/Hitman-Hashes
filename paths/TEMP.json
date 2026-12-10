@@ -515025,12 +515025,12 @@
   },
   {
     "hash": "000BC90A7AC06A37",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_pipe_valve_generic.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
     "hash": "00709DBE781E254C",
-    "path": "",
+    "path": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_fire.template?/fx_pr_sparks_movie01.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -515040,7 +515040,7 @@
   },
   {
     "hash": "00678BDA5F6A97CE",
-    "path": "",
+    "path": "[assembly:/_pro/effects/templates/fire/fx_explosions.template?/fx_e_sparks_movie_01.entitytemplate].pc_entitytemplate",
     "gameFlags": 2
   },
   {
@@ -515050,7 +515050,7 @@
   },
   {
     "hash": "0016041388A431E8",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/coastaltown/templates-mission_copperhead/copperhead_common.template?/act_mr_copperhead_movie_act_talking.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
@@ -515065,7 +515065,7 @@
   },
   {
     "hash": "00244F81064CDA5D",
-    "path": "",
+    "path": "[assembly:/_pro/scenes/missions/coastaltown/templates_mission_mamba.template?/setpiece_winereservation_placeholder.entitytemplate].pc_entitytype",
     "gameFlags": 2
   },
   {
