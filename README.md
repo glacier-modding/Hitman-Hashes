@@ -6,8 +6,8 @@
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.86%25-yellow.svg)
-![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-88.97%25-yellow.svg)
-![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.77%25-green.svg)
+![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-88.98%25-yellow.svg)
+![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.78%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.68%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.53%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
@@ -72,8 +72,8 @@
 |TBLU     |61589          |61372        |217          |99.65%            |199  |0.32%          |
 |TELI     |65725          |65443        |282          |99.57%            |0    |0.00%          |
 |TEMP     |92714          |92089        |625          |99.33%            |252  |0.27%          |
-|TEXD     |51527          |50125        |1402         |97.28%            |7    |0.01%          |
-|TEXT     |46904          |45528        |1376         |97.07%            |7    |0.01%          |
+|TEXD     |51527          |50131        |1396         |97.29%            |7    |0.01%          |
+|TEXT     |46904          |45534        |1370         |97.08%            |7    |0.01%          |
 |UICB     |486            |485          |1            |99.79%            |0    |0.00%          |
 |UICT     |486            |485          |1            |99.79%            |0    |0.00%          |
 |VIDB     |107            |107          |0            |100.00%           |0    |0.00%          |
@@ -281,7 +281,7 @@
 
 
 <details>
-<summary>HITMAN (2016) (78,020 missing paths)</summary>
+<summary>HITMAN (2016) (78,014 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -329,8 +329,8 @@
 |TBLU     |18625          |18601        |24           |99.87%            |6    |0.03%          |
 |TELI     |1              |1            |0            |100.00%           |0    |0.00%          |
 |TEMP     |31646          |31592        |54           |99.83%            |29   |0.09%          |
-|TEXD     |23468          |22928        |540          |97.70%            |1    |0.00%          |
-|TEXT     |23968          |23426        |542          |97.74%            |1    |0.00%          |
+|TEXD     |23468          |22931        |537          |97.71%            |1    |0.00%          |
+|TEXT     |23968          |23429        |539          |97.75%            |1    |0.00%          |
 |UICB     |117            |117          |0            |100.00%           |0    |0.00%          |
 |UICT     |117            |117          |0            |100.00%           |0    |0.00%          |
 |VIDB     |46             |46           |0            |100.00%           |0    |0.00%          |
@@ -348,7 +348,7 @@
 
 
 <details>
-<summary>HITMAN Sniper Assassin (2018) (263 missing paths)</summary>
+<summary>HITMAN Sniper Assassin (2018) (251 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -395,8 +395,8 @@
 |SDEF     |16             |16           |0            |100.00%           |0    |0.00%          |
 |TBLU     |3982           |3980         |2            |99.95%            |2    |0.05%          |
 |TEMP     |5043           |5041         |2            |99.96%            |2    |0.04%          |
-|TEXD     |5386           |5364         |22           |99.59%            |0    |0.00%          |
-|TEXT     |5554           |5532         |22           |99.60%            |0    |0.00%          |
+|TEXD     |5386           |5370         |16           |99.70%            |0    |0.00%          |
+|TEXT     |5554           |5538         |16           |99.71%            |0    |0.00%          |
 |UICB     |70             |70           |0            |100.00%           |0    |0.00%          |
 |UICT     |70             |70           |0            |100.00%           |0    |0.00%          |
 |VIDB     |47             |47           |0            |100.00%           |0    |0.00%          |
@@ -414,7 +414,7 @@
 
 
 <details>
-<summary>HITMAN 2 (2018) (2,117 missing paths)</summary>
+<summary>HITMAN 2 (2018) (2,111 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -465,8 +465,8 @@
 |SDEF     |369            |369          |0            |100.00%           |0    |0.00%          |
 |TBLU     |38297          |38281        |16           |99.96%            |16   |0.04%          |
 |TEMP     |61076          |61034        |42           |99.93%            |17   |0.03%          |
-|TEXD     |33978          |33524        |454          |98.66%            |3    |0.01%          |
-|TEXT     |34680          |34226        |454          |98.69%            |3    |0.01%          |
+|TEXD     |33978          |33527        |451          |98.67%            |3    |0.01%          |
+|TEXT     |34680          |34229        |451          |98.70%            |3    |0.01%          |
 |UICB     |219            |219          |0            |100.00%           |0    |0.00%          |
 |UICT     |219            |219          |0            |100.00%           |0    |0.00%          |
 |VIDB     |73             |73           |0            |100.00%           |0    |0.00%          |
