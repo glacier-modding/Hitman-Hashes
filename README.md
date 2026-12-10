@@ -1,12 +1,12 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-93.35%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-93.37%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-30/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.87%25-yellow.svg)
-![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-89.08%25-yellow.svg)
+![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-89.12%25-yellow.svg)
 ![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.82%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.68%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.53%25-green.svg)
@@ -51,7 +51,7 @@
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |JSON     |3355           |3165         |190          |94.34%            |0    |0.00%          |
-|LINE     |34445          |34313        |132          |99.62%            |0    |0.00%          |
+|LINE     |34445          |34318        |127          |99.63%            |0    |0.00%          |
 |LOCM     |18             |16           |2            |88.89%            |0    |0.00%          |
 |LOCR     |10564          |10433        |131          |98.76%            |0    |0.00%          |
 |MATB     |5995           |5952         |43           |99.28%            |6    |0.10%          |
@@ -85,10 +85,10 @@
 |WSGT     |152            |149          |3            |98.03%            |3    |1.97%          |
 |WSWB     |65             |65           |0            |100.00%           |0    |0.00%          |
 |WSWT     |70             |70           |0            |100.00%           |0    |0.00%          |
-|WWEM     |385750         |285154       |100596       |73.92%            |74645|19.35%         |
+|WWEM     |385750         |285479       |100271       |74.01%            |74645|19.35%         |
 |WWES     |201673         |201673       |0            |100.00%           |0    |0.00%          |
 |WWEV     |27843          |27581        |262          |99.06%            |228  |0.82%          |
-|WWFX     |18803          |18739        |64           |99.66%            |0    |0.00%          |
+|WWFX     |18803          |18742        |61           |99.68%            |0    |0.00%          |
 |YSHP     |4              |4            |0            |100.00%           |0    |0.00%          |
 <!-- STATISTICS_TABLE_END -->
 </details>
@@ -281,7 +281,7 @@
 
 
 <details>
-<summary>HITMAN (2016) (77,303 missing paths)</summary>
+<summary>HITMAN (2016) (76,970 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -309,7 +309,7 @@
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |JSON     |1387           |1228         |159          |88.54%            |0    |0.00%          |
-|LINE     |3835           |3787         |48           |98.75%            |0    |0.00%          |
+|LINE     |3835           |3792         |43           |98.88%            |0    |0.00%          |
 |LOCM     |1              |1            |0            |100.00%           |0    |0.00%          |
 |LOCR     |3181           |3074         |107          |96.64%            |0    |0.00%          |
 |MATB     |2017           |2017         |0            |100.00%           |0    |0.00%          |
@@ -339,9 +339,9 @@
 |WSGT     |22             |22           |0            |100.00%           |0    |0.00%          |
 |WSWB     |26             |26           |0            |100.00%           |0    |0.00%          |
 |WSWT     |26             |26           |0            |100.00%           |0    |0.00%          |
-|WWEM     |239144         |164219       |74925        |68.67%            |73932|30.92%         |
+|WWEM     |239144         |164544       |74600        |68.81%            |73932|30.92%         |
 |WWEV     |21123          |21034        |89           |99.58%            |55   |0.26%          |
-|WWFX     |16742          |16709        |33           |99.80%            |0    |0.00%          |
+|WWFX     |16742          |16712        |30           |99.82%            |0    |0.00%          |
 |YSHP     |3              |3            |0            |100.00%           |0    |0.00%          |
 
 </details>
