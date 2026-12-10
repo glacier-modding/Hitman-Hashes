@@ -7,7 +7,7 @@
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.87%25-yellow.svg)
 ![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-89.08%25-yellow.svg)
-![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.80%25-green.svg)
+![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.82%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.68%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.53%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
@@ -50,7 +50,7 @@
 |GFXV     |340            |335          |5            |98.53%            |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
-|JSON     |3355           |3146         |209          |93.77%            |19   |0.57%          |
+|JSON     |3355           |3165         |190          |94.34%            |0    |0.00%          |
 |LINE     |34445          |34309        |136          |99.61%            |0    |0.00%          |
 |LOCM     |18             |16           |2            |88.89%            |0    |0.00%          |
 |LOCR     |10564          |10433        |131          |98.76%            |0    |0.00%          |
@@ -348,7 +348,7 @@
 
 
 <details>
-<summary>HITMAN Sniper Assassin (2018) (225 missing paths)</summary>
+<summary>HITMAN Sniper Assassin (2018) (206 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -376,7 +376,7 @@
 |GFXV     |7              |7            |0            |100.00%           |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
-|JSON     |463            |444          |19           |95.90%            |19   |4.10%          |
+|JSON     |463            |463          |0            |100.00%           |0    |0.00%          |
 |LINE     |1917           |1913         |4            |99.79%            |0    |0.00%          |
 |LOCR     |208            |208          |0            |100.00%           |0    |0.00%          |
 |MATB     |630            |630          |0            |100.00%           |0    |0.00%          |
