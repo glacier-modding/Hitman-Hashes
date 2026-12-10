@@ -12456,9 +12456,8 @@
   },
   {
     "hash": "004D46B53D4B9D67",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "missionconfig.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/missionconfig.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "0081B0BF7796D935",
@@ -12487,9 +12486,8 @@
   },
   {
     "hash": "00FD27E2AA4DE590",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/agent47/hub.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/agent47/hub.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "008EE12A8406171D",
@@ -12503,9 +12501,8 @@
   },
   {
     "hash": "005E855834F2E99E",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/agent47/masteryunlockable.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/agent47/masteryunlockable.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "000FC4F1F2667173",
@@ -12799,9 +12796,8 @@
   },
   {
     "hash": "002E4FD8AD892A11",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/common/data/contract_icon.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/common/data/contract_icon.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "00980D61CA6672D7",
@@ -12925,9 +12921,8 @@
   },
   {
     "hash": "000E37A7D867BB19",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/common/data/isioiaccountavailable.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/common/data/isioiaccountavailable.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "00E4FA2B0F7240A6",
@@ -13356,27 +13351,23 @@
   },
   {
     "hash": "007F745E83264970",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/common/views/dashboard/dashboard_category_live/contract.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/common/views/dashboard/dashboard_category_live/contract.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "003E35DD3ED8EB77",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/common/views/dashboard/dashboard_category_live/goonline.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/common/views/dashboard/dashboard_category_live/goonline.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "00D09B2628940ED3",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/common/views/dashboard/dashboard_category_live/nocontent.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/common/views/dashboard/dashboard_category_live/nocontent.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "0019484E038041A1",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/common/views/dashboard/dashboard_category_live/template.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/common/views/dashboard/dashboard_category_live/template.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "00CE31D590E1D01D",
@@ -13410,9 +13401,8 @@
   },
   {
     "hash": "002CBB80CDD1B4FA",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/common/views/dashboard/dashboard_category_story/contract.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/common/views/dashboard/dashboard_category_story/contract.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "00958477D3139590",
@@ -13856,9 +13846,8 @@
   },
   {
     "hash": "003A90491B9377F3",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/common/views/options/controller.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/common/views/options/controller.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "000D2E949A0F1BFD",
@@ -13887,21 +13876,18 @@
   },
   {
     "hash": "00F243FFC86733D5",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/common/views/options/credits/credits_hitmansniper.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/common/views/options/credits/credits_hitmansniper.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "00C3C38E38A81FAC",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/common/views/options/credits/credits_legal.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/common/views/options/credits/credits_legal.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "00E5FBA071890B23",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/common/views/options/credits_text.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/common/views/options/credits_text.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "009D4F54F793BCAE",
@@ -13980,9 +13966,8 @@
   },
   {
     "hash": "000EDE61A7226C79",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/common/views/options/playeraid.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/common/views/options/playeraid.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "00CAC9BA71BBD2A8",
@@ -14196,9 +14181,8 @@
   },
   {
     "hash": "001426501E1EDCED",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/hub/dashboard.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/hub/dashboard.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "00B80663E7C5A1FD",
@@ -14212,15 +14196,13 @@
   },
   {
     "hash": "00AEEDC09C43964E",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/hub/dashboardgoonline.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/hub/dashboardgoonline.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "005D32A87F41C2DD",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "pages/hub/dashboardhawk.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/pages/hub/dashboardhawk.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "007B924970D58B08",
@@ -14579,9 +14561,8 @@
   },
   {
     "hash": "002F8E90B7A25050",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "storyconfig.json"
+    "path": "[assembly:/_pro/online/sniperchallenge/cloudstorage/resources/storyconfig.json](base:default).pc_json",
+    "gameFlags": 32
   },
   {
     "hash": "003D7F33C803CD14",
