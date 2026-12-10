@@ -6,7 +6,7 @@
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.87%25-yellow.svg)
-![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-89.14%25-yellow.svg)
+![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-89.15%25-yellow.svg)
 ![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.82%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.68%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.53%25-green.svg)
@@ -64,7 +64,7 @@
 |NAVP     |90             |90           |0            |100.00%           |0    |0.00%          |
 |ORES     |9              |9            |0            |100.00%           |0    |0.00%          |
 |PREL     |155            |155          |0            |100.00%           |0    |0.00%          |
-|PRIM     |45746          |44296        |1450         |96.83%            |1    |0.00%          |
+|PRIM     |45746          |44355        |1391         |96.96%            |1    |0.00%          |
 |REPO     |3              |3            |0            |100.00%           |0    |0.00%          |
 |RTLV     |154            |150          |4            |97.40%            |2    |1.30%          |
 |SCDA     |956            |929          |27           |97.18%            |0    |0.00%          |
@@ -85,7 +85,7 @@
 |WSGT     |152            |149          |3            |98.03%            |3    |1.97%          |
 |WSWB     |65             |65           |0            |100.00%           |0    |0.00%          |
 |WSWT     |70             |70           |0            |100.00%           |0    |0.00%          |
-|WWEM     |385750         |285514       |100236       |74.02%            |74645|19.35%         |
+|WWEM     |385750         |285531       |100219       |74.02%            |74645|19.35%         |
 |WWES     |201673         |201673       |0            |100.00%           |0    |0.00%          |
 |WWEV     |27843          |27585        |258          |99.07%            |228  |0.82%          |
 |WWFX     |18803          |18751        |52           |99.72%            |0    |0.00%          |
@@ -281,7 +281,7 @@
 
 
 <details>
-<summary>HITMAN (2016) (76,866 missing paths)</summary>
+<summary>HITMAN (2016) (76,790 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -321,7 +321,7 @@
 |MRTR     |239            |239          |0            |100.00%           |0    |0.00%          |
 |NAVP     |20             |20           |0            |100.00%           |0    |0.00%          |
 |ORES     |4              |4            |0            |100.00%           |0    |0.00%          |
-|PRIM     |17369          |16887        |482          |97.22%            |0    |0.00%          |
+|PRIM     |17369          |16946        |423          |97.56%            |0    |0.00%          |
 |REPO     |1              |1            |0            |100.00%           |0    |0.00%          |
 |RTLV     |60             |58           |2            |96.67%            |0    |0.00%          |
 |SCDA     |226            |199          |27           |88.05%            |0    |0.00%          |
@@ -339,7 +339,7 @@
 |WSGT     |22             |22           |0            |100.00%           |0    |0.00%          |
 |WSWB     |26             |26           |0            |100.00%           |0    |0.00%          |
 |WSWT     |26             |26           |0            |100.00%           |0    |0.00%          |
-|WWEM     |239144         |164579       |74565        |68.82%            |73932|30.92%         |
+|WWEM     |239144         |164596       |74548        |68.83%            |73932|30.92%         |
 |WWEV     |21123          |21038        |85           |99.60%            |55   |0.26%          |
 |WWFX     |16742          |16721        |21           |99.87%            |0    |0.00%          |
 |YSHP     |3              |3            |0            |100.00%           |0    |0.00%          |
