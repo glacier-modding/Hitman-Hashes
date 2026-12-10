@@ -1,13 +1,13 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-93.30%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-93.31%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-30/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.87%25-yellow.svg)
 ![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-88.98%25-yellow.svg)
-![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.78%25-green.svg)
+![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.80%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.68%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.53%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
@@ -55,7 +55,7 @@
 |LOCM     |18             |16           |2            |88.89%            |0    |0.00%          |
 |LOCR     |10564          |10160        |404          |96.18%            |0    |0.00%          |
 |MATB     |5995           |5952         |43           |99.28%            |6    |0.10%          |
-|MATE     |1152           |1122         |30           |97.40%            |0    |0.00%          |
+|MATE     |1152           |1125         |27           |97.66%            |0    |0.00%          |
 |MATI     |19652          |19576        |76           |99.61%            |74   |0.38%          |
 |MATT     |5994           |5951         |43           |99.28%            |6    |0.10%          |
 |MJBA     |21790          |20872        |918          |95.79%            |0    |0.00%          |
@@ -64,7 +64,7 @@
 |NAVP     |90             |90           |0            |100.00%           |0    |0.00%          |
 |ORES     |9              |9            |0            |100.00%           |0    |0.00%          |
 |PREL     |155            |155          |0            |100.00%           |0    |0.00%          |
-|PRIM     |45746          |44274        |1472         |96.78%            |1    |0.00%          |
+|PRIM     |45746          |44277        |1469         |96.79%            |1    |0.00%          |
 |REPO     |3              |3            |0            |100.00%           |0    |0.00%          |
 |RTLV     |154            |150          |4            |97.40%            |2    |1.30%          |
 |SCDA     |956            |929          |27           |97.18%            |0    |0.00%          |
@@ -72,8 +72,8 @@
 |TBLU     |61589          |61372        |217          |99.65%            |199  |0.32%          |
 |TELI     |65725          |65443        |282          |99.57%            |0    |0.00%          |
 |TEMP     |92714          |92089        |625          |99.33%            |252  |0.27%          |
-|TEXD     |51527          |50131        |1396         |97.29%            |7    |0.01%          |
-|TEXT     |46904          |45534        |1370         |97.08%            |7    |0.01%          |
+|TEXD     |51527          |50137        |1390         |97.30%            |7    |0.01%          |
+|TEXT     |46904          |45540        |1364         |97.09%            |7    |0.01%          |
 |UICB     |486            |485          |1            |99.79%            |0    |0.00%          |
 |UICT     |486            |485          |1            |99.79%            |0    |0.00%          |
 |VIDB     |107            |107          |0            |100.00%           |0    |0.00%          |
@@ -348,7 +348,7 @@
 
 
 <details>
-<summary>HITMAN Sniper Assassin (2018) (243 missing paths)</summary>
+<summary>HITMAN Sniper Assassin (2018) (225 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -380,7 +380,7 @@
 |LINE     |1917           |1913         |4            |99.79%            |0    |0.00%          |
 |LOCR     |208            |208          |0            |100.00%           |0    |0.00%          |
 |MATB     |630            |630          |0            |100.00%           |0    |0.00%          |
-|MATE     |255            |250          |5            |98.04%            |0    |0.00%          |
+|MATE     |255            |253          |2            |99.22%            |0    |0.00%          |
 |MATI     |1895           |1895         |0            |100.00%           |0    |0.00%          |
 |MATT     |630            |630          |0            |100.00%           |0    |0.00%          |
 |MJBA     |4437           |4409         |28           |99.37%            |0    |0.00%          |
@@ -388,15 +388,15 @@
 |MRTR     |35             |35           |0            |100.00%           |0    |0.00%          |
 |NAVP     |1              |1            |0            |100.00%           |0    |0.00%          |
 |ORES     |5              |5            |0            |100.00%           |0    |0.00%          |
-|PRIM     |2025           |2021         |4            |99.80%            |0    |0.00%          |
+|PRIM     |2025           |2024         |1            |99.95%            |0    |0.00%          |
 |REPO     |1              |1            |0            |100.00%           |0    |0.00%          |
 |RTLV     |3              |3            |0            |100.00%           |0    |0.00%          |
 |SCDA     |15             |15           |0            |100.00%           |0    |0.00%          |
 |SDEF     |16             |16           |0            |100.00%           |0    |0.00%          |
 |TBLU     |3982           |3980         |2            |99.95%            |2    |0.05%          |
 |TEMP     |5043           |5041         |2            |99.96%            |2    |0.04%          |
-|TEXD     |5386           |5370         |16           |99.70%            |0    |0.00%          |
-|TEXT     |5554           |5538         |16           |99.71%            |0    |0.00%          |
+|TEXD     |5386           |5376         |10           |99.81%            |0    |0.00%          |
+|TEXT     |5554           |5544         |10           |99.82%            |0    |0.00%          |
 |UICB     |70             |70           |0            |100.00%           |0    |0.00%          |
 |UICT     |70             |70           |0            |100.00%           |0    |0.00%          |
 |VIDB     |47             |47           |0            |100.00%           |0    |0.00%          |
