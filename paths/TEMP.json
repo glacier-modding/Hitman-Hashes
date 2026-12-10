@@ -367722,9 +367722,8 @@
   },
   {
     "hash": "0038A9CE8153F683",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/flags/pennant_banner_flags_a.wl2?/pennant_banner_white_a_long.prim].pc_entitytype",
     "gameFlags": 36,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -440981,9 +440980,8 @@
   },
   {
     "hash": "0086E4D03B73F799",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "inventoryvault_player_default"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/inventoryvault_player_default.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00E01002D3D078C9",
@@ -460406,219 +460404,183 @@
   },
   {
     "hash": "00BCE1607F36D6F4",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actionclearholstered"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actionclearholstered.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "002A9968971485FF",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiondrop"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiondrop.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "001EC3FB4ED6C5C1",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiondrop_allitemsimmediate"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiondrop_allitemsimmediate.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "0078F1D917CC202E",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actionfindammo"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actionfindammo.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "004B228F97C277FC",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiongetholstered"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiongetholstered.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00116FD78EA6E34C",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiongetslotfromitem"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiongetslotfromitem.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "004FF0FDA6F78C3F",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiongroup_agility"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiongroup_agility.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "001DF13E43FF655C",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiongroup_changeoutfit"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiongroup_changeoutfit.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "005750619A866A15",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiongroup_cheat"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiongroup_cheat.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "0064FF88171B9933",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiongroup_drop"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiongroup_drop.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "0081F658AF97A205",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiongroup_dropimmediate"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiongroup_dropimmediate.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00E885BA9900DF17",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiongroup_holster"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiongroup_holster.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00FE356C78A87387",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiongroup_interaction_fullbody"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiongroup_interaction_fullbody.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00883132EFBF4963",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiongroup_menudrop"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiongroup_menudrop.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00D4EEC301AFF34B",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiongroup_menuequip"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiongroup_menuequip.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00247A39DE79E6D2",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiongroup_menuholster"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiongroup_menuholster.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "000A50B70B04F698",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiongroup_pickupitem"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiongroup_pickupitem.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00E1531251403FC5",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiongroup_reload"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiongroup_reload.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "0039761FD2DF3E12",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actionholster"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actionholster.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00B5ED628C0E035A",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actionholsterordrop_immediate"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actionholsterordrop_immediate.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00C477D85DBC3322",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actionmoveitem"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actionmoveitem.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00B1C5D64A043B2D",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actionpickup"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actionpickup.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "009D8559EDAB6804",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actionreloadfirearm"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actionreloadfirearm.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00A56AAA1FF82133",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actionsetholstered"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actionsetholstered.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00B8A38B15F9B332",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actionspawnitem"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actionspawnitem.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00A8D4B517F20E62",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiontransferquantity"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiontransferquantity.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00489C8B1448CF4D",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_actiontransfervaultitems"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_actiontransfervaultitems.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "0001BD1828C59A8B",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_commandresponse_drop"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_commandresponse_drop.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "0026209364A9B0A0",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_commandresponse_dropstack"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_commandresponse_dropstack.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "007F3A48A3F8707C",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_commandresponse_move"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_commandresponse_move.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00C4DD5D62CD0E8B",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_commandresponse_pickup_l"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_commandresponse_pickup_l.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "0038D39F392B285E",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_commandresponse_pickup_r"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_commandresponse_pickup_r.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00254D33C6A6AEA2",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_commandresponse_reload"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_commandresponse_reload.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "0099F3F3A7DA2904",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_commandresponse_stack"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_commandresponse_stack.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00B768674227A15A",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_commandresponse_swap_rl"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_commandresponse_swap_rl.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00287381294B741C",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "playervault_rule_canholster"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/playervault_rule_canholster.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "0074440138218C0A",
@@ -484830,9 +484792,8 @@
   },
   {
     "hash": "002DEC7E29D20593",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "inventoryvault_outfit_guard"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/inventoryvault_outfit_guard.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "0038641C4CAB4658",
@@ -485304,9 +485265,8 @@
   },
   {
     "hash": "00B855E16513AA38",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "inventoryvault_outfit_default"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/inventoryvault_outfit_default.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00B96D90F7957ECB",
@@ -485495,9 +485455,8 @@
   },
   {
     "hash": "00EA1E17F7E5AB53",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "inventoryvault_outfit_utility"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/inventoryvault_outfit_utility.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00EA3F9A7BAFFA15",
@@ -485507,9 +485466,8 @@
   },
   {
     "hash": "00EAD04FB58B572F",
-    "path": "",
-    "gameFlags": 32,
-    "hint": "inventoryvault_outfit_kitchenstaff"
+    "path": "[assembly:/_pro/design/gamecore/inventory.template?/inventoryvault_outfit_kitchenstaff.entitytemplate].pc_entitytype",
+    "gameFlags": 32
   },
   {
     "hash": "00EC7E0B87A46617",
