@@ -138438,9 +138438,8 @@
   },
   {
     "hash": "00047C063D5051A7",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_bellini_radio_distraction"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/hokkaido_unique_bellini/play_bellini_radio_distraction.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0081E9C6EC457130",
@@ -138590,9 +138589,8 @@
   },
   {
     "hash": "00DABA7142A74462",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_bellini_radio_envmusic"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/hokkaido_unique_bellini/play_bellini_radio_envmusic.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "007F33F89FC57BD4",
@@ -138948,9 +138946,8 @@
   },
   {
     "hash": "00FA9B6B2B421B8F",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "stop_sfx_weedcluster_override_alarm"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/sfx_alarms/et_greentini_alarms/stop_sfx_weedcluster_override_alarm.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00745E5435EFC11D",
@@ -139001,9 +138998,8 @@
   },
   {
     "hash": "00294B05FDAB1AFF",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_sfx_weedcluster_fire_alarm"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/sfx_alarms/et_greentini_alarms/play_sfx_weedcluster_fire_alarm.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00BAE78AB3836044",
@@ -139028,9 +139024,8 @@
   },
   {
     "hash": "00AE428E044200F3",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "stop_sfx_weedcluster_draining_alarm"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/sfx_alarms/et_greentini_alarms/stop_sfx_weedcluster_draining_alarm.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00C03BC277C0CAD9",
@@ -139093,9 +139088,8 @@
   },
   {
     "hash": "00AEF8EB928B2EF3",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_sfx_weedcluster_override_alarm"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/sfx_alarms/et_greentini_alarms/play_sfx_weedcluster_override_alarm.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "003DB745F6A19859",
@@ -139137,9 +139131,8 @@
   },
   {
     "hash": "005D17FB29BD5D80",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_sfx_weedcluster_draining_alarm"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/sfx_alarms/et_greentini_alarms/play_sfx_weedcluster_draining_alarm.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00DC9E9DEB91E62C",
@@ -139188,9 +139181,8 @@
   },
   {
     "hash": "000BC8F6B41A43B3",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_camera_stop_recording"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/newzealand_unique/et_shamrock_unique/play_camera_stop_recording.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00873E91E1DA2A29",
@@ -139200,9 +139192,8 @@
   },
   {
     "hash": "0020A3444DB3DCCF",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_camera_start_recording"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/newzealand_unique/et_shamrock_unique/play_camera_start_recording.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0079BC313F035D76",
@@ -139216,9 +139207,8 @@
   },
   {
     "hash": "00E40A20280B50F9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_shamrock_treadmill_lp"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/newzealand_unique/et_shamrock_unique/play_shamrock_treadmill_lp.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "000E6A2A840C8D97",
@@ -139237,9 +139227,8 @@
   },
   {
     "hash": "00658DB8B603E84C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_shamrock_bunnysuite_alarm"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/props_events/sfx_alarms/et_shamrock_alarms/play_shamrock_bunnysuite_alarm.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "001C040BC1F74FFE",
@@ -139268,9 +139257,8 @@
   },
   {
     "hash": "0058C4B35E768C3A",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "stop_shamrock_treadmill_lp"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/newzealand_unique/et_shamrock_unique/stop_shamrock_treadmill_lp.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0085252525C0D500",
@@ -139285,15 +139273,13 @@
   },
   {
     "hash": "000CB391550AD8A2",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_et_grog_souppot_item_splash"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/dugong_unique/et_grog_unique/play_et_grog_souppot_item_splash.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0040A874FE07320C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_et_grog_souppot_goodingredient_os"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/dugong_unique/et_grog_unique/play_et_grog_souppot_goodingredient_os.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "003D29B3495A067E",
@@ -139318,9 +139304,8 @@
   },
   {
     "hash": "000414E47D1F472A",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_sfx_et_grog_voodoodollcrafting_createdoll_start_lp"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/dugong_unique/et_grog_unique/voodoodollcrafting/play_sfx_et_grog_voodoodollcrafting_createdoll_start_lp.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00C7BA62F01BE2D2",
@@ -139329,9 +139314,8 @@
   },
   {
     "hash": "0093100848057624",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_et_grog_souppot_badingredient_os"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/dugong_unique/et_grog_unique/play_et_grog_souppot_badingredient_os.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "0025C6442EECACEB",
@@ -139340,9 +139324,8 @@
   },
   {
     "hash": "005E8F0EEA23F74E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_et_grog_voodoodoolcraft_additem_os"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/dugong_unique/et_grog_unique/voodoodollcrafting/play_et_grog_voodoodoolcraft_additem_os.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00C0954FCFCDF41C",
@@ -139371,15 +139354,13 @@
   },
   {
     "hash": "00C230E50CA4F4C9",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_et_grog_voodoodollcraft_itemsplash_os"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/dugong_unique/et_grog_unique/voodoodollcrafting/play_et_grog_voodoodollcraft_itemsplash_os.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "008252C543FFDC22",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_sfx_et_grog_voodoodollcrafting_createdoll_end_os"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/dugong_unique/et_grog_unique/voodoodollcrafting/play_sfx_et_grog_voodoodollcrafting_createdoll_end_os.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "004274D2F3899A1F",
@@ -139400,9 +139381,8 @@
   },
   {
     "hash": "003FB7E933946820",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_sfx_grog_canvaspainting_attach"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/dugong_unique/et_grog_unique/play_sfx_grog_canvaspainting_attach.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00157D001A13DB2A",
@@ -139427,15 +139407,13 @@
   },
   {
     "hash": "00D7C054DC9ED714",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_sfx_grog_pillowmove"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/dugong_unique/et_grog_unique/play_sfx_grog_pillowmove.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00A00555F78D3650",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "play_sfx_grog_pillowshot"
+    "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_interactiveprops/sfx_interactiveprops_unique/dugong_unique/et_grog_unique/play_sfx_grog_pillowshot.wwiseevent].pc_wwisebank",
+    "gameFlags": 8
   },
   {
     "hash": "00D614117216133C",

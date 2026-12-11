@@ -96726,9 +96726,8 @@
   },
   {
     "hash": "0004C87A6284169E",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "autonomous_farm_marker_light"
+    "path": "[assembly:/_pro/environment/materials/kits/greentini/autonomous_farm/autonomous_farm_marker_light.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "004DBDCC1E56BF2F",
@@ -96770,9 +96769,8 @@
   },
   {
     "hash": "00040FD0361ECF19",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "black_void"
+    "path": "[assembly:/_pro/environment/materials/kits/greentini/autonomous_farm/black_void.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "004382F9C5321AB3",
@@ -96791,9 +96789,8 @@
   },
   {
     "hash": "006F7D8861FF07D5",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "autonomous_farm_connector_harness"
+    "path": "[assembly:/_pro/environment/materials/kits/greentini/autonomous_farm/autonomous_farm_connector_harness.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00C2B051653891EF",
@@ -96832,9 +96829,8 @@
   },
   {
     "hash": "00E197828426FC7B",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "autonomous_farm_grow_tower"
+    "path": "[assembly:/_pro/environment/materials/kits/greentini/autonomous_farm/autonomous_farm_grow_tower.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00684B859C1A0D4C",
@@ -96926,9 +96922,8 @@
   },
   {
     "hash": "00AF376F07D8C7BD",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "autonomous_farm_seeding_harvesting_kit"
+    "path": "[assembly:/_pro/environment/materials/kits/greentini/autonomous_farm/autonomous_farm_seeding_harvesting_kit.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00FDED10976CA2C9",
@@ -97051,15 +97046,13 @@
   },
   {
     "hash": "00AE233F984B4C94",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "autonomous_farm_company_logo_decal"
+    "path": "[assembly:/_pro/environment/materials/kits/greentini/autonomous_farm/autonomous_farm_company_logo_decal.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00EBD1BF261A1A19",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "autonomous_farm_grow_light_tube"
+    "path": "[assembly:/_pro/environment/materials/kits/greentini/autonomous_farm/autonomous_farm_grow_light_tube.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00C3E2129E76EB55",
@@ -97094,9 +97087,8 @@
   },
   {
     "hash": "0063E9E1CC1B4688",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "autonomous_farm_company_logo_decal_plant_holder"
+    "path": "[assembly:/_pro/environment/materials/kits/greentini/autonomous_farm/autonomous_farm_company_logo_decal_plant_holder.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00E287476A394408",
@@ -97111,9 +97103,8 @@
   },
   {
     "hash": "00FF63B9012D13AB",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "autonomous_farm_mule_bot_wheels_lights"
+    "path": "[assembly:/_pro/environment/materials/kits/greentini/autonomous_farm/autonomous_farm_mule_bot_wheels_lights.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "002EBA382666B55D",
@@ -97133,9 +97124,8 @@
   },
   {
     "hash": "0038E771EB17F8EA",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "autonomous_farm_plant_holder"
+    "path": "[assembly:/_pro/environment/materials/kits/greentini/autonomous_farm/autonomous_farm_plant_holder.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "0066E4ABC872BF27",
@@ -97155,9 +97145,8 @@
   },
   {
     "hash": "00988970D29E6F38",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "autonomous_farm_conveyor_belt_a"
+    "path": "[assembly:/_pro/environment/materials/kits/greentini/autonomous_farm/autonomous_farm_conveyor_belt_a.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00D34FB853F19EB7",
@@ -97186,9 +97175,8 @@
   },
   {
     "hash": "00244222A25F8293",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "autonomous_farm_mule_bot_base"
+    "path": "[assembly:/_pro/environment/materials/kits/greentini/autonomous_farm/autonomous_farm_mule_bot_base.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "00AB3F1D8FAEF172",
@@ -97259,9 +97247,8 @@
   },
   {
     "hash": "00153CD5354645AF",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "autonomous_farm_hazard_signs"
+    "path": "[assembly:/_pro/environment/materials/kits/greentini/autonomous_farm/autonomous_farm_hazard_signs.mi].pc_mi",
+    "gameFlags": 8
   },
   {
     "hash": "002712C32DB6120B",

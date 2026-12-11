@@ -229528,12 +229528,12 @@
   },
   {
     "hash": "000E4FF4CA48BCA4",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_marker_light.texture?/emissive_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
     "hash": "000D2CEA6173AE1B",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_conveyor_belt_a.texture?/diffuse_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -229563,7 +229563,7 @@
   },
   {
     "hash": "00A814FC76864BE0",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_grow_light_tube.texture?/diffuse_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -229603,7 +229603,7 @@
   },
   {
     "hash": "00B6103099C769EE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_mule_bot_wheels_lights.texture?/diffuse_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -229698,12 +229698,12 @@
   },
   {
     "hash": "00B653196D0416F0",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_grow_tower.texture?/diffuse_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
     "hash": "0047095E4CC38AD1",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_grow_light_tube.texture?/normal_a.tex](asnormalmap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -229798,7 +229798,7 @@
   },
   {
     "hash": "00388A25A10E5846",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/foliage/plant_cannabis_a.texture?/diffuse_b.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -229898,7 +229898,7 @@
   },
   {
     "hash": "002DD9A7866F4F6C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_mule_bot_base.texture?/diffuse_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -229943,12 +229943,12 @@
   },
   {
     "hash": "008D55A1E343B01D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_hazard_signs.texture?/specular_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
     "hash": "00856AE8BB9454AC",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_plant_holder.texture?/normal_a.tex](asnormalmap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230043,7 +230043,7 @@
   },
   {
     "hash": "00E2E07EAACC8181",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_conveyor_belt_a.texture?/specular_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230078,7 +230078,7 @@
   },
   {
     "hash": "004A29249768B0E6",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_mule_bot_base.texture?/specular_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230163,7 +230163,7 @@
   },
   {
     "hash": "00C9B9637C1612BA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_marker_light.texture?/diffuse_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230273,7 +230273,7 @@
   },
   {
     "hash": "005351FE9DF0A6B3",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_hazard_signs.texture?/diffuse_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230373,7 +230373,7 @@
   },
   {
     "hash": "00212CD50DE6636C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_mule_bot_wheels_lights.texture?/specular_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230438,7 +230438,7 @@
   },
   {
     "hash": "0084999D5E4D8DAB",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_company_logo.texture?/diffuse_b.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230528,7 +230528,7 @@
   },
   {
     "hash": "001FD57C7A90FC5F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_marker_light.texture?/normal_a.tex](asnormalmap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230553,7 +230553,7 @@
   },
   {
     "hash": "001F02ED18AEDFF6",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_seeding_harvesting_kit.texture?/emissive_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230693,7 +230693,7 @@
   },
   {
     "hash": "00BF26EDEB97B89C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_plant_holder.texture?/diffuse_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230713,7 +230713,7 @@
   },
   {
     "hash": "006838284A947B5A",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_company_logo.texture?/specular_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230743,7 +230743,7 @@
   },
   {
     "hash": "00182941157E5C5D",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_hazard_signs.texture?/normal_a.tex](asnormalmap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230763,7 +230763,7 @@
   },
   {
     "hash": "003556835C0E907E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_plant_holder.texture?/specular_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230798,7 +230798,7 @@
   },
   {
     "hash": "00E3C6F7765E10A6",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_seeding_harvesting_kit.texture?/diffuse_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230818,7 +230818,7 @@
   },
   {
     "hash": "005C8F21A6C6399C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_seeding_harvesting_kit.texture?/normal_a.tex](asnormalmap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230893,7 +230893,7 @@
   },
   {
     "hash": "00133DDF36AF96CA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_connector_harness.texture?/specular_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230958,7 +230958,7 @@
   },
   {
     "hash": "00937BBCE4041F86",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_company_logo.texture?/diffuse_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230968,12 +230968,12 @@
   },
   {
     "hash": "00D9CC032B550BBA",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/foliage/plant_cannabis_a.texture?/specular_b.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
     "hash": "00F41ED994A81064",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_mule_bot_wheels_lights.texture?/normal_a.tex](asnormalmap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -230983,7 +230983,7 @@
   },
   {
     "hash": "00D2E3AE45141012",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_grow_tower.texture?/normal_a.tex](asnormalmap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -231008,12 +231008,12 @@
   },
   {
     "hash": "00255B87B37916EB",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_conveyor_belt_a.texture?/normal_a.tex](asnormalmap).pc_tex",
     "gameFlags": 8
   },
   {
     "hash": "00EDFA22160F8246",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_grow_light_tube.texture?/emissive_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -231058,7 +231058,7 @@
   },
   {
     "hash": "00CC37D42137A8AC",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_seeding_harvesting_kit.texture?/specular_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -231213,7 +231213,7 @@
   },
   {
     "hash": "00882F0044A41B1E",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_mule_bot_wheels_lights.texture?/emissive_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -231238,7 +231238,7 @@
   },
   {
     "hash": "002CB1A4C5CEFECE",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/foliage/plant_cannabis_a.texture?/normal_a.tex](asnormalmap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -231273,7 +231273,7 @@
   },
   {
     "hash": "00F52194550C22C6",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_connector_harness.texture?/normal_a.tex](asnormalmap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -231318,7 +231318,7 @@
   },
   {
     "hash": "00DA4D6FC224253F",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_grow_tower.texture?/specular_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -231348,7 +231348,7 @@
   },
   {
     "hash": "006387D2F2A35887",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_company_logo.texture?/normal_a.tex](asnormalmap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -231473,7 +231473,7 @@
   },
   {
     "hash": "00865DA3B8AC01C7",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_grow_light_tube.texture?/specular_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -231483,7 +231483,7 @@
   },
   {
     "hash": "00F599D8BED02BE1",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_mule_bot_base.texture?/normal_a.tex](asnormalmap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -231538,7 +231538,7 @@
   },
   {
     "hash": "005542537014B3AF",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_connector_harness.texture?/diffuse_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
@@ -231643,7 +231643,7 @@
   },
   {
     "hash": "0084970BE039672C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/textures/kits/greentini/autonomous_farm/autonomous_farm_marker_light.texture?/specular_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
   },
   {
