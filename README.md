@@ -1,12 +1,12 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,513-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.85%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.86%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-30/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.87%25-yellow.svg)
-![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-99.58%25-green.svg)
+![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-99.59%25-green.svg)
 ![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.82%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.68%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.53%25-green.svg)
@@ -85,7 +85,7 @@
 |WSGT     |152            |149          |3            |98.03%            |3    |1.97%          |
 |WSWB     |65             |65           |0            |100.00%           |0    |0.00%          |
 |WSWT     |70             |70           |0            |100.00%           |0    |0.00%          |
-|WWEM     |385750         |359382       |26368        |93.16%            |794  |0.21%          |
+|WWEM     |385750         |359453       |26297        |93.18%            |794  |0.21%          |
 |WWES     |201673         |201673       |0            |100.00%           |0    |0.00%          |
 |WWEV     |27843          |27585        |258          |99.07%            |228  |0.82%          |
 |WWFX     |18803          |18751        |52           |99.72%            |0    |0.00%          |
@@ -281,7 +281,7 @@
 
 
 <details>
-<summary>HITMAN (2016) (2,939 missing paths)</summary>
+<summary>HITMAN (2016) (2,868 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -339,7 +339,7 @@
 |WSGT     |22             |22           |0            |100.00%           |0    |0.00%          |
 |WSWB     |26             |26           |0            |100.00%           |0    |0.00%          |
 |WSWT     |26             |26           |0            |100.00%           |0    |0.00%          |
-|WWEM     |239144         |238447       |697          |99.71%            |81   |0.03%          |
+|WWEM     |239144         |238518       |626          |99.74%            |81   |0.03%          |
 |WWEV     |21123          |21038        |85           |99.60%            |55   |0.26%          |
 |WWFX     |16742          |16721        |21           |99.87%            |0    |0.00%          |
 |YSHP     |3              |3            |0            |100.00%           |0    |0.00%          |
