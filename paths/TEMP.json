@@ -554318,15 +554318,13 @@
   },
   {
     "hash": "00DE7DDD0D8E7214",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_skull_cave_exterior"
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_skull_cave.template?/grog_skull_cave_exterior.entitytemplate].pc_entitytype",
+    "gameFlags": 8
   },
   {
     "hash": "0019945430737884",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_skull_cave_plants"
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_skull_cave.template?/grog_skull_cave_plants.entitytemplate].pc_entitytype",
+    "gameFlags": 8
   },
   {
     "hash": "00F99F017398F535",
@@ -554340,9 +554338,8 @@
   },
   {
     "hash": "00911D185E50432C",
-    "path": "",
-    "gameFlags": 8,
-    "hint": "grog_skull_cave_interior"
+    "path": "[assembly:/_pro/environment/templates/levels/grog/grog_skull_cave.template?/grog_skull_cave_interior.entitytemplate].pc_entitytype",
+    "gameFlags": 8
   },
   {
     "hash": "009A5953EAAAB647",
