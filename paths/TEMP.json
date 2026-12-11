@@ -526951,9 +526951,8 @@
   },
   {
     "hash": "00A0ADA1A53A076C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/foliage/bonsai_big_baiju_a.wl2?/bonsai_spring_baiju.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -537417,9 +537416,8 @@
   },
   {
     "hash": "00BC6975809C900C",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/props/electronics/screens_filur.template?/filur_herb_display_a.entitytemplate].pc_entitytype",
     "gameFlags": 8,
-    "hint": "filur_herb_display_a",
     "subType": "template"
   },
   {
@@ -542349,7 +542347,7 @@
   },
   {
     "hash": "00E22D0E72F41C15",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/accessories/geometry/male_acc_earpiece.wl2?/male_earpiece.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -543152,9 +543150,8 @@
   },
   {
     "hash": "0047EFC7C61ED247",
-    "path": "",
+    "path": "[assembly:/_pro/environment/geometry/props/food/cookies_greentini_a.wl2?/cookie_greentini_a.prim](materials).pc_entitytype",
     "gameFlags": 8,
-    "hint": "geomentity01",
     "subType": "template"
   },
   {
@@ -550280,7 +550277,7 @@
   },
   {
     "hash": "00E9493A600B8A98",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/bawma/geometry/male_acc_bawma.wl2?/male_glasses_bawma.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
@@ -554095,7 +554092,7 @@
   },
   {
     "hash": "002F364608695BAE",
-    "path": "",
+    "path": "[assembly:/_pro/characters/assets/elusivetargets/grog/bawma/geometry/male_acc_bawma.wl2?/male_reg_jewellery_face.prim].pc_entitytype",
     "gameFlags": 8,
     "subType": "template"
   },
