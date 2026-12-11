@@ -367356,37 +367356,40 @@
   },
   {
     "hash": "007186E439378AC1",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_expiredcannedbolognesedispenser.entitytemplate].pc_entityblueprint",
     "gameFlags": 8
   },
   {
     "hash": "00BEAB1D6235A112",
-    "path": "",
+    "path": "[assembly:/_pro/environment/templates/foliage/trees_alder_a.template?/alder_20m_fall_a_grog.entitytemplate].pc_entityblueprint",
     "gameFlags": 8
   },
   {
     "hash": "00224CE20429B65F",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_skull_cave_exterior"
   },
   {
     "hash": "00DC16431E22D548",
-    "path": "",
+    "path": "[assembly:/localization/hitman6/conversations/newzealand/31000_elusive/31000_shamrock/shamrock_handler/ds31022_rebriefingnoserver.sweetdialog].pc_entityblueprint",
     "gameFlags": 8
   },
   {
     "hash": "00AB296431CC0809",
-    "path": "",
+    "path": "[assembly:/_pro/design/setpieces/unique/setpieces_grog_unique.template?/setpiece_grog_appledispenser.entitytemplate].pc_entityblueprint",
     "gameFlags": 8
   },
   {
     "hash": "00E1F2C07379A530",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_skull_cave_interior"
   },
   {
     "hash": "002D83AAA0BF8F64",
     "path": "",
-    "gameFlags": 8
+    "gameFlags": 8,
+    "hint": "grog_skull_cave_plants"
   }
 ]
