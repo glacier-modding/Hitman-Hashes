@@ -187314,11 +187314,6 @@
     "subType": "template"
   },
   {
-    "hash": "00D3AAE22230163F",
-    "path": "[assembly:/_pro/environment/materials/props/street_props/pole_traffic_barricade_a_glass.mi].pc_entitytype",
-    "gameFlags": 2
-  },
-  {
     "hash": "0042618740517141",
     "path": "[assembly:/_pro/environment/templates/architecture/arches/arches_italy_a.template?/arch_italy_basement_sewer_a.entitytemplate].pc_entitytype",
     "gameFlags": 143,
