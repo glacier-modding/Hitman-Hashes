@@ -71138,5 +71138,10 @@
     "hash": "00BCDA1BA527D2B4",
     "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/characters/assets/_apparel/male/accessories/geometry/male_reg_wristacc.wl2?/acc_bracelet_metal_rings.prim].entitytype,[modules:/zglowinheritlinkedproxyaspect.class].entitytype).pc_entitytype",
     "gameFlags": 8
+  },
+  {
+    "hash": "00DA84ADE49305D1",
+    "path": "",
+    "gameFlags": 8
   }
 ]
