@@ -1,14 +1,14 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,571-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.90%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.93%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-30/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.87%25-yellow.svg)
-![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-99.65%25-green.svg)
+![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-99.72%25-green.svg)
 ![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.82%25-green.svg)
-![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.68%25-green.svg)
+![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.75%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.56%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
 <!-- BADGES_END -->
@@ -51,7 +51,7 @@
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |JSON     |3355           |3181         |174          |94.81%            |0    |0.00%          |
-|LINE     |34445          |34318        |127          |99.63%            |0    |0.00%          |
+|LINE     |34445          |34323        |122          |99.65%            |0    |0.00%          |
 |LOCM     |18             |16           |2            |88.89%            |0    |0.00%          |
 |LOCR     |10564          |10537        |27           |99.74%            |0    |0.00%          |
 |MATB     |5997           |5961         |36           |99.40%            |6    |0.10%          |
@@ -72,8 +72,8 @@
 |TBLU     |61596          |61391        |205          |99.67%            |196  |0.32%          |
 |TELI     |65725          |65443        |282          |99.57%            |0    |0.00%          |
 |TEMP     |92720          |92123        |597          |99.36%            |249  |0.27%          |
-|TEXD     |51527          |50196        |1331         |97.42%            |7    |0.01%          |
-|TEXT     |46904          |45607        |1297         |97.23%            |7    |0.01%          |
+|TEXD     |51527          |50451        |1076         |97.91%            |7    |0.01%          |
+|TEXT     |46904          |45862        |1042         |97.78%            |7    |0.01%          |
 |UICB     |486            |485          |1            |99.79%            |0    |0.00%          |
 |UICT     |486            |485          |1            |99.79%            |0    |0.00%          |
 |VIDB     |107            |107          |0            |100.00%           |0    |0.00%          |
@@ -281,7 +281,7 @@
 
 
 <details>
-<summary>HITMAN (2016) (2,465 missing paths)</summary>
+<summary>HITMAN (2016) (1,950 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -309,7 +309,7 @@
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |JSON     |1387           |1244         |143          |89.69%            |0    |0.00%          |
-|LINE     |3835           |3792         |43           |98.88%            |0    |0.00%          |
+|LINE     |3835           |3797         |38           |99.01%            |0    |0.00%          |
 |LOCM     |1              |1            |0            |100.00%           |0    |0.00%          |
 |LOCR     |3181           |3178         |3            |99.91%            |0    |0.00%          |
 |MATB     |2017           |2017         |0            |100.00%           |0    |0.00%          |
@@ -329,8 +329,8 @@
 |TBLU     |18625          |18610        |15           |99.92%            |6    |0.03%          |
 |TELI     |1              |1            |0            |100.00%           |0    |0.00%          |
 |TEMP     |31645          |31600        |45           |99.86%            |29   |0.09%          |
-|TEXD     |23468          |22932        |536          |97.72%            |1    |0.00%          |
-|TEXT     |23968          |23430        |538          |97.76%            |1    |0.00%          |
+|TEXD     |23468          |23187        |281          |98.80%            |1    |0.00%          |
+|TEXT     |23968          |23685        |283          |98.82%            |1    |0.00%          |
 |UICB     |117            |117          |0            |100.00%           |0    |0.00%          |
 |UICT     |117            |117          |0            |100.00%           |0    |0.00%          |
 |VIDB     |46             |46           |0            |100.00%           |0    |0.00%          |
@@ -414,7 +414,7 @@
 
 
 <details>
-<summary>HITMAN 2 (2018) (2,095 missing paths)</summary>
+<summary>HITMAN 2 (2018) (1,649 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -465,8 +465,8 @@
 |SDEF     |369            |369          |0            |100.00%           |0    |0.00%          |
 |TBLU     |38297          |38281        |16           |99.96%            |16   |0.04%          |
 |TEMP     |61076          |61034        |42           |99.93%            |17   |0.03%          |
-|TEXD     |33978          |33528        |450          |98.68%            |3    |0.01%          |
-|TEXT     |34680          |34230        |450          |98.70%            |3    |0.01%          |
+|TEXD     |33978          |33751        |227          |99.33%            |3    |0.01%          |
+|TEXT     |34680          |34453        |227          |99.35%            |3    |0.01%          |
 |UICB     |219            |219          |0            |100.00%           |0    |0.00%          |
 |UICT     |219            |219          |0            |100.00%           |0    |0.00%          |
 |VIDB     |73             |73           |0            |100.00%           |0    |0.00%          |
