@@ -1756944,9 +1756944,8 @@
   },
   {
     "hash": "00C07EE408A3BB9A",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/hm_crowdfoley_01.wav](default conversion settings,47776342).pc_wem",
     "gameFlags": 4,
-    "hint": "sound/wwise/originals/voices/unknown/generic_crowdfoley_push_play.wav",
     "wemId": "47776342"
   },
   {
@@ -1810583,9 +1810582,8 @@
   },
   {
     "hash": "002D2D963C67E76B",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/amb_e_electricalhum_lp_06.wav](default conversion settings,38888409).pc_wem",
     "gameFlags": 4,
-    "hint": "sound/wwise/originals/voices/unknown/play_sfx_constructionsign_flicker.wav",
     "wemId": "38888409"
   },
   {
@@ -1823847,9 +1823845,8 @@
   },
   {
     "hash": "0017AF1AF8DAC41C",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/music/s2/global/v5/hm7_menu_v3_116bpm_cut.wav](default conversion settings,5053758).pc_wem",
     "gameFlags": 4,
-    "hint": "sound/wwise/originals/voices/unknown/tempo_116.0.wav",
     "wemId": "5053758"
   },
   {
@@ -1823866,16 +1823863,14 @@
   },
   {
     "hash": "00A811176038A067",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/music/s2/global/v5/hm7_debrief_v1_116bpm_cut.wav](default conversion settings,892402115).pc_wem",
     "gameFlags": 4,
-    "hint": "sound/wwise/originals/voices/unknown/tempo_116.0.wav",
     "wemId": "892402115"
   },
   {
     "hash": "00F441FDD214DD79",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/music/s2/global/v6/in-game_menu_v1_116bpm.wav](default conversion settings,400478546).pc_wem",
     "gameFlags": 4,
-    "hint": "sound/wwise/originals/voices/unknown/tempo_116.0.wav",
     "wemId": "400478546"
   },
   {
@@ -1824639,9 +1824634,8 @@
   },
   {
     "hash": "0029B843E9735901",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/music/s2/global/v2/chessmaster_menu_v2_120bpm_cut.wav](default conversion settings,732538634).pc_wem",
     "gameFlags": 4,
-    "hint": "sound/wwise/originals/voices/unknown/tempo_120.0.wav",
     "wemId": "732538634"
   },
   {
@@ -1826393,9 +1826387,8 @@
   },
   {
     "hash": "00C956D101A1A362",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/music/s2/global/v3/tr/briefing_p1a_123bpm_cut.wav](default conversion settings,151988959).pc_wem",
     "gameFlags": 4,
-    "hint": "sound/wwise/originals/voices/unknown/tempo_123.0.wav",
     "wemId": "151988959"
   },
   {
@@ -1831677,16 +1831670,14 @@
   },
   {
     "hash": "008FFA94E95B60B5",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/music/s2/global/v4/cc/all_quick_start_p1_v1_90bpm.wav](default conversion settings,857752206).pc_wem",
     "gameFlags": 4,
-    "hint": "sound/wwise/originals/voices/unknown/tempo_90.0.wav",
     "wemId": "857752206"
   },
   {
     "hash": "0094F7739F3FEB7A",
-    "path": "",
+    "path": "[assembly:/sound/wwise/originals/sfx/music/s2/global/v4/cc/all_quick_start_p2_v1_90bpm.wav](default conversion settings,535675940).pc_wem",
     "gameFlags": 4,
-    "hint": "sound/wwise/originals/voices/unknown/tempo_90.0.wav",
     "wemId": "535675940"
   },
   {
