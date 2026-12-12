@@ -6,7 +6,7 @@
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.87%25-yellow.svg)
-![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-99.59%25-green.svg)
+![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-99.60%25-green.svg)
 ![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.82%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.68%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.56%25-green.svg)
@@ -50,7 +50,7 @@
 |GFXV     |340            |335          |5            |98.53%            |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
-|JSON     |3355           |3178         |177          |94.72%            |0    |0.00%          |
+|JSON     |3355           |3181         |174          |94.81%            |0    |0.00%          |
 |LINE     |34445          |34318        |127          |99.63%            |0    |0.00%          |
 |LOCM     |18             |16           |2            |88.89%            |0    |0.00%          |
 |LOCR     |10564          |10440        |124          |98.83%            |0    |0.00%          |
@@ -281,7 +281,7 @@
 
 
 <details>
-<summary>HITMAN (2016) (2,868 missing paths)</summary>
+<summary>HITMAN (2016) (2,865 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -308,7 +308,7 @@
 |GFXV     |134            |132          |2            |98.51%            |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
-|JSON     |1387           |1241         |146          |89.47%            |0    |0.00%          |
+|JSON     |1387           |1244         |143          |89.69%            |0    |0.00%          |
 |LINE     |3835           |3792         |43           |98.88%            |0    |0.00%          |
 |LOCM     |1              |1            |0            |100.00%           |0    |0.00%          |
 |LOCR     |3181           |3081         |100          |96.86%            |0    |0.00%          |
@@ -414,7 +414,7 @@
 
 
 <details>
-<summary>HITMAN 2 (2018) (2,098 missing paths)</summary>
+<summary>HITMAN 2 (2018) (2,095 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -445,7 +445,7 @@
 |GFXV     |181            |180          |1            |99.45%            |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
-|JSON     |2171           |1997         |174          |91.99%            |0    |0.00%          |
+|JSON     |2171           |2000         |171          |92.12%            |0    |0.00%          |
 |LINE     |7841           |7828         |13           |99.83%            |0    |0.00%          |
 |LOCR     |590            |590          |0            |100.00%           |0    |0.00%          |
 |MATB     |3969           |3969         |0            |100.00%           |0    |0.00%          |
