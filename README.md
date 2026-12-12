@@ -1,14 +1,14 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,571-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.94%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.95%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-30/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.87%25-yellow.svg)
 ![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-99.73%25-green.svg)
 ![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.82%25-green.svg)
-![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.78%25-green.svg)
+![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.79%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.56%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
 <!-- BADGES_END -->
@@ -27,7 +27,7 @@
 |ASEB     |6194           |6182         |12           |99.81%            |0    |0.00%          |
 |ASET     |14229          |14154        |75           |99.47%            |0    |0.00%          |
 |ASVA     |290            |290          |0            |100.00%           |0    |0.00%          |
-|ATMD     |18923          |18151        |772          |95.92%            |0    |0.00%          |
+|ATMD     |18923          |18174        |749          |96.04%            |0    |0.00%          |
 |BLOB     |1              |1            |0            |100.00%           |0    |0.00%          |
 |BMSK     |61             |61           |0            |100.00%           |0    |0.00%          |
 |BORG     |7825           |7291         |534          |93.18%            |0    |0.00%          |
@@ -58,7 +58,7 @@
 |MATE     |1152           |1125         |27           |97.66%            |0    |0.00%          |
 |MATI     |19652          |19594        |58           |99.70%            |56   |0.28%          |
 |MATT     |5997           |5961         |36           |99.40%            |6    |0.10%          |
-|MJBA     |21790          |20902        |888          |95.92%            |0    |0.00%          |
+|MJBA     |21790          |20926        |864          |96.03%            |0    |0.00%          |
 |MRTN     |2422           |2411         |11           |99.55%            |0    |0.00%          |
 |MRTR     |874            |847          |27           |96.91%            |0    |0.00%          |
 |NAVP     |90             |90           |0            |100.00%           |0    |0.00%          |
@@ -414,7 +414,7 @@
 
 
 <details>
-<summary>HITMAN 2 (2018) (1,442 missing paths)</summary>
+<summary>HITMAN 2 (2018) (1,395 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -426,7 +426,7 @@
 |ASEB     |2661           |2661         |0            |100.00%           |0    |0.00%          |
 |ASET     |8231           |8229         |2            |99.98%            |0    |0.00%          |
 |ASVA     |237            |237          |0            |100.00%           |0    |0.00%          |
-|ATMD     |13601          |13559        |42           |99.69%            |0    |0.00%          |
+|ATMD     |13601          |13582        |19           |99.86%            |0    |0.00%          |
 |BMSK     |48             |48           |0            |100.00%           |0    |0.00%          |
 |BORG     |5172           |5151         |21           |99.59%            |0    |0.00%          |
 |CBLU     |1376           |1376         |0            |100.00%           |0    |0.00%          |
@@ -452,7 +452,7 @@
 |MATE     |708            |707          |1            |99.86%            |0    |0.00%          |
 |MATI     |14112          |14112        |0            |100.00%           |0    |0.00%          |
 |MATT     |3969           |3969         |0            |100.00%           |0    |0.00%          |
-|MJBA     |15480          |15422        |58           |99.63%            |0    |0.00%          |
+|MJBA     |15480          |15446        |34           |99.78%            |0    |0.00%          |
 |MRTN     |1788           |1787         |1            |99.94%            |0    |0.00%          |
 |MRTR     |658            |652          |6            |99.09%            |0    |0.00%          |
 |NAVP     |39             |39           |0            |100.00%           |0    |0.00%          |
