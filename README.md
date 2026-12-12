@@ -8,7 +8,7 @@
 ![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.87%25-yellow.svg)
 ![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-99.73%25-green.svg)
 ![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.82%25-green.svg)
-![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.76%25-green.svg)
+![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.78%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.56%25-green.svg)
 ![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
 <!-- BADGES_END -->
@@ -72,8 +72,8 @@
 |TBLU     |61596          |61391        |205          |99.67%            |196  |0.32%          |
 |TELI     |65725          |65443        |282          |99.57%            |0    |0.00%          |
 |TEMP     |92720          |92123        |597          |99.36%            |249  |0.27%          |
-|TEXD     |51527          |50487        |1040         |97.98%            |7    |0.01%          |
-|TEXT     |46904          |45898        |1006         |97.86%            |7    |0.01%          |
+|TEXD     |51527          |50552        |975          |98.11%            |7    |0.01%          |
+|TEXT     |46904          |45963        |941          |97.99%            |7    |0.01%          |
 |UICB     |486            |485          |1            |99.79%            |0    |0.00%          |
 |UICT     |486            |485          |1            |99.79%            |0    |0.00%          |
 |VIDB     |107            |107          |0            |100.00%           |0    |0.00%          |
@@ -85,7 +85,7 @@
 |WSGT     |152            |149          |3            |98.03%            |3    |1.97%          |
 |WSWB     |65             |65           |0            |100.00%           |0    |0.00%          |
 |WSWT     |70             |70           |0            |100.00%           |0    |0.00%          |
-|WWEM     |385750         |359752       |25998        |93.26%            |794  |0.21%          |
+|WWEM     |385750         |359761       |25989        |93.26%            |785  |0.20%          |
 |WWES     |201675         |201675       |0            |100.00%           |0    |0.00%          |
 |WWEV     |27844          |27611        |233          |99.16%            |206  |0.74%          |
 |WWFX     |18803          |18752        |51           |99.73%            |0    |0.00%          |
@@ -414,7 +414,7 @@
 
 
 <details>
-<summary>HITMAN 2 (2018) (1,585 missing paths)</summary>
+<summary>HITMAN 2 (2018) (1,446 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -465,8 +465,8 @@
 |SDEF     |369            |369          |0            |100.00%           |0    |0.00%          |
 |TBLU     |38297          |38281        |16           |99.96%            |16   |0.04%          |
 |TEMP     |61076          |61034        |42           |99.93%            |17   |0.03%          |
-|TEXD     |33978          |33783        |195          |99.43%            |3    |0.01%          |
-|TEXT     |34680          |34485        |195          |99.44%            |3    |0.01%          |
+|TEXD     |33978          |33848        |130          |99.62%            |3    |0.01%          |
+|TEXT     |34680          |34550        |130          |99.63%            |3    |0.01%          |
 |UICB     |219            |219          |0            |100.00%           |0    |0.00%          |
 |UICT     |219            |219          |0            |100.00%           |0    |0.00%          |
 |VIDB     |73             |73           |0            |100.00%           |0    |0.00%          |
@@ -476,7 +476,7 @@
 |WSGT     |53             |53           |0            |100.00%           |0    |0.00%          |
 |WSWB     |36             |36           |0            |100.00%           |0    |0.00%          |
 |WSWT     |36             |36           |0            |100.00%           |0    |0.00%          |
-|WWEM     |148576         |147917       |659          |99.56%            |659  |0.44%          |
+|WWEM     |148576         |147926       |650          |99.56%            |650  |0.44%          |
 |WWEV     |5668           |5620         |48           |99.15%            |48   |0.85%          |
 |YSHP     |3              |3            |0            |100.00%           |0    |0.00%          |
 
