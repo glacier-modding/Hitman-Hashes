@@ -222093,7 +222093,7 @@
   },
   {
     "hash": "00EA5070CB336DF4",
-    "path": "",
+    "path": "[assembly:/textures/props/items/l05a_binoculars_01.texture?/diffuse_a.tex](ascolormap).pc_tex",
     "gameFlags": 2
   },
   {
@@ -222103,12 +222103,12 @@
   },
   {
     "hash": "00742C48333D9770",
-    "path": "",
+    "path": "[assembly:/textures/props/items/l05a_binoculars_01.texture?/normal_a.tex](asnormalmap).pc_tex",
     "gameFlags": 2
   },
   {
     "hash": "008DAC15A005393A",
-    "path": "",
+    "path": "[assembly:/textures/props/items/l05a_binoculars_01.texture?/specular_a.tex](ascolormap).pc_tex",
     "gameFlags": 2
   },
   {
