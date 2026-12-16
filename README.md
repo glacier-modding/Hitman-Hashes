@@ -1,12 +1,12 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,650,571-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.98%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.99%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-30/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
-![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.87%25-yellow.svg)
-![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-99.82%25-green.svg)
+![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.88%25-yellow.svg)
+![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-99.83%25-green.svg)
 ![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.82%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.79%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.56%25-green.svg)
@@ -51,9 +51,9 @@
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |JSON     |3355           |3181         |174          |94.81%            |0    |0.00%          |
-|LINE     |34445          |34323        |122          |99.65%            |0    |0.00%          |
+|LINE     |34445          |34359        |86           |99.75%            |0    |0.00%          |
 |LOCM     |18             |16           |2            |88.89%            |0    |0.00%          |
-|LOCR     |10564          |10537        |27           |99.74%            |0    |0.00%          |
+|LOCR     |10564          |10540        |24           |99.77%            |0    |0.00%          |
 |MATB     |5997           |5961         |36           |99.40%            |6    |0.10%          |
 |MATE     |1152           |1125         |27           |97.66%            |0    |0.00%          |
 |MATI     |19652          |19595        |57           |99.71%            |56   |0.28%          |
@@ -219,7 +219,7 @@
 
 
 <details>
-<summary>HITMAN Beta (2016) (25,413 missing paths)</summary>
+<summary>HITMAN Beta (2016) (25,400 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -244,9 +244,9 @@
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |JSON     |218            |218          |0            |100.00%           |0    |0.00%          |
-|LINE     |916            |904          |12           |98.69%            |0    |0.00%          |
+|LINE     |916            |914          |2            |99.78%            |0    |0.00%          |
 |LOCM     |4              |4            |0            |100.00%           |0    |0.00%          |
-|LOCR     |3280           |3254         |26           |99.21%            |0    |0.00%          |
+|LOCR     |3280           |3257         |23           |99.30%            |0    |0.00%          |
 |MATB     |281            |281          |0            |100.00%           |0    |0.00%          |
 |MATE     |190            |190          |0            |100.00%           |0    |0.00%          |
 |MATI     |1387           |1386         |1            |99.93%            |1    |0.07%          |
@@ -281,7 +281,7 @@
 
 
 <details>
-<summary>HITMAN (2016) (1,270 missing paths)</summary>
+<summary>HITMAN (2016) (1,231 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -309,9 +309,9 @@
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |JSON     |1387           |1244         |143          |89.69%            |0    |0.00%          |
-|LINE     |3835           |3797         |38           |99.01%            |0    |0.00%          |
+|LINE     |3835           |3833         |2            |99.95%            |0    |0.00%          |
 |LOCM     |1              |1            |0            |100.00%           |0    |0.00%          |
-|LOCR     |3181           |3178         |3            |99.91%            |0    |0.00%          |
+|LOCR     |3181           |3181         |0            |100.00%           |0    |0.00%          |
 |MATB     |2017           |2017         |0            |100.00%           |0    |0.00%          |
 |MATE     |542            |526          |16           |97.05%            |0    |0.00%          |
 |MATI     |8804           |8803         |1            |99.99%            |1    |0.01%          |
