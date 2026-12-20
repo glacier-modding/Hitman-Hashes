@@ -1,6 +1,6 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
-![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,651,156-blue.svg)
+![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,651,159-blue.svg)
 ![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.95%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-27/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
@@ -46,12 +46,12 @@
 |FXAC     |4              |4            |0            |100.00%           |0    |0.00%          |
 |FXAS     |372300         |372098       |202          |99.95%            |0    |0.00%          |
 |GFXF     |45             |45           |0            |100.00%           |0    |0.00%          |
-|GFXI     |13563          |13530        |33           |99.76%            |2    |0.01%          |
+|GFXI     |13564          |13530        |34           |99.75%            |2    |0.01%          |
 |GFXV     |340            |336          |4            |98.82%            |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |JSON     |3449           |3181         |268          |92.23%            |0    |0.00%          |
-|LINE     |34450          |34359        |91           |99.74%            |0    |0.00%          |
+|LINE     |34452          |34359        |93           |99.73%            |0    |0.00%          |
 |LOCM     |18             |16           |2            |88.89%            |0    |0.00%          |
 |LOCR     |10565          |10540        |25           |99.76%            |0    |0.00%          |
 |MATB     |5998           |5961         |37           |99.38%            |6    |0.10%          |
@@ -414,7 +414,7 @@
 
 
 <details>
-<summary>HITMAN 2 (2018) (1,961 missing paths)</summary>
+<summary>HITMAN 2 (2018) (1,964 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -441,12 +441,12 @@
 |FXAC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |FXAS     |143828         |143626       |202          |99.86%            |0    |0.00%          |
 |GFXF     |30             |30           |0            |100.00%           |0    |0.00%          |
-|GFXI     |5946           |5944         |2            |99.97%            |0    |0.00%          |
+|GFXI     |5947           |5944         |3            |99.95%            |0    |0.00%          |
 |GFXV     |181            |181          |0            |100.00%           |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |JSON     |2266           |2001         |265          |88.31%            |0    |0.00%          |
-|LINE     |7846           |7828         |18           |99.77%            |0    |0.00%          |
+|LINE     |7848           |7828         |20           |99.75%            |0    |0.00%          |
 |LOCR     |591            |590          |1            |99.83%            |0    |0.00%          |
 |MATB     |3970           |3969         |1            |99.97%            |0    |0.00%          |
 |MATE     |708            |707          |1            |99.86%            |0    |0.00%          |
