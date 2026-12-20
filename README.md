@@ -2,7 +2,7 @@
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,651,346-blue.svg)
 ![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.94%25-green.svg)
-![Formats Badge](https://img.shields.io/badge/Formats%20completed-26/71-blue.svg)
+![Formats Badge](https://img.shields.io/badge/Formats%20completed-27/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.88%25-yellow.svg)
@@ -62,7 +62,7 @@
 |MRTN     |2422           |2412         |10           |99.59%            |0    |0.00%          |
 |MRTR     |874            |847          |27           |96.91%            |0    |0.00%          |
 |NAVP     |90             |90           |0            |100.00%           |0    |0.00%          |
-|ORES     |10             |9            |1            |90.00%            |0    |0.00%          |
+|ORES     |10             |10           |0            |100.00%           |0    |0.00%          |
 |PREL     |157            |155          |2            |98.73%            |0    |0.00%          |
 |PRIM     |45781          |44666        |1115         |97.56%            |1    |0.00%          |
 |REPO     |3              |3            |0            |100.00%           |0    |0.00%          |
@@ -484,7 +484,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (4,272 missing paths)</summary>
+<summary>HITMAN 3 (2021) (4,271 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -528,7 +528,7 @@
 |MRTN     |2247           |2243         |4            |99.82%            |0    |0.00%          |
 |MRTR     |836            |823          |13           |98.44%            |0    |0.00%          |
 |NAVP     |85             |85           |0            |100.00%           |0    |0.00%          |
-|ORES     |7              |6            |1            |85.71%            |0    |0.00%          |
+|ORES     |7              |7            |0            |100.00%           |0    |0.00%          |
 |PREL     |153            |153          |0            |100.00%           |0    |0.00%          |
 |PRIM     |41989          |41302        |687          |98.36%            |0    |0.00%          |
 |REPO     |1              |1            |0            |100.00%           |0    |0.00%          |
