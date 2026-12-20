@@ -94827,7 +94827,7 @@
   {
     "hash": "00FD7D541E529CFD",
     "path": "[assembly:/materials/props/outside/woodbarrel_big_a_01_ml.mi].pc_mi",
-    "gameFlags": 128
+    "gameFlags": 136
   },
   {
     "hash": "00F1F54BAD55E6DF",
@@ -98329,5 +98329,25 @@
     "hash": "001705F30910A837",
     "path": "",
     "gameFlags": 4
+  },
+  {
+    "hash": "0002C7711AFF0D4C",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "0003DCF3DDC35C0B",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "0042498155231E07",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "0060E9D96FAB2F42",
+    "path": "",
+    "gameFlags": 8
   }
 ]

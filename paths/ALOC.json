@@ -134502,7 +134502,7 @@
   {
     "hash": "0045B85796F4E87A",
     "path": "",
-    "gameFlags": 128
+    "gameFlags": 136
   },
   {
     "hash": "004682448F76C8C0",
@@ -137653,5 +137653,20 @@
     "hash": "008894CBE04647F0",
     "path": "",
     "gameFlags": 4
+  },
+  {
+    "hash": "004E0EB1C40D8FB8",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00881E8FB7E2D1A7",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00CD5986F5136F54",
+    "path": "",
+    "gameFlags": 8
   }
 ]

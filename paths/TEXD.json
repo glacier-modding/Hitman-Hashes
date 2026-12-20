@@ -222764,7 +222764,7 @@
   {
     "hash": "0011BD884F397971",
     "path": "[assembly:/textures/props/outside/woodbarrel_big_a_01_ml.texture?/specular_a.tex](ascolormap).pc_mipblock1",
-    "gameFlags": 128
+    "gameFlags": 136
   },
   {
     "hash": "006C95AACD11F2A7",
@@ -238749,7 +238749,7 @@
   {
     "hash": "00BD6F4057D4A991",
     "path": "[assembly:/textures/props/outside/woodbarrel_big_a_01_ml.texture?/normal_a.tex](asnormalmap).pc_mipblock1",
-    "gameFlags": 128
+    "gameFlags": 136
   },
   {
     "hash": "004ED4B11F4DA0FC",
@@ -247119,7 +247119,7 @@
   {
     "hash": "00CB0AE6DAE8EBD7",
     "path": "[assembly:/textures/props/outside/woodbarrel_big_a_01_ml.texture?/diffuse_a.tex](ascolormap).pc_mipblock1",
-    "gameFlags": 128
+    "gameFlags": 136
   },
   {
     "hash": "009F6501BF419CED",
@@ -257685,5 +257685,70 @@
     "hash": "00D761CD93C83E8F",
     "path": "",
     "gameFlags": 4
+  },
+  {
+    "hash": "00201B9930BDEB51",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "0020F787139AAA73",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "003E9826B78AFD14",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00423B775DC74EB5",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00461E145F3C5E0B",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "004A1810FDD28566",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "0054DB6A7F24A440",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00805865462D5DBB",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00805E8B8F3E683E",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "009004D001EAAF86",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00947E20296FD763",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "0096CF02240BD485",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00B630A4584A1669",
+    "path": "",
+    "gameFlags": 8
   }
 ]

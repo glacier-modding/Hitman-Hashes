@@ -518240,7 +518240,7 @@
   {
     "hash": "0002F75877A0C94A",
     "path": "",
-    "gameFlags": 128,
+    "gameFlags": 136,
     "subType": "template"
   },
   {
@@ -554457,5 +554457,115 @@
     "hash": "002FD6AF9E7448AB",
     "path": "",
     "gameFlags": 4
+  },
+  {
+    "hash": "000957716614490B",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "000B6B630DB650B2",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "000FBEC7DF2FC571",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "000FF99AE80B7C4C",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "001BE180574BAE62",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "001BEE66A294122B",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "002BC4D8A2C7761F",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "003259F686BB4A85",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "005165DBD2DBCC5D",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00610A313C8428F9",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "0066679E67ACAE97",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00667A82297091F8",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "007AA293E2F43DF1",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "008E6C4C76046FE2",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00904F9136674CF7",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00A228057A4A3C06",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00BDF6344CF3FF57",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00D7BF5FE587C349",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00ED493DF8BDD899",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00EF1C8A31B70511",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00F0E4C81724C52E",
+    "path": "",
+    "gameFlags": 8
+  },
+  {
+    "hash": "00FF99C725D995ED",
+    "path": "",
+    "gameFlags": 8
   }
 ]
