@@ -67741,7 +67741,7 @@
   {
     "hash": "00DC70A4779AB598",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_suspect_found.entitytemplate].pc_entitytype",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "008C6D971BF229D1",
@@ -76751,7 +76751,7 @@
   {
     "hash": "00B91060CF58790B",
     "path": "[assembly:/_pro/design/items/prop_gadgets_runtimes.template?/prop_gadget_camera_elephant_runtime_raycasting.entitytemplate].pc_entitytemplate",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00102EA3A46F6E24",
