@@ -484,7 +484,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (4,098 missing paths)</summary>
+<summary>HITMAN 3 (2021) (4,099 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -549,9 +549,9 @@
 |WSGT     |149            |146          |3            |97.99%            |3    |2.01%          |
 |WSWB     |52             |52           |0            |100.00%           |0    |0.00%          |
 |WSWT     |57             |57           |0            |100.00%           |0    |0.00%          |
-|WWEM     |7389           |7280         |109          |98.52%            |49   |0.66%          |
+|WWEM     |7390           |7280         |110          |98.51%            |50   |0.68%          |
 |WWES     |201675         |201675       |0            |100.00%           |0    |0.00%          |
-|WWEV     |8940           |8777         |163          |98.18%            |163  |1.82%          |
+|WWEV     |8941           |8778         |163          |98.18%            |163  |1.82%          |
 |YSHP     |3              |3            |0            |100.00%           |0    |0.00%          |
 
 </details>
