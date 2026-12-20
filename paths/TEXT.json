@@ -31542,22 +31542,22 @@
   {
     "hash": "0069FDD9E4F4F97A",
     "path": "[assembly:/_pro/effects/textures/smoke/fx_par_smokeline_8x2.texture?/emissive_a.tex](ascolormap).pc_tex",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "00D17EF1535308A3",
     "path": "[assembly:/_pro/effects/textures/smoke/fx_par_smokeline_8x2.texture?/normal_a.tex](asnormalmap).pc_tex",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "00C40868720818A8",
     "path": "[assembly:/_pro/effects/textures/smoke/fx_par_smokeupwardsmain_5x5.texture?/emissive_a.tex](ascolormap).pc_tex",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "00D98FBCBD859CE2",
     "path": "[assembly:/_pro/effects/textures/smoke/fx_par_smokeupwardsmain_5x5.texture?/normal_a.tex](asnormalmap).pc_tex",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "005D9A813E96C200",
@@ -158903,7 +158903,7 @@
   {
     "hash": "00114D1688221A34",
     "path": "[assembly:/_pro/effects/textures/smoke/fx_par_smokeline_8x2.texture?/flow_a.tex](asnormalmap).pc_tex",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "001153660A5DAD5E",
@@ -179378,7 +179378,7 @@
   {
     "hash": "006BE59065B9A1AA",
     "path": "[assembly:/_pro/effects/textures/smoke/fx_par_smokeupwardsmain_5x5.texture?/flow_a.tex](asnormalmap).pc_tex",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "006BE7B95605F283",

@@ -31157,22 +31157,22 @@
   {
     "hash": "004E422F77C75088",
     "path": "[assembly:/_pro/effects/textures/smoke/fx_par_smokeline_8x2.texture?/emissive_a.tex](ascolormap).pc_mipblock1",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "00B225E5A5280B4D",
     "path": "[assembly:/_pro/effects/textures/smoke/fx_par_smokeline_8x2.texture?/normal_a.tex](asnormalmap).pc_mipblock1",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "00DD942EB6827C74",
     "path": "[assembly:/_pro/effects/textures/smoke/fx_par_smokeupwardsmain_5x5.texture?/emissive_a.tex](ascolormap).pc_mipblock1",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "006D3D2AF1365F25",
     "path": "[assembly:/_pro/effects/textures/smoke/fx_par_smokeupwardsmain_5x5.texture?/normal_a.tex](asnormalmap).pc_mipblock1",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "006FD9CBB8B39E59",
@@ -169459,7 +169459,7 @@
   {
     "hash": "004F79F7BFB8B7E8",
     "path": "[assembly:/_pro/effects/textures/smoke/fx_par_smokeline_8x2.texture?/flow_a.tex](asnormalmap).pc_mipblock1",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "004F7DA6FDA5D252",
@@ -188666,7 +188666,7 @@
   {
     "hash": "00A6D7460509715E",
     "path": "[assembly:/_pro/effects/textures/smoke/fx_par_smokeupwardsmain_5x5.texture?/flow_a.tex](asnormalmap).pc_mipblock1",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "00A6DCB44E40B040",

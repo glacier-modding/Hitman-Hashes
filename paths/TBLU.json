@@ -92488,7 +92488,7 @@
   {
     "hash": "00E0BA3268B18D28",
     "path": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_smoke.template?/fx_pr_smoke_upwards_main_5x5.entitytemplate].pc_entityblueprint",
-    "gameFlags": 8,
+    "gameFlags": 12,
     "subType": "template"
   },
   {
@@ -92560,7 +92560,7 @@
   {
     "hash": "00C66D8DF0FF06B4",
     "path": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_smoke.template?/fx_pr_smokeline_8x2_va.entitytemplate].pc_entityblueprint",
-    "gameFlags": 8,
+    "gameFlags": 12,
     "subType": "template"
   },
   {
