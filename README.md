@@ -1,6 +1,6 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
-![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,651,193-blue.svg)
+![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,651,195-blue.svg)
 ![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.95%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-27/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
@@ -46,7 +46,7 @@
 |FXAC     |4              |4            |0            |100.00%           |0    |0.00%          |
 |FXAS     |372312         |372098       |214          |99.94%            |0    |0.00%          |
 |GFXF     |45             |45           |0            |100.00%           |0    |0.00%          |
-|GFXI     |13564          |13530        |34           |99.75%            |2    |0.01%          |
+|GFXI     |13566          |13530        |36           |99.73%            |2    |0.01%          |
 |GFXV     |340            |336          |4            |98.82%            |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
@@ -414,7 +414,7 @@
 
 
 <details>
-<summary>HITMAN 2 (2018) (1,998 missing paths)</summary>
+<summary>HITMAN 2 (2018) (2,000 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -441,12 +441,12 @@
 |FXAC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |FXAS     |143840         |143626       |214          |99.85%            |0    |0.00%          |
 |GFXF     |30             |30           |0            |100.00%           |0    |0.00%          |
-|GFXI     |5947           |5944         |3            |99.95%            |0    |0.00%          |
+|GFXI     |5949           |5944         |5            |99.92%            |0    |0.00%          |
 |GFXV     |181            |181          |0            |100.00%           |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |JSON     |2266           |2001         |265          |88.31%            |0    |0.00%          |
-|LINE     |7850           |7828         |22           |99.72%            |0    |0.00%          |
+|LINE     |7854           |7832         |22           |99.72%            |0    |0.00%          |
 |LOCR     |591            |590          |1            |99.83%            |0    |0.00%          |
 |MATB     |3970           |3969         |1            |99.97%            |0    |0.00%          |
 |MATE     |709            |707          |2            |99.72%            |0    |0.00%          |
