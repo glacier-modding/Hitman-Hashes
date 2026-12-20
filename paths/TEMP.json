@@ -73982,7 +73982,7 @@
   {
     "hash": "00A56CECA773A45F",
     "path": "[assembly:/_pro/design/gamecore/prophelpers.template?/prophelper_gasleak_deadlypoison.entitytemplate].pc_entitytype",
-    "gameFlags": 129,
+    "gameFlags": 137,
     "subType": "template"
   },
   {
@@ -76524,7 +76524,7 @@
   {
     "hash": "00C4505AC0A244ED",
     "path": "[assembly:/_pro/design/items/prop_explosives_runtimes.template?/prop_grenade_deadlygas_runtime.entitytemplate].pc_entitytemplate",
-    "gameFlags": 129,
+    "gameFlags": 137,
     "subType": "template"
   },
   {
@@ -76774,12 +76774,12 @@
   {
     "hash": "0000BE34FB140E40",
     "path": "[assembly:/_pro/design/items/prop_gadgets_runtimes.template?/prop_gadget_evergreen_drinker_distration_runtime.entitytemplate].pc_entitytemplate",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "008394DBC9A24BDB",
     "path": "[assembly:/_pro/design/items/prop_gadgets_runtimes.template?/prop_gadget_evergreen_smoker_distration_runtime.entitytemplate].pc_entitytemplate",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00F17383F825CBCC",
@@ -76843,7 +76843,7 @@
   {
     "hash": "00EC9E8DBBC6F427",
     "path": "[assembly:/_pro/design/items/prop_gadgets_runtimes.template?/prop_gadget_spycam_tagging_picture_runtime.entitytemplate].pc_entitytemplate",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00D2D59C5B9111DC",
@@ -82628,12 +82628,12 @@
   {
     "hash": "005FBA8EFFB6C41D",
     "path": "[assembly:/_pro/design/items/prop_traps_runtimes.template?/evergreen_trap_electricity_slippery_waterpuddle_runtime.entitytemplate].pc_entitytemplate",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00FD2448806A9634",
     "path": "[assembly:/_pro/design/items/prop_traps_runtimes.template?/evergreen_trap_flamable_oilpuddle_runtime.entitytemplate].pc_entitytemplate",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "004A35A58CA14E11",
@@ -462889,12 +462889,12 @@
   {
     "hash": "00260394B989DFF7",
     "path": "[assembly:/_pro/design/items/prop_device_ica_modular_runtimes.template?/prop_device_evergreen_oilspill_canister_runtime.entitytemplate].pc_entitytemplate",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00D7DF23D4592358",
     "path": "[assembly:/_pro/design/items/prop_device_ica_modular_runtimes.template?/prop_device_evergreen_waterspill_bottle_runtime.entitytemplate].pc_entitytemplate",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00E75FDF46E0A14B",
@@ -484968,7 +484968,7 @@
   {
     "hash": "006062A3014DFF0F",
     "path": "",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00619CF41648AB01",
