@@ -327895,7 +327895,7 @@
   {
     "hash": "00052F943AFA1DD7",
     "path": "[assembly:/_pro/design/setpieces/setpieces_evergreen.template?/helper_evergreen_quest_areasearchguidance.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00DCC7AE19E2D0DA",
@@ -328962,7 +328962,7 @@
   {
     "hash": "00FA70F263810BEE",
     "path": "[assembly:/_pro/environment/templates/kits/evergreen/lakehouse_modular_a.template?/lakehouse_ext_door_sliding_plain_d.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0097D28B44C53AB0",
@@ -332381,7 +332381,7 @@
   {
     "hash": "00691453CA8D3FB3",
     "path": "[assembly:/_pro/environment/geometry/props/gym/boxingbag_a.wl2?/boxingbag_a_picture_a.prim](materials).pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00B1ED8326071C2F",
