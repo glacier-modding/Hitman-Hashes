@@ -265488,7 +265488,7 @@
   {
     "hash": "0016278301D48C42",
     "path": "[assembly:/_pro/characters/templates/_part_library/male_parts/male_hair.template?/hair_full_l_sweptback_orsonmills.entitytemplate].pc_entityblueprint",
-    "gameFlags": 8,
+    "gameFlags": 12,
     "subType": "template"
   },
   {
@@ -306686,7 +306686,7 @@
   {
     "hash": "00F05AE9E82C95C7",
     "path": "[assembly:/_pro/characters/templates/_part_library/male_apparel/male_reg_apparel_torso_l01.template?/sweater_hoodie_hoodup_open.entitytemplate].pc_entityblueprint",
-    "gameFlags": 8,
+    "gameFlags": 12,
     "subType": "template"
   },
   {
@@ -367428,6 +367428,51 @@
   },
   {
     "hash": "00FA61CBADEDD747",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "000C7198D25A60E3",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "000FA948348D871D",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "0021EAC8C3CD990E",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "00455CF9E812360E",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "0048C19E0272B8E4",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "004B74DB4012CD07",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "0090879945FC89E2",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "00BD581DB4E894E7",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "00C889C2486BB1EC",
     "path": "",
     "gameFlags": 4
   }

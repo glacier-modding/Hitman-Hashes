@@ -5912,7 +5912,7 @@
   {
     "hash": "00936A2930E2634B",
     "path": "[assembly:/_pro/characters/assets/individuals/sheep/orsonmills/geometry/male_reg_orsonmills.wl2?/hair.weightedprim](bodypart).pc_bonerig",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "00BA27B9978297CE",
@@ -21037,7 +21037,7 @@
   {
     "hash": "006BC8FA7137D24D",
     "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/sweaters/geometry/male_reg_sweaters.wl2?/sweater_hoodie_hoodup_open.weightedprim](bodypart).pc_bonerig",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "006BE06EC0F8EF70",
@@ -32997,7 +32997,7 @@
   {
     "hash": "00F810B6CF566638",
     "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/pants/geometry/male_reg_pants.wl2?/pants_sweats_lowcrotch.weightedprim](bodypart).pc_bonerig",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "00F81B9273EDAAB0",
@@ -39126,6 +39126,11 @@
   },
   {
     "hash": "00B9F8BFFAE74BE0",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "0042E4849AD4AF8A",
     "path": "",
     "gameFlags": 4
   }

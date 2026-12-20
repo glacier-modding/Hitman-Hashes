@@ -215479,7 +215479,7 @@
   {
     "hash": "007AE890F3EA8440",
     "path": "[assembly:/_pro/characters/assets/individuals/hokkaido/yogainstructor/textures/male_reg_yogainstructor_tanktop.texture?/diffuse_hippy.tex](ascolormap).pc_tex",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "00B75EB9E0A67065",
@@ -234533,6 +234533,36 @@
   },
   {
     "hash": "00D2578FFC53097A",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "003581689D099123",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "007729ED88317897",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "00841E98F42AFA28",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "00B788F98F728041",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "00BEA7FE7F33522E",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "00D133D9114B19BE",
     "path": "",
     "gameFlags": 4
   }
