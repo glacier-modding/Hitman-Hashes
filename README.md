@@ -1,6 +1,6 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
-![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,651,070-blue.svg)
+![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,651,091-blue.svg)
 ![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.96%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-28/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
@@ -50,7 +50,7 @@
 |GFXV     |340            |336          |4            |98.82%            |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
-|JSON     |3421           |3181         |240          |92.98%            |0    |0.00%          |
+|JSON     |3442           |3181         |261          |92.42%            |0    |0.00%          |
 |LINE     |34447          |34359        |88           |99.74%            |0    |0.00%          |
 |LOCM     |18             |16           |2            |88.89%            |0    |0.00%          |
 |LOCR     |10565          |10540        |25           |99.76%            |0    |0.00%          |
@@ -414,7 +414,7 @@
 
 
 <details>
-<summary>HITMAN 2 (2018) (1,875 missing paths)</summary>
+<summary>HITMAN 2 (2018) (1,896 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -445,7 +445,7 @@
 |GFXV     |181            |181          |0            |100.00%           |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
-|JSON     |2237           |2000         |237          |89.41%            |0    |0.00%          |
+|JSON     |2258           |2000         |258          |88.57%            |0    |0.00%          |
 |LINE     |7843           |7828         |15           |99.81%            |0    |0.00%          |
 |LOCR     |591            |590          |1            |99.83%            |0    |0.00%          |
 |MATB     |3970           |3969         |1            |99.97%            |0    |0.00%          |
