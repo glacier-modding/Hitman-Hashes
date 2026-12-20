@@ -1,12 +1,12 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
 ![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,651,346-blue.svg)
-![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.94%25-green.svg)
+![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.95%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-27/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
 ![Alphajuly2015 Badge](https://img.shields.io/badge/July%20Alpha%20(2015)%20Completion-100.00%25-green.svg)
 ![Beta Badge](https://img.shields.io/badge/HITMAN%20Beta%20(2016)%20Completion-79.88%25-yellow.svg)
-![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-99.83%25-green.svg)
+![H1 Badge](https://img.shields.io/badge/HITMAN%20(2016)%20Completion-99.84%25-green.svg)
 ![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.82%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.69%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.54%25-green.svg)
@@ -23,7 +23,7 @@
 |AIBX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |AIBZ     |5              |5            |0            |100.00%           |0    |0.00%          |
 |AIRG     |63             |63           |0            |100.00%           |0    |0.00%          |
-|ALOC     |27534          |27226        |308          |98.88%            |0    |0.00%          |
+|ALOC     |27534          |27229        |305          |98.89%            |0    |0.00%          |
 |ASEB     |6201           |6182         |19           |99.69%            |0    |0.00%          |
 |ASET     |14237          |14154        |83           |99.42%            |0    |0.00%          |
 |ASVA     |290            |290          |0            |100.00%           |0    |0.00%          |
@@ -64,7 +64,7 @@
 |NAVP     |90             |90           |0            |100.00%           |0    |0.00%          |
 |ORES     |10             |10           |0            |100.00%           |0    |0.00%          |
 |PREL     |157            |155          |2            |98.73%            |0    |0.00%          |
-|PRIM     |45781          |44666        |1115         |97.56%            |1    |0.00%          |
+|PRIM     |45781          |44683        |1098         |97.60%            |1    |0.00%          |
 |REPO     |3              |3            |0            |100.00%           |0    |0.00%          |
 |RTLV     |154            |150          |4            |97.40%            |2    |1.30%          |
 |SCDA     |960            |958          |2            |99.79%            |0    |0.00%          |
@@ -72,8 +72,8 @@
 |TBLU     |61634          |61394        |240          |99.61%            |196  |0.32%          |
 |TELI     |65725          |65443        |282          |99.57%            |0    |0.00%          |
 |TEMP     |92764          |92127        |637          |99.31%            |249  |0.27%          |
-|TEXD     |51549          |50555        |994          |98.07%            |7    |0.01%          |
-|TEXT     |46926          |45966        |960          |97.95%            |7    |0.01%          |
+|TEXD     |51549          |50603        |946          |98.16%            |7    |0.01%          |
+|TEXT     |46926          |46014        |912          |98.06%            |7    |0.01%          |
 |UICB     |488            |485          |3            |99.39%            |0    |0.00%          |
 |UICT     |488            |485          |3            |99.39%            |0    |0.00%          |
 |VIDB     |107            |107          |0            |100.00%           |0    |0.00%          |
@@ -281,13 +281,13 @@
 
 
 <details>
-<summary>HITMAN (2016) (1,231 missing paths)</summary>
+<summary>HITMAN (2016) (1,115 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
 |AIBZ     |1              |1            |0            |100.00%           |0    |0.00%          |
 |AIRG     |18             |18           |0            |100.00%           |0    |0.00%          |
-|ALOC     |10991          |10965        |26           |99.76%            |0    |0.00%          |
+|ALOC     |10991          |10968        |23           |99.79%            |0    |0.00%          |
 |ASEB     |371            |371          |0            |100.00%           |0    |0.00%          |
 |ASET     |3258           |3254         |4            |99.88%            |0    |0.00%          |
 |ASVA     |167            |167          |0            |100.00%           |0    |0.00%          |
@@ -321,7 +321,7 @@
 |MRTR     |239            |239          |0            |100.00%           |0    |0.00%          |
 |NAVP     |20             |20           |0            |100.00%           |0    |0.00%          |
 |ORES     |4              |4            |0            |100.00%           |0    |0.00%          |
-|PRIM     |17369          |17232        |137          |99.21%            |0    |0.00%          |
+|PRIM     |17369          |17249        |120          |99.31%            |0    |0.00%          |
 |REPO     |1              |1            |0            |100.00%           |0    |0.00%          |
 |RTLV     |60             |58           |2            |96.67%            |0    |0.00%          |
 |SCDA     |226            |226          |0            |100.00%           |0    |0.00%          |
@@ -329,8 +329,8 @@
 |TBLU     |18625          |18613        |12           |99.94%            |6    |0.03%          |
 |TELI     |1              |1            |0            |100.00%           |0    |0.00%          |
 |TEMP     |31645          |31604        |41           |99.87%            |29   |0.09%          |
-|TEXD     |23468          |23226        |242          |98.97%            |1    |0.00%          |
-|TEXT     |23968          |23724        |244          |98.98%            |1    |0.00%          |
+|TEXD     |23468          |23274        |194          |99.17%            |1    |0.00%          |
+|TEXT     |23968          |23772        |196          |99.18%            |1    |0.00%          |
 |UICB     |117            |117          |0            |100.00%           |0    |0.00%          |
 |UICT     |117            |117          |0            |100.00%           |0    |0.00%          |
 |VIDB     |46             |46           |0            |100.00%           |0    |0.00%          |
@@ -414,7 +414,7 @@
 
 
 <details>
-<summary>HITMAN 2 (2018) (2,002 missing paths)</summary>
+<summary>HITMAN 2 (2018) (2,000 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -458,7 +458,7 @@
 |NAVP     |39             |39           |0            |100.00%           |0    |0.00%          |
 |ORES     |5              |5            |0            |100.00%           |0    |0.00%          |
 |PREL     |64             |62           |2            |96.88%            |0    |0.00%          |
-|PRIM     |30495          |30437        |58           |99.81%            |1    |0.00%          |
+|PRIM     |30495          |30439        |56           |99.82%            |1    |0.00%          |
 |REPO     |1              |1            |0            |100.00%           |0    |0.00%          |
 |RTLV     |99             |99           |0            |100.00%           |0    |0.00%          |
 |SCDA     |553            |553          |0            |100.00%           |0    |0.00%          |
@@ -484,7 +484,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (4,271 missing paths)</summary>
+<summary>HITMAN 3 (2021) (4,270 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -530,7 +530,7 @@
 |NAVP     |85             |85           |0            |100.00%           |0    |0.00%          |
 |ORES     |7              |7            |0            |100.00%           |0    |0.00%          |
 |PREL     |153            |153          |0            |100.00%           |0    |0.00%          |
-|PRIM     |41989          |41302        |687          |98.36%            |0    |0.00%          |
+|PRIM     |41989          |41303        |686          |98.37%            |0    |0.00%          |
 |REPO     |1              |1            |0            |100.00%           |0    |0.00%          |
 |RTLV     |143            |143          |0            |100.00%           |0    |0.00%          |
 |SCDA     |801            |799          |2            |99.75%            |0    |0.00%          |
