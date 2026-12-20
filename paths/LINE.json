@@ -112433,12 +112433,12 @@
   {
     "hash": "009A8288E076C95B",
     "path": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/entrances_s2.sweetmenutext?/ui_starting_location_skunk_grasshopper_helictoper_desc.sweetline].pc_sweetline",
-    "gameFlags": 68
+    "gameFlags": 4
   },
   {
     "hash": "00701FBDF4F195D1",
     "path": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/entrances_s2.sweetmenutext?/ui_starting_location_skunk_grasshopper_helictoper_name.sweetline].pc_sweetline",
-    "gameFlags": 68
+    "gameFlags": 4
   },
   {
     "hash": "00EB3FF9D9961599",
@@ -116124,12 +116124,12 @@
   {
     "hash": "006407C357224603",
     "path": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_hero_s2.sweetmenutext?/char_millipede_hero_startingoutfit_m_pro164762_description_fd80ca62-3815-498f-b805-f16679b15575.sweetline].pc_sweetline",
-    "gameFlags": 68
+    "gameFlags": 4
   },
   {
     "hash": "000A0B4827542EB8",
     "path": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_hero_s2.sweetmenutext?/char_millipede_hero_startingoutfit_m_pro164762_name_fd80ca62-3815-498f-b805-f16679b15575.sweetline].pc_sweetline",
-    "gameFlags": 68
+    "gameFlags": 4
   },
   {
     "hash": "00C33512F511DFA4",
@@ -124672,7 +124672,7 @@
   {
     "hash": "005313275AB2813E",
     "path": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_seasonal.sweetmenutext?/outfits_seasonal_summeroutfit_m_pro-214051_desc_99ab8f84-6488-4362-ab6a-9e7343128f15.sweetline].pc_sweetline",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "0003A22B65A626EF",
@@ -124683,7 +124683,7 @@
   {
     "hash": "00FF030EF8CA5EEA",
     "path": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_seasonal.sweetmenutext?/outfits_seasonal_summeroutfit_m_pro-214051_name_99ab8f84-6488-4362-ab6a-9e7343128f15.sweetline].pc_sweetline",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "00B795E98C4D8140",
@@ -128875,7 +128875,7 @@
   {
     "hash": "000DBBA3A5F3F11F",
     "path": "",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "000DBCEFABA347F8",
@@ -142478,7 +142478,7 @@
   {
     "hash": "00709E9E04E18269",
     "path": "",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "00709F8D97B67880",
@@ -142555,7 +142555,7 @@
   {
     "hash": "0070F1F003A7B2B8",
     "path": "",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "0070FA50EA097826",
@@ -151361,7 +151361,7 @@
   {
     "hash": "00AF974F4A919CDE",
     "path": "",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "00AFBAEB67BE083C",
@@ -155011,7 +155011,7 @@
   {
     "hash": "00CB9FE633847BA9",
     "path": "",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "00CBA66F76A31555",
@@ -155375,7 +155375,7 @@
   {
     "hash": "00CD6C0470537788",
     "path": "",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "00CD75A84C394BAF",

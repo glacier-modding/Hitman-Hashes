@@ -36107,7 +36107,7 @@
   {
     "hash": "008A176EBBDAFD55",
     "path": "[assembly:/sound/wwise/exportedwwisedata/events/item_events/sfx_explosives/proximityexplosive_rubberduck/play_duckimpact.wwiseevent].pc_wwisebank",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "003F9A94579F85E6",
@@ -57603,12 +57603,12 @@
   {
     "hash": "00C07B4AA703A39F",
     "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_gecko/mission_lunaria/amb/play_sfx_amb_greed_intro_lp.wwiseevent].pc_wwisebank",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "0051CF7F8E1F04B0",
     "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_gecko/mission_lunaria/amb/play_sfx_amb_greed_intro_transition.wwiseevent].pc_wwisebank",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "00963A71FF3426C3",
@@ -64929,7 +64929,7 @@
   {
     "hash": "00F5C48C5646ED68",
     "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_gecko/mission_lunaria/pos/play_sfx_pos_greed_bigfrog_appear_intro.wwiseevent].pc_wwisebank",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "003EC6AF12089647",
@@ -64939,7 +64939,7 @@
   {
     "hash": "0038E6B3BB9AD625",
     "path": "[assembly:/sound/wwise/exportedwwisedata/events/loc_gecko/mission_lunaria/pos/play_sfx_pos_greed_frog_appear_intro.wwiseevent].pc_wwisebank",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "003D014E73EA6ACD",
@@ -65299,7 +65299,7 @@
   {
     "hash": "00313E08B9C5FDFE",
     "path": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_staticprops/sfx_genericprops/play_sfx_pos_paris_antique_clock.wwiseevent].pc_wwisebank",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "00934377FBB824EE",
@@ -127847,7 +127847,7 @@
   {
     "hash": "000BF0B4A6F8A9C2",
     "path": "[assembly:/sound/wwise/exportedwwisedata/events/ingame_music_event/musiccore_s3_live/cc/play_mus_evergreen_loadingscreen_returnsafehouse.wwiseevent].pc_wwisebank",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "0025F4BD6AE42046",
@@ -128717,7 +128717,7 @@
   {
     "hash": "00000CC84A16A203",
     "path": "[assembly:/sound/wwise/exportedwwisedata/events/gui_events/ingame_gui/evergreen/assassin/play_sfx_ui_evergreen_assassin_activated.wwiseevent].pc_wwisebank",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "0002F0BDC2016C78",

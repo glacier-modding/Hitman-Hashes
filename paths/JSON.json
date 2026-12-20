@@ -8257,12 +8257,12 @@
   {
     "hash": "00C0FE779E735E0B",
     "path": "[assembly:/_pro/online/default/cloudstorage/resources/menusystem/pages/hub/dashboard/data/data_fsp_issmoothsnakefree.json].pc_json",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "006043E3291A16C9",
     "path": "[assembly:/_pro/online/default/cloudstorage/resources/menusystem/pages/hub/dashboard/data/data_fsp_smoothsnake.json].pc_json",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "0002815604501F1D",
@@ -17119,7 +17119,7 @@
     "path": "",
     "gameFlags": 6,
     "contractId": "d8ae825f-091d-4886-a249-10a18dbc8ecf",
-    "contractTitle": "\u00e2\u00aballaise\u00e2\u00bb: the last installment",
+    "contractTitle": "â«allaiseâ»: the last installment",
     "contractLocation": "location_coastaltown_night",
     "contractScenePath": "assembly:/_pro/scenes/missions/coastaltown/_scene_mamba.entity",
     "contractType": "featured"

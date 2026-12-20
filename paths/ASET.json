@@ -1317,7 +1317,7 @@
   {
     "hash": "00847B1845918D24",
     "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/effects/templates/smoke/fx_steam.template?/fx_e_steam_00.entitytemplate].entitytype,[modules:/zfixedorientationaspect.class].entitytype).pc_entitytype",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "000DF6069776AF7B",
@@ -23337,7 +23337,7 @@
   {
     "hash": "00F9502341B9EA71",
     "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/items/geometry/gadget/bear_flash_device_a.wl2?/bear_flash_device_a.prim].entitytype,[modules:/zprojectedareacullingaspect.class].entitytype).pc_entitytype",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "009B16D71F7E983C",
@@ -46867,7 +46867,7 @@
   {
     "hash": "0085F7C55C22A812",
     "path": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/items/geometry/melee/item_dugong_molotov_cocktail.wl2?/dugong_molotov_cloth_a.prim].entitytype,[modules:/zclothsheetentity.class].entitytype).pc_entitytype",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "008609C868FD63C3",
@@ -66692,7 +66692,7 @@
   {
     "hash": "000997FC0C4E8127",
     "path": "",
-    "gameFlags": 72
+    "gameFlags": 8
   },
   {
     "hash": "007B1ECDE1D82ACF",
