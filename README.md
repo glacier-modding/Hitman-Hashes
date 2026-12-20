@@ -10,7 +10,7 @@
 ![Sa Badge](https://img.shields.io/badge/HITMAN%20Sniper%20Assassin%20(2018)%20Completion-99.82%25-green.svg)
 ![H2 Badge](https://img.shields.io/badge/HITMAN%202%20(2018)%20Completion-99.69%25-green.svg)
 ![H3 Badge](https://img.shields.io/badge/HITMAN%203%20(2021)%20Completion-99.54%25-green.svg)
-![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-83.82%25-yellow.svg)
+![Unknown Badge](https://img.shields.io/badge/Unknown%20Completion-88.89%25-yellow.svg)
 <!-- BADGES_END -->
 ## Statistics
 <details>
@@ -558,35 +558,18 @@
 
 
 <details>
-<summary>Unknown (55 missing paths)</summary>
+<summary>Unknown (3 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
-|ALOC     |2              |1            |1            |50.00%            |0    |0.00%          |
-|ASEB     |2              |1            |1            |50.00%            |0    |0.00%          |
-|ASET     |4              |3            |1            |75.00%            |0    |0.00%          |
-|BORG     |10             |2            |8            |20.00%            |0    |0.00%          |
-|CBLU     |2              |2            |0            |100.00%           |0    |0.00%          |
-|CPPT     |2              |2            |0            |100.00%           |0    |0.00%          |
-|ECPB     |1              |1            |0            |100.00%           |0    |0.00%          |
-|ECPT     |1              |1            |0            |100.00%           |0    |0.00%          |
-|GFXI     |48             |48           |0            |100.00%           |0    |0.00%          |
-|JSON     |2              |2            |0            |100.00%           |0    |0.00%          |
-|LINE     |12             |6            |6            |50.00%            |0    |0.00%          |
-|LOCR     |4              |3            |1            |75.00%            |0    |0.00%          |
-|MATB     |1              |0            |1            |0.00%             |0    |0.00%          |
-|MATE     |1              |0            |1            |0.00%             |0    |0.00%          |
-|MATI     |9              |8            |1            |88.89%            |0    |0.00%          |
-|MATT     |1              |0            |1            |0.00%             |0    |0.00%          |
-|PRIM     |14             |5            |9            |35.71%            |0    |0.00%          |
+|BORG     |1              |1            |0            |100.00%           |0    |0.00%          |
+|LOCR     |3              |3            |0            |100.00%           |0    |0.00%          |
+|MATI     |2              |2            |0            |100.00%           |0    |0.00%          |
+|PRIM     |3              |3            |0            |100.00%           |0    |0.00%          |
 |REPO     |1              |1            |0            |100.00%           |0    |0.00%          |
 |RTLV     |7              |5            |2            |71.43%            |2    |28.57%         |
-|TBLU     |90             |86           |4            |95.56%            |4    |4.44%          |
-|TEMP     |93             |87           |6            |93.55%            |5    |5.38%          |
-|TEXD     |6              |2            |4            |33.33%            |0    |0.00%          |
-|TEXT     |15             |11           |4            |73.33%            |0    |0.00%          |
-|WWEM     |4              |0            |4            |0.00%             |3    |75.00%         |
-|WWEV     |8              |8            |0            |100.00%           |0    |0.00%          |
+|TEXT     |9              |9            |0            |100.00%           |0    |0.00%          |
+|WWEM     |1              |0            |1            |0.00%             |0    |0.00%          |
 
 </details>
 
