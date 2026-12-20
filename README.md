@@ -1,6 +1,6 @@
 # Hitman-Hashes
 <!-- BADGES_START -->
-![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,651,197-blue.svg)
+![Resources Badge](https://img.shields.io/badge/Total%20Resources-1,651,198-blue.svg)
 ![Completion Badge](https://img.shields.io/badge/Total%20Completion-97.95%25-green.svg)
 ![Formats Badge](https://img.shields.io/badge/Formats%20completed-27/71-blue.svg)
 ![Alphajan2015 Badge](https://img.shields.io/badge/January%20Alpha%20(2015)%20Completion-97.62%25-green.svg)
@@ -46,7 +46,7 @@
 |FXAC     |4              |4            |0            |100.00%           |0    |0.00%          |
 |FXAS     |372312         |372098       |214          |99.94%            |0    |0.00%          |
 |GFXF     |45             |45           |0            |100.00%           |0    |0.00%          |
-|GFXI     |13566          |13530        |36           |99.73%            |2    |0.01%          |
+|GFXI     |13567          |13530        |37           |99.73%            |2    |0.01%          |
 |GFXV     |340            |336          |4            |98.82%            |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |HIKC     |2              |2            |0            |100.00%           |0    |0.00%          |
@@ -484,7 +484,7 @@
 
 
 <details>
-<summary>HITMAN 3 (2021) (4,103 missing paths)</summary>
+<summary>HITMAN 3 (2021) (4,106 missing paths)</summary>
 
 |File Type|Total Resources|Correct Paths|Missing Paths|Correct Percentage|Hints|Hint Percentage|
 |---------|---------------|-------------|-------------|------------------|-----|---------------|
@@ -514,7 +514,7 @@
 |FXAC     |2              |2            |0            |100.00%           |0    |0.00%          |
 |FXAS     |201680         |201680       |0            |100.00%           |0    |0.00%          |
 |GFXF     |39             |39           |0            |100.00%           |0    |0.00%          |
-|GFXI     |11186          |11183        |3            |99.97%            |0    |0.00%          |
+|GFXI     |11187          |11183        |4            |99.96%            |0    |0.00%          |
 |GFXV     |270            |270          |0            |100.00%           |0    |0.00%          |
 |GIDX     |1              |1            |0            |100.00%           |0    |0.00%          |
 |JSON     |1619           |1619         |0            |100.00%           |0    |0.00%          |
@@ -522,7 +522,7 @@
 |LOCR     |849            |849          |0            |100.00%           |0    |0.00%          |
 |MATB     |5791           |5756         |35           |99.40%            |6    |0.10%          |
 |MATE     |865            |864          |1            |99.88%            |0    |0.00%          |
-|MATI     |18519          |18475        |44           |99.76%            |44   |0.24%          |
+|MATI     |18520          |18476        |44           |99.76%            |44   |0.24%          |
 |MATT     |5791           |5756         |35           |99.40%            |6    |0.10%          |
 |MJBA     |18860          |18458        |402          |97.87%            |0    |0.00%          |
 |MRTN     |2247           |2243         |4            |99.82%            |0    |0.00%          |
@@ -537,8 +537,8 @@
 |SDEF     |513            |513          |0            |100.00%           |0    |0.00%          |
 |TBLU     |58049          |57935        |114          |99.80%            |114  |0.20%          |
 |TEMP     |86877          |86638        |239          |99.72%            |144  |0.17%          |
-|TEXD     |42108          |41501        |607          |98.56%            |7    |0.02%          |
-|TEXT     |43289          |42673        |616          |98.58%            |7    |0.02%          |
+|TEXD     |42109          |41501        |608          |98.56%            |7    |0.02%          |
+|TEXT     |43290          |42673        |617          |98.57%            |7    |0.02%          |
 |UICB     |313            |313          |0            |100.00%           |0    |0.00%          |
 |UICT     |313            |313          |0            |100.00%           |0    |0.00%          |
 |VIDB     |106            |106          |0            |100.00%           |0    |0.00%          |
