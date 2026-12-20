@@ -92779,7 +92779,7 @@
   {
     "hash": "00D4532AE4238D60",
     "path": "[assembly:/_pro/effects/templates/impacts/fx_impacts_materialbased.template?/fx_e_impact_food_fruit.entitytemplate].pc_entitytype",
-    "gameFlags": 8,
+    "gameFlags": 12,
     "subType": "template"
   },
   {
@@ -554450,6 +554450,11 @@
   },
   {
     "hash": "00B8FBCAE96A7082",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "002FD6AF9E7448AB",
     "path": "",
     "gameFlags": 4
   }

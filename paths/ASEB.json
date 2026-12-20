@@ -30968,5 +30968,15 @@
     "hash": "002B4488AF808C1D",
     "path": "[assembly:/templates/aspectdummy.aspect]([modules:/zgeomentity.class].entitytype,[modules:/zstaticphysicsaspect.class].entitytype,[modules:/zcollisionresourceshapeaspect.class].entitytype,[assembly:/_pro/environment/geometry/foliage/climbing_vines_a.wl2?/climbable_vine_a_base.mat].entitytype).pc_entityblueprint",
     "gameFlags": 8
+  },
+  {
+    "hash": "005B39E3DBCDECC3",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "0093182DD4526A30",
+    "path": "",
+    "gameFlags": 4
   }
 ]
