@@ -86862,7 +86862,7 @@
   {
     "hash": "00F688B34227D61A",
     "path": "[assembly:/_pro/items/geometry/firearms/frames/bartoli_woodsman_huntingrifle_a/bartoli_woodsman_huntingrifle_a.wl2?/bartoli_woodsman_huntingrifle_a.linkedprim](bodypart).pc_linkedprim",
-    "gameFlags": 8
+    "gameFlags": 12
   },
   {
     "hash": "00925A85830AA60E",
@@ -228804,5 +228804,10 @@
     "hash": "000CACC76731229F",
     "path": "",
     "gameFlags": 8
+  },
+  {
+    "hash": "005B2CF3FD03EBFA",
+    "path": "",
+    "gameFlags": 4
   }
 ]

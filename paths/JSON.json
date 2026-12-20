@@ -22343,5 +22343,65 @@
     "hash": "00F3F4FD78530681",
     "path": "[assembly:/_pro/online/default/contracts/seed/specialassignments/rocky_grog_sa_41e999eb-0903-4a0e-9be6-9c850bb6d144.contract.json]([assembly:/_pro/online/default/offlineconfig/config.unlockables].pc_unlockables).pc_json",
     "gameFlags": 8
+  },
+  {
+    "hash": "00020528FD1C8162",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "000B3B24F39B5217",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "000E0E2D536C4E30",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "001F5CFBC80B7DCE",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "00491A2FDAB13400",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "006D3A081D9CCBBD",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "0074D1D274846BA0",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "00813AAD5B3F8839",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "008B1372F9176F08",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "00C8123738482160",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "00E181083B1A6FD8",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "00FDB292461C913D",
+    "path": "",
+    "gameFlags": 4
   }
 ]
