@@ -63951,7 +63951,7 @@
   {
     "hash": "006AB3C950321D21",
     "path": "[assembly:/_pro/design/gamecore/itemhelpers_grippose.template?/itemhelpers_grippose_suitcase.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "004F2D02772D422D",
@@ -64610,127 +64610,127 @@
   {
     "hash": "006B0330F41820CA",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0007184FFF9B7898",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_collateral_allowed.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00469D76BAD2067F",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_collateral_noneallowed.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00688D367D69A6F9",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_crimescene_mendoza_asado.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "002E60A59DD8469E",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_crimescene_mendoza_barrelroom.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0016CEFD32682DD9",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_crimescene_mendoza_dancefloor.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00B4667E8E96E4F8",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_crimescene_mendoza_tastingroom.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "007D509DE9808BBF",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_crimescene_mendoza_villafrontyard.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "000203891FF706C5",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_killtype_accident.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00B270F748678AEB",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_killtype_fire.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00CC25E18B0A04C5",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_killtype_no_selection.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "006D1E8DE19E8799",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_killtype_poison.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "007BA0C24255145A",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_killtype_sniper.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "001AC5E1DBC1B2AC",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_layer_collateral.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00AB1EF9AE15849E",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_layer_crimescene.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00F5E6B992B0A568",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_layer_eliminationmethod.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "004AEB259C23A84F",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_layer_targetbody.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "002F160AF29B8C6A",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_step_collateral.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "003C11607DFCD4DA",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_step_crimescene.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "000D9756E8D16BA9",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_step_eliminationmethod.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00B8A6DEF5373F82",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_step_targetbody.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "008E43564E73FA2E",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_targetbody_destroyed.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00540D31E81BA117",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_targetbody_found.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "008BF9D3335EB719",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_targetbody_hiddencontainer.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0031319E8551EFCD",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_masterplan_targetbody_hiddenwater.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "001F4E632BEC2CA0",
@@ -64746,62 +64746,62 @@
   {
     "hash": "00155AC4EF7693C7",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_tagged_target_agenda_business.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0069D170E1ACE44B",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_tagged_target_agenda_courier.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "009F39B6466F10DE",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_tagged_target_agenda_nomeeting.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00D356DC8C5199A8",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_tagged_target_agenda_social.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "006665C00E074B74",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_tagged_target_revealed_all.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00F779CF2330195C",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_tagged_target_tell_allergic.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00DFE2F469CDEFC1",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_tagged_target_tell_bookworm.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00694DD32DFD6141",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_tagged_target_tell_hungry.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "001906CBE29663BA",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_tagged_target_tell_nervous.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "000A4DCD9336515C",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_tagged_target_tell_smoker.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "005084BCCFA41B86",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_tagged_target_tell_sweettooth.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00EEC44F0CDB928A",
     "path": "[assembly:/_pro/design/gamecore/keywords/keywordevergreen.template?/keyword_evergreen_tagged_target_tell_thirsty.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0021F89FE19F12EC",
@@ -71053,7 +71053,7 @@
   {
     "hash": "0033A97B047EBA22",
     "path": "[assembly:/_pro/design/gamecore/prophelpers.template?/prophelper_waterspill_scalable.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "009F590D3DECE645",
@@ -73167,167 +73167,167 @@
   {
     "hash": "0069E38CCBB1E7B0",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/evergreen_trap_electricity_slippery_waterpuddle_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "008B7DB7FA5163FA",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/evergreen_trap_flamable_oilpuddle_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0003467C05EE7632",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/firearms_assassin_modular_pistol_light_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "000263EC893CF8F4",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_device_evergreen_oilspill_canister_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "008AB8B4E26FE0C9",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_device_evergreen_waterspill_bottle_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "007A6C8594F5AC16",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_gadget_evergreen_drinker_distration_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00C9761D653445C3",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_gadget_evergreen_smoker_distration_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00B09D2DDB52146F",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_gadget_evergreen_spycam_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0045F0798D73FEB9",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_collateral_allowed.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00A077D6B4786A15",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_collateral_noneallowed.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0049114AE197E1DC",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_crimescene_mendoza_asado.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "002A5EB5E441F599",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_crimescene_mendoza_barrelroom.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00C666970940C66E",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_crimescene_mendoza_dancefloor.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0068335C9BB4F846",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_crimescene_mendoza_tastingroom.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "008DDF97C92E2BAF",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_crimescene_mendoza_villafrontyard.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "005E3357F102B7FB",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_kllt_accident_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00BCC66CF623C273",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_kllt_fire_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "000129F289B9EA2F",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_kllt_noselection.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0033E3D4EFC110A6",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_kllt_poison_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "000CC4DF82494617",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_kllt_sniper_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00021F765867E2FC",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_step_collateral_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0039769198703BB3",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_step_crimescene_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "004D195A380D4FD8",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_step_eliminationmethod_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "000C84BDED3AA32F",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_step_targetbody_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0034282D660B6BB8",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_targetbody_destroyed.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00BE641228DD858E",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_targetbody_found.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00808A94C28D20AC",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_targetbody_hiddenincontainer.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "005C4F5B888D2FA9",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_keycard_elephant_masterplancard_targetbody_hiddeninwater.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0080BC7AF119DF5B",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_questitem_evergreen_burner_phone_business_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "0000BA2A783E9FDB",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_questitem_evergreen_burner_phone_core.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00F960EAAF24A95D",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_questitem_evergreen_burner_phone_courier_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "008DFE3FFDFB2E7B",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_questitem_evergreen_burner_phone_social_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00DBA6148BF8EBDB",
     "path": "[assembly:/_pro/design/items/prop_elephant_runtimes.template?/prop_questitem_evergreen_moneyitem_runtime.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00C6CD7FA1A8DC8A",
@@ -80285,7 +80285,7 @@
   {
     "hash": "00EF51E9D4792CB3",
     "path": "[assembly:/_pro/design/logic/valuefloat.template?/valuefloat_basic_old.entitytemplate].pc_entityblueprint",
-    "gameFlags": 64
+    "gameFlags": 72
   },
   {
     "hash": "00F0EFE6A1B104C7",
@@ -216115,7 +216115,7 @@
   {
     "hash": "0006ED95022FAD18",
     "path": "",
-    "gameFlags": 64,
+    "gameFlags": 72,
     "hint": "charset_lion_m"
   },
   {
@@ -272270,7 +272270,7 @@
   {
     "hash": "0067AAB99926DE48",
     "path": "",
-    "gameFlags": 64,
+    "gameFlags": 72,
     "hint": "itemart_base_destruction"
   },
   {
@@ -283590,7 +283590,7 @@
   {
     "hash": "00B517F4D1A3D05E",
     "path": "",
-    "gameFlags": 64,
+    "gameFlags": 72,
     "hint": "outfit_lion_m_actor_v1"
   },
   {
