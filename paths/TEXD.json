@@ -240249,7 +240249,7 @@
   {
     "hash": "006030644BC1F1DF",
     "path": "[assembly:/textures/basicsurface/wood/old_plank_wood_02.texture?/diffuse_a.tex](ascolormap).pc_mipblock1",
-    "gameFlags": 128
+    "gameFlags": 132
   },
   {
     "hash": "0035B6F7A5870D72",
@@ -244859,7 +244859,7 @@
   {
     "hash": "00AC78385A153A04",
     "path": "[assembly:/textures/basicsurface/wood/old_plank_wood_02.texture?/specular_a.tex](ascolormap).pc_mipblock1",
-    "gameFlags": 128
+    "gameFlags": 132
   },
   {
     "hash": "0091B987DCF82E98",
@@ -257640,5 +257640,15 @@
     "hash": "00200326341E1796",
     "path": "[assembly:/_pro/characters/assets/hero/agent47_outfits/agent47_dugong_grog/textures/agent47_dugong_grog_shirt.texture?/specular_a.tex](ascolormap).pc_mipblock1",
     "gameFlags": 8
+  },
+  {
+    "hash": "008EDA7CAB089BD4",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "00E3B27B19C23726",
+    "path": "",
+    "gameFlags": 4
   }
 ]

@@ -94130,7 +94130,7 @@
   {
     "hash": "00C8BF4A0F2C0731",
     "path": "[assembly:/materials/basicmaterials/wood/old_plank_wood_02.mi].pc_mi",
-    "gameFlags": 128
+    "gameFlags": 132
   },
   {
     "hash": "00E8429A62A1CE6B",
@@ -98314,5 +98314,10 @@
     "hash": "002AB8954C1A1627",
     "path": "[assembly:/_pro/_licensed/quixel/materials/props/forest/quixel_mossy_rocks_embankment_dugong_a_wet.mi].pc_mi",
     "gameFlags": 8
+  },
+  {
+    "hash": "0011B7D0118137A9",
+    "path": "",
+    "gameFlags": 4
   }
 ]

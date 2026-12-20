@@ -222154,7 +222154,7 @@
   {
     "hash": "0041923F2A5FAA59",
     "path": "[assembly:/textures/basicsurface/wood/old_plank_wood_02.texture?/diffuse_a.tex](ascolormap).pc_tex",
-    "gameFlags": 128
+    "gameFlags": 132
   },
   {
     "hash": "00AA695DB8B3ACBB",
@@ -223364,7 +223364,7 @@
   {
     "hash": "00001D5A502F265E",
     "path": "[assembly:/textures/basicsurface/wood/old_plank_wood_02.texture?/normal_a.tex](asnormalmap).pc_tex",
-    "gameFlags": 128
+    "gameFlags": 132
   },
   {
     "hash": "00F181A352D2C979",
@@ -223969,7 +223969,7 @@
   {
     "hash": "00C9F75000BA8FA4",
     "path": "[assembly:/textures/basicsurface/wood/old_plank_wood_02.texture?/specular_a.tex](ascolormap).pc_tex",
-    "gameFlags": 128
+    "gameFlags": 132
   },
   {
     "hash": "00F5F59FB84AEB44",
@@ -234525,5 +234525,15 @@
     "hash": "00B5A9216ED642FE",
     "path": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/belt/textures/male_reg_cowboy_rockpack_belt.texture?/diffuse_a.tex](ascolormap).pc_tex",
     "gameFlags": 8
+  },
+  {
+    "hash": "004ADC4C8530F3B0",
+    "path": "",
+    "gameFlags": 4
+  },
+  {
+    "hash": "00D2578FFC53097A",
+    "path": "",
+    "gameFlags": 4
   }
 ]
