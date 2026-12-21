@@ -2,7 +2,8 @@
   {
     "hash": "006D6B8D26B0F442",
     "path": "[assembly:/repository/pro.repo](fullgame,dynamic).pc_repo",
-    "gameFlags": 64
+    "gameFlags": 64,
+    "dynamicResource": true
   },
   {
     "hash": "00204D1AFD76AB13",

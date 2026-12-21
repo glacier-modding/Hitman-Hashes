@@ -20892,7 +20892,8 @@
   {
     "hash": "00962CB9FEA57C86",
     "path": "[assembly:/localization/hitman6/conversations/ui/pro/menutext_drp.sweetmenutext].pc_localized-textlist",
-    "gameFlags": 12
+    "gameFlags": 12,
+    "dynamicResource": true
   },
   {
     "hash": "00A31D4DAFEBFCE8",
