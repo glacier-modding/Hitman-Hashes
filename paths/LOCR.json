@@ -24543,7 +24543,8 @@
   {
     "hash": "00A51D75421753AE",
     "path": "[assembly:/localization/hitman6/conversations/ui/pro/opportunities_location/fail_messages_categories.sweetmenutext].pc_localized-textlist",
-    "gameFlags": 14
+    "gameFlags": 14,
+    "dynamicResource": true
   },
   {
     "hash": "00A59A70C0535564",
