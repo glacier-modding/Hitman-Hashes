@@ -595,7 +595,7 @@ This repository contains four main scripts merge.py, add_paths.py, add_new_hashe
 Generates hash_list.txt. Takes a version number as an argument and optionally `--game` (separate games by spaces if you wish to include multiple). Example: `python ./scripts/merge.py 0` or `python ./scripts/merge.py 0 --game h1 h2`.
 
 ### add_paths.py
-Adds paths to their assoicated hashes within the path folder's JSON files.
+Adds paths to their associated hashes within the path folder's JSON files.
 
 Defaults to reading a file called `new_paths.txt` in the repository's root directory which needs to contain data structured like this (resource type is optional, although it will make adding paths slightly slower if omitted):
 
